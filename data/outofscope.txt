@@ -635,7 +635,6 @@ e.g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -3695,6 +3694,14 @@ trouw.nl
 abonnement.trouw.nl
 actie.trouw.nl
 elect.tweakers.net
+boekentoy.uzleuven.be
+uz-laboboeken.web.app
+laboboeken.uzleuven.be
+boekentoy.firebaseio.com
+uz-laboboeken.firebaseio.com
+jobs.uzleuven.be
+uzleuven.atlassian.net
+vacatures.uzleuven.be
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
