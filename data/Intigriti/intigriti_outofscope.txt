@@ -3,6 +3,7 @@
 support.1password.com
 *.aikido.dev
 actie.ad.nl
+*.axelspringer.com
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
 puml.devops.buhlergroup.com
@@ -125,6 +126,16 @@ mail.gamma.nl
 mail.karwei.nl
 *.zoofy.nl
 trismegistos.org
+*.cineramabios.nl
+dev.kinepolis.com
+helpdesk.landmarkcinemas.com
+jobs.kinepolis.com
+l.kinepolis.com
+openx.kinepolis.com
+shop.kinepolis.be
+shop.kinepolis.es
+shop.kinepolis.fr
+shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
