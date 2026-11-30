@@ -742,9 +742,6 @@ consensus2025.coindesk.com
 consensus-hongkong2025.coindesk.com
 data.coindesk.com
 developers.coindesk.com
-share.acorns.com
-grow.acorns.com
-store.acorns.com
 aquarium.aiven.io
 uptime.aiven.io
 video.aiven.io
@@ -1280,6 +1277,7 @@ proptrack.com.au
 widgets-api-sit.uat.proptrack.com
 avm-sit.uat.proptrack.com
 docs.requirementyogi.com
+requirementyogi.com
 id.atlassian.com
 auth.simplisafe.com
 careers.simplisafe.com
@@ -1893,6 +1891,9 @@ prudentialagf.cl
 analytics.boozt.com
 bmp.boozt.com
 kronor.io
+cloud.e.comerica.com
+smallbusiness.comerica.com
+smallbusinessuat.comerica.com
 coaching.supernovas.indrive.com
 servicos.indrive.com
 sinet.startup.indriver
@@ -2126,6 +2127,7 @@ university.tenable.com
 tenable.com
 community.fastly.com
 connect.fastly.com
+collateral.krisp.ai
 metabase.krisp.ai
 sdk-docs.krisp.ai
 url5145.krisp.ai
@@ -2394,6 +2396,7 @@ support.8x8.com
 vm.8x8.com
 8x8.com
 wavecell.com
+academy-outbound-ads.tiktok.com
 drama.tiktok.com
 developers.tiktok.com
 p16-bg.tiktokcdn-us.com
@@ -3176,7 +3179,6 @@ svn.dyson.com
 test.oepay.dyson.cn
 view.dyson.com
 dyson.ovh
-hg.weblate.org
 help.lyst.com
 domainkey.kiwi.com
 domainkey.skypicker.com
@@ -3672,6 +3674,11 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
+rancher.ninjakiwi.com
+rancher.ninjakiwi.me
+store.ninjakiwi.com
+support.ninjakiwi.com
+icarusadmin.ninjakiwi.com
 a.simplemdm.com
 personio.de
 personio.slack.com
@@ -3716,6 +3723,14 @@ trouw.nl
 abonnement.trouw.nl
 actie.trouw.nl
 elect.tweakers.net
+boekentoy.uzleuven.be
+uz-laboboeken.web.app
+laboboeken.uzleuven.be
+boekentoy.firebaseio.com
+uz-laboboeken.firebaseio.com
+jobs.uzleuven.be
+uzleuven.atlassian.net
+vacatures.uzleuven.be
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
@@ -3833,6 +3848,7 @@ otto.de
 keycloak.apps.otto.de
 checkout-service.paddle.com
 buy.paddle.com
+cyber.gouv.qc.ca
 poc-op-ywh.it.authentification.si.gouv.qc.ca
 sogexia.com
 support.sogexia.com

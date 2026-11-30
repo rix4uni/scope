@@ -102,6 +102,7 @@ keycloak.apps.otto.de
 *.osp.ovh.com
 checkout-service.paddle.com
 buy.paddle.com
+cyber.gouv.qc.ca
 poc-op-ywh.it.authentification.si.gouv.qc.ca
 sogexia.com
 support.sogexia.com

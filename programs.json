@@ -1076,13 +1076,14 @@
       "https://auth-ywh.it.authentification.si.gouv.qc.ca/"
     ],
     "outofscope_domains": [
+      "https://www.cyber.gouv.qc.ca/signalements/signalement-vulnerabilites/formulaire",
       "All domains not listed In-Scope.",
       "The following asset is not in scope but allows creation of an account without verification:",
       "https://poc-op-ywh.it.authentification.si.gouv.qc.ca/"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Santé Publique France Bug Bounty Program",
@@ -2983,44 +2984,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Here Technologies",
-    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "HERE WeGo iOS",
-      "HERE WeGo Android",
-      "registry.service.api.platform.here.com",
-      "*.data.api.platform.here.com",
-      "*.metrics.platform.here.com",
-      "*.platform.here.com",
-      "search.hereapi.com",
-      "transit.hereapi.com",
-      "vector.hereapi.com",
-      "mobilitygraph.hereapi.com",
-      "*.router.hereapi.com",
-      "*.subp-router.hereapi.com",
-      "*.hereapi.com",
-      "account.api.here.com",
-      "account.here.com",
-      "listing.here.com",
-      "mapcreator.here.com",
-      "*.scbe.api.here.com",
-      "*.here.com",
-      "xyz.api.here.com",
-      "api.naksha.here.com",
-      "interactive.data.api.platform.here.com",
-      "Leaked/Compromised Employee Credentials",
-      "Leaked Service Credentials",
-      "All other related services owned by HERE"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-24"
-  },
-  {
     "name": "Het Laatste Nieuws",
     "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3966,6 +3929,40 @@
     "last_updated": "2026-10-23"
   },
   {
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4125",
+    "inscope_domains": [
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "battles.tv",
+      "data.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com",
+      "alerts.ninjakiwi.com",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "*.souparea.com"
+    ],
+    "outofscope_domains": [
+      "rancher.ninjakiwi.com",
+      "rancher.ninjakiwi.me",
+      "store.ninjakiwi.com",
+      "support.ninjakiwi.com",
+      "icarusadmin.ninjakiwi.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "NxtPort VDP",
     "program_url": "https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4087,6 +4084,24 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Partena Professional VDP",
+    "program_url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.brightstaffing.be",
+      "*.infino.be",
+      "*.parentia.be",
+      "*.easypay-group.com",
+      "*.partena-professional.be"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-30"
   },
   {
     "name": "PeopleCert VDP",
@@ -5217,6 +5232,62 @@
     "last_updated": "2026-11-26"
   },
   {
+    "name": "UZ Leuven",
+    "program_url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "autodiscover.uzleuven.be",
+      "ecrf.uzleuven.be",
+      "extranet-asa.uzleuven.be",
+      "extranet.uzleuven.be",
+      "liquidfiles.uzleuven.be",
+      "mx1.uzleuven.be",
+      "mx2.uzleuven.be",
+      "pcrstudioruzb.uzleuven.be",
+      "prddsplunkhf.uzleuven.be",
+      "sts.uzleuven.be",
+      "www.uzleuven.be",
+      "193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111",
+      "wp5-truststroke.uzleuven.be",
+      "cardsonline.azdiest.be",
+      "liquidfilestest.uzleuven.be",
+      "random.uzleuven.be/random/",
+      "teststs.uzleuven.be",
+      "w1.uzleuven.be",
+      "cardsonlinetst.azdiest.be",
+      "*.kwsdose.be",
+      "*.playuzleuven.be",
+      "*.uzleuven.*",
+      "*.contactallerg(y|ie).uzleuven.be",
+      "*.mir.uzleuven.be",
+      "*dev.uzleuven.be",
+      "*idp*.uzleuven.be",
+      "*stag*.uzleuven.be",
+      "files.uzleuven.be",
+      "kumulus.uzleuven.be",
+      "mijnacc.uzleuven.be",
+      "mirc.uzleuven.be",
+      "prddnighting01.uzleuven.be",
+      "w1.uzleuven.be/random",
+      "ziekenhuisschool.be"
+    ],
+    "outofscope_domains": [
+      "boekentoy.uzleuven.be",
+      "uz-laboboeken.web.app",
+      "laboboeken.uzleuven.be",
+      "boekentoy.firebaseio.com",
+      "uz-laboboeken.firebaseio.com",
+      "jobs.uzleuven.be",
+      "uzleuven.atlassian.net",
+      "vacatures.uzleuven.be"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Ubisoft Responsible Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -5830,20 +5901,20 @@
     "platform": "Bugcrowd",
     "reward": "$4000",
     "inscope_domains": [
-      "https://acorns.com/",
-      "https://apps.apple.com/us/app/acorns-invest-spare-change/id883324671",
-      "https://graphql.acorns.com",
-      "https://play.google.com/store/apps/details?id=com.acorns.android&hl=en_US&gl=US",
-      "https://www.pixpay.fr/"
+      "█████████████",
+      "██████████████",
+      "██████████████████████████",
+      "██████████████████",
+      "██████████████████████"
     ],
     "outofscope_domains": [
-      "share.acorns.com",
-      "grow.acorns.com",
-      "store.acorns.com"
+      "████████████████",
+      "███████████████",
+      "████████████████"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Aelbox Marketplace Bug Bounty",
@@ -11957,11 +12028,12 @@
       "https://ww2.requirementyogi.cloud"
     ],
     "outofscope_domains": [
-      "https://docs.requirementyogi.com"
+      "Documentation (Out of scope) - https://docs.requirementyogi.com",
+      "Corporate website (Out of scope)  - https://www.requirementyogi.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Resolution",
@@ -16714,6 +16786,8 @@
     "platform": "HackerOne",
     "reward": "-",
     "inscope_domains": [
+      "*.regions.com",
+      "*.sabal.com",
       "Regions Bank",
       "Regions Bank",
       "clearsightadvisors.com",
@@ -16736,7 +16810,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "1win",
@@ -16826,12 +16900,14 @@
       "prime.plata.co"
     ],
     "outofscope_domains": [
+      "https://bancoplata.mx/*/stop-calls",
       "https://bancoplata.mx/*/whistleblowing",
+      "https://platacard.mx/*/stop-calls",
       "https://platacard.mx/*/whistleblowing"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-20"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "NetScaler Public Program",
@@ -24125,6 +24201,96 @@
       "*.turbotax.com"
     ],
     "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Fifth Third Bank VDP",
+    "program_url": "https://hackerone.com/fifth_third_bank_vdp",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "*53.com",
+      "216.131.54.65",
+      "accessprovide.com",
+      "api.53.com",
+      "api.newline53.com",
+      "api.payments-api.nube.53.com",
+      "api.rtpapi-stg.nube.53.com",
+      "bigdatahc.com",
+      "celticfinance.com",
+      "comerica.com",
+      "comerica.net",
+      "dividendfinance.com",
+      "dividendsolar.com",
+      "dtsconnex.com",
+      "express.53.com",
+      "franklin-street.com",
+      "fspnc.com",
+      "getprovide.com",
+      "http://api.comerica.com",
+      "http://cbc-qa.comerica.com",
+      "http://cbc.comerica.com",
+      "http://dataprivacy.comerica.com",
+      "http://dobotapp.org",
+      "http://fuse.bigdatahc.com",
+      "http://icw.dmzprod.r53comerica.net",
+      "http://mortgageadvisors.53.com",
+      "http://mts-fraudadapter.us.comerica.net",
+      "http://onlinecd.comerica.com",
+      "http://q1webbanking.comerica.com",
+      "http://q2webbanking.comerica.com",
+      "http://qa1-services.usdirectexpress.com",
+      "http://qa1-web.usdirectexpress.com",
+      "http://secure.franklin-street.com",
+      "http://services.usdirectexpress.com",
+      "http://sftp1.comerica.com",
+      "http://st2.comerica.com",
+      "http://stg.usdirectexpress.com",
+      "http://token.comerica.com",
+      "http://wealthconnect.comerica.com",
+      "http://web.usdirectexpress.com",
+      "http://webbanking.comerica.com",
+      "http://www.transactiontracking.com",
+      "http://www.usdirectexpress.com",
+      "https://ablreporter.53.com/",
+      "https://cdao.53.com/onboarding",
+      "https://commercialcard.53.com/",
+      "https://dpm.53.com/identityservice/identityservice.asmx",
+      "https://express.53.com/portal",
+      "https://globaltradedirect.53.com/",
+      "https://load-webescrow.info53.com",
+      "https://lqm.53.com/",
+      "https://myapps.53.com/app/fifththird_degreedcontractor_1/exk5q7jnnuzgrrdct4h7/sso/saml",
+      "https://onlinebanking.53.com/",
+      "https://openonline.53.com/",
+      "https://paypoint.us.comerica.net/bankvisibility/viewbankdashboard.do?param_methodkey:submit.view=link",
+      "https://pingfederate-admin-ocp-prd-bc3574.ocpf.info53.com/pingfederate/app",
+      "https://shipper-stage.info53.com/shipper/app/",
+      "https://slapmsp001.info53.com:9443",
+      "https://sys.express.53.com",
+      "https://wsde260n-1.info53.com:481/olb/#/login",
+      "ifsservices.com",
+      "lendeavor.com",
+      "locations.53.com",
+      "manageprovide.com",
+      "newline53.com",
+      "onlinebanking.53.com",
+      "r53comerica.net",
+      "sandbox.newline53.com",
+      "testprovide.com",
+      "usdirectexpress.com",
+      "www.53.com",
+      "zta.nube.53.com",
+      "ztc.nube.53.com"
+    ],
+    "outofscope_domains": [
+      "http://cloud.e.comerica.com",
+      "http://smallbusiness.comerica.com",
+      "http://smallbusinessuat.comerica.com"
+    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -32874,18 +33040,16 @@
       "analytics.krisp.ai",
       "api.krisp.ai",
       "app.krisp.ai",
-      "download.krisp.ai",
       "help-jp.krisp.ai",
       "help.krisp.ai",
       "https://download.krisp.ai/mac",
       "https://download.krisp.ai/win",
       "krisp.ai",
-      "resources.krisp.ai",
-      "teams.krisp.ai",
-      "upld.krisp.ai"
+      "resources.krisp.ai"
     ],
     "outofscope_domains": [
       "*dev*.krisp.ai",
+      "collateral.krisp.ai",
       "metabase.krisp.ai",
       "sdk-docs.krisp.ai",
       "url5145.krisp.ai",
@@ -32894,7 +33058,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Whatnot",
@@ -57205,7 +57369,6 @@
       "641062073",
       "835599320",
       "Other Asset (Campaigns)",
-      "academy-outbound-ads.tiktok.com",
       "ads.tiktok.com",
       "affiliate-id.tokopedia.com",
       "business.tiktok.com",
@@ -57234,6 +57397,7 @@
       "*tiktokv.us",
       "*us.tiktokv.com",
       "6754134922",
+      "academy-outbound-ads.tiktok.com",
       "com.ss.android.ttmd.video",
       "drama.tiktok.com",
       "https://developers.tiktok.com/minis/",
@@ -57248,7 +57412,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "AIG",
@@ -57738,12 +57902,10 @@
     "inscope_domains": [
       "H5G/Agency",
       "Managed OpenClaw",
-      "agents.hostinger.com",
       "ai-builder.hostinger.com",
       "builder.hostinger.com",
       "cpanel.hostinger.com",
       "ecommerce.hostinger.com",
-      "horizons.hostinger.com",
       "hostinger.com",
       "hpanel.hostinger.com",
       "mail.hostinger.com",
@@ -57753,7 +57915,7 @@
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-05"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Shutterfly VDP",
@@ -62834,27 +62996,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "hosted.weblate.org",
-      "https://github.com/WeblateOrg/docker",
-      "https://github.com/WeblateOrg/translation-finder",
-      "https://github.com/WeblateOrg/weblate",
-      "https://github.com/WeblateOrg/website",
-      "https://github.com/WeblateOrg/wlc"
-    ],
-    "outofscope_domains": [
-      "hg.weblate.org"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-06"
-  },
-  {
     "name": "Disclosure Assistance",
     "program_url": "https://hackerone.com/disclosure-assistance",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -63046,14 +63187,9 @@
     "reward": "$$$",
     "inscope_domains": [
       "*.berush.com",
-      "*.myinsights.io",
       "*.prowly.com",
-      "*.scatec.io",
-      "*.sellzone.com",
       "*.semrush.com",
       "*.semrush.net",
-      "*.seoab.io",
-      "*.seoquake.com",
       "Leaked/Сompromised Employee accounts",
       "Other Semrush Related Asset",
       "investors.semrush.com",
@@ -63066,7 +63202,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Quora",
@@ -63079,6 +63215,24 @@
       "com.quora.android",
       "com.quora.app.mobile",
       "http://poe.com"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "Brave Browser Desktop",
+      "Brave websites",
+      "com.brave.browser",
+      "com.brave.ios.browser",
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
@@ -65170,6 +65324,65 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Here Technologies",
+    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "HERE WeGo iOS",
+      "HERE WeGo Android",
+      "registry.service.api.platform.here.com",
+      "*.data.api.platform.here.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "mobilitygraph.hereapi.com",
+      "*.router.hereapi.com",
+      "*.subp-router.hereapi.com",
+      "*.hereapi.com",
+      "account.api.here.com",
+      "account.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "*.scbe.api.here.com",
+      "*.here.com",
+      "xyz.api.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "Leaked/Compromised Employee Credentials",
+      "Leaked Service Credentials",
+      "All other related services owned by HERE"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-24"
+  },
+  {
+    "name": "Weblate",
+    "program_url": "https://hackerone.com/weblate",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "hosted.weblate.org",
+      "https://github.com/WeblateOrg/docker",
+      "https://github.com/WeblateOrg/translation-finder",
+      "https://github.com/WeblateOrg/weblate",
+      "https://github.com/WeblateOrg/website",
+      "https://github.com/WeblateOrg/wlc"
+    ],
+    "outofscope_domains": [
+      "hg.weblate.org"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-06"
+  },
+  {
     "name": "Venly",
     "program_url": "https://www.intigriti.com/programs/arkane/arkanenetwork/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -65186,62 +65399,6 @@
       "api-wallet-sandbox.venly.io"
     ],
     "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "UZ Leuven",
-    "program_url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "autodiscover.uzleuven.be",
-      "ecrf.uzleuven.be",
-      "extranet-asa.uzleuven.be",
-      "extranet.uzleuven.be",
-      "liquidfiles.uzleuven.be",
-      "mx1.uzleuven.be",
-      "mx2.uzleuven.be",
-      "pcrstudioruzb.uzleuven.be",
-      "prddsplunkhf.uzleuven.be",
-      "sts.uzleuven.be",
-      "www.uzleuven.be",
-      "193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111",
-      "wp5-truststroke.uzleuven.be",
-      "cardsonline.azdiest.be",
-      "liquidfilestest.uzleuven.be",
-      "random.uzleuven.be/random/",
-      "teststs.uzleuven.be",
-      "w1.uzleuven.be",
-      "cardsonlinetst.azdiest.be",
-      "*.kwsdose.be",
-      "*.playuzleuven.be",
-      "*.uzleuven.*",
-      "*.contactallerg(y|ie).uzleuven.be",
-      "*.mir.uzleuven.be",
-      "*dev.uzleuven.be",
-      "*idp*.uzleuven.be",
-      "*stag*.uzleuven.be",
-      "files.uzleuven.be",
-      "kumulus.uzleuven.be",
-      "mijnacc.uzleuven.be",
-      "mirc.uzleuven.be",
-      "prddnighting01.uzleuven.be",
-      "w1.uzleuven.be/random",
-      "ziekenhuisschool.be"
-    ],
-    "outofscope_domains": [
-      "boekentoy.uzleuven.be",
-      "uz-laboboeken.web.app",
-      "laboboeken.uzleuven.be",
-      "boekentoy.firebaseio.com",
-      "uz-laboboeken.firebaseio.com",
-      "jobs.uzleuven.be",
-      "uzleuven.atlassian.net",
-      "vacatures.uzleuven.be"
-    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -65383,40 +65540,6 @@
       "However, any vulnerability discovered in a system or service that requires a login to access is outside the scope of this program.",
       "Alasco will not provide access credentials to any system, not for testing and also not for issue validation.",
       "Attention: Third-party managed infrastructure (e.g. HubSpot, Salesforce, or other SaaS platforms) where Alasco has no ability to remediate vulnerabilities at the infrastructure or platform level, regardless of the subdomain."
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Ninja Kiwi Games Bug Bounty program",
-    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4125",
-    "inscope_domains": [
-      "analytics.ninjakiwi.com",
-      "api.ninjakiwi.com",
-      "guts.ninjakiwi.com",
-      "*.ninjakiwi.me",
-      "*.nkstatic.com",
-      "battles.tv",
-      "data.ninjakiwi.com",
-      "ninja.kiwi",
-      "ninjakiwi.com",
-      "alerts.ninjakiwi.com",
-      "boomer2.ninjakiwi.com",
-      "ct.ninjakiwi.com",
-      "mynk-dash.ninjakiwi.com",
-      "mynk.ninjakiwi.com",
-      "*.souparea.com"
-    ],
-    "outofscope_domains": [
-      "rancher.ninjakiwi.com",
-      "rancher.ninjakiwi.me",
-      "store.ninjakiwi.com",
-      "support.ninjakiwi.com",
-      "icarusadmin.ninjakiwi.com"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -65898,114 +66021,6 @@
     ],
     "outofscope_domains": [
       "All domains or subdomains not listed in the above list of 'Scopes' should be considered to be out of scope"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "Brave Browser Desktop",
-      "Brave websites",
-      "com.brave.browser",
-      "com.brave.ios.browser",
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Fifth Third Bank VDP",
-    "program_url": "https://hackerone.com/fifth_third_bank_vdp",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "*53.com",
-      "216.131.54.65",
-      "accessprovide.com",
-      "api.53.com",
-      "api.newline53.com",
-      "api.payments-api.nube.53.com",
-      "api.rtpapi-stg.nube.53.com",
-      "bigdatahc.com",
-      "celticfinance.com",
-      "comerica.com",
-      "comerica.net",
-      "dividendfinance.com",
-      "dividendsolar.com",
-      "dtsconnex.com",
-      "express.53.com",
-      "franklin-street.com",
-      "fspnc.com",
-      "getprovide.com",
-      "http://api.comerica.com",
-      "http://cbc-qa.comerica.com",
-      "http://cbc.comerica.com",
-      "http://dataprivacy.comerica.com",
-      "http://dobotapp.org",
-      "http://fuse.bigdatahc.com",
-      "http://icw.dmzprod.r53comerica.net",
-      "http://mortgageadvisors.53.com",
-      "http://mts-fraudadapter.us.comerica.net",
-      "http://onlinecd.comerica.com",
-      "http://q1webbanking.comerica.com",
-      "http://q2webbanking.comerica.com",
-      "http://qa1-services.usdirectexpress.com",
-      "http://qa1-web.usdirectexpress.com",
-      "http://secure.franklin-street.com",
-      "http://services.usdirectexpress.com",
-      "http://sftp1.comerica.com",
-      "http://st2.comerica.com",
-      "http://stg.usdirectexpress.com",
-      "http://token.comerica.com",
-      "http://wealthconnect.comerica.com",
-      "http://web.usdirectexpress.com",
-      "http://webbanking.comerica.com",
-      "http://www.transactiontracking.com",
-      "http://www.usdirectexpress.com",
-      "https://ablreporter.53.com/",
-      "https://cdao.53.com/onboarding",
-      "https://commercialcard.53.com/",
-      "https://dpm.53.com/identityservice/identityservice.asmx",
-      "https://express.53.com/portal",
-      "https://globaltradedirect.53.com/",
-      "https://load-webescrow.info53.com",
-      "https://lqm.53.com/",
-      "https://myapps.53.com/app/fifththird_degreedcontractor_1/exk5q7jnnuzgrrdct4h7/sso/saml",
-      "https://onlinebanking.53.com/",
-      "https://openonline.53.com/",
-      "https://paypoint.us.comerica.net/bankvisibility/viewbankdashboard.do?param_methodkey:submit.view=link",
-      "https://pingfederate-admin-ocp-prd-bc3574.ocpf.info53.com/pingfederate/app",
-      "https://shipper-stage.info53.com/shipper/app/",
-      "https://slapmsp001.info53.com:9443",
-      "https://sys.express.53.com",
-      "https://wsde260n-1.info53.com:481/olb/#/login",
-      "ifsservices.com",
-      "lendeavor.com",
-      "locations.53.com",
-      "manageprovide.com",
-      "newline53.com",
-      "onlinebanking.53.com",
-      "r53comerica.net",
-      "sandbox.newline53.com",
-      "testprovide.com",
-      "usdirectexpress.com",
-      "www.53.com",
-      "zta.nube.53.com",
-      "ztc.nube.53.com"
-    ],
-    "outofscope_domains": [
-      "http://cloud.e.comerica.com",
-      "http://smallbusiness.comerica.com",
-      "http://smallbusinessuat.comerica.com"
     ],
     "issues_reported": [],
     "scamhit": "",

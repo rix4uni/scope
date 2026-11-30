@@ -1,10 +1,6 @@
 data-api.coindesk.com
 tools-api.cryptocompare.com
 marketplace.atlassian.com
-acorns.com
-*.acorns.com
-graphql.acorns.com
-pixpay.fr
 app.simple-reports.com
 *app.simple-reports.com
 aiven.io

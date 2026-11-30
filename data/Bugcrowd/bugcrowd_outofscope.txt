@@ -5,9 +5,6 @@ consensus2025.coindesk.com
 consensus-hongkong2025.coindesk.com
 data.coindesk.com
 developers.coindesk.com
-share.acorns.com
-grow.acorns.com
-store.acorns.com
 aquarium.aiven.io
 uptime.aiven.io
 video.aiven.io
@@ -676,6 +673,7 @@ proptrack.com.au
 widgets-api-sit.uat.proptrack.com
 avm-sit.uat.proptrack.com
 docs.requirementyogi.com
+requirementyogi.com
 id.atlassian.com
 *.resolution.de
 auth.simplisafe.com
