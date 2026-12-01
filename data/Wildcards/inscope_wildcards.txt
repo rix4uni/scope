@@ -1079,13 +1079,6 @@ sks-*.exo.io
 *.prd.mobilevikings.be
 *.monzo.com
 *.prod-ffs.io
-*.ninjakiwi.me
-*.nkstatic.com
-*.brightstaffing.be
-*.infino.be
-*.parentia.be
-*.easypay-group.com
-*.partena-professional.be
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de

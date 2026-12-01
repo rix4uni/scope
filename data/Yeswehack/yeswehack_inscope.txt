@@ -119,6 +119,12 @@ decathlon.be
 decathlon.pl
 decathlon.cz
 decathlon.ca
+decathlon.at
+decathlon.cl
+decathlon.co
+decathlon.ie
+decathlon.sk
+decathlon.mx
 decathlon.hu
 decathlon.ro
 decathlon.com.tr
@@ -315,6 +321,9 @@ api.pub1.infomaniak.cloud
 api.pub2.infomaniak.cloud
 s3.gva2.infomaniak.cloud
 s3.gva1.infomaniak.cloud
+yeswehack.staging.komoju.com
+doc.komoju.com
+multipay.staging.komoju-dev.com
 louisvuitton.com
 *.api.louisvuitton.com
 appgallery.huawei.com
