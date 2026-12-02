@@ -190,15 +190,14 @@
       "https://apps.apple.com/fr/app/decathlon-shopping/id1168607403",
       "https://play.google.com/store/apps/details?id=com.decathlon.app",
       "https://(navigate|engage|checkout|internal|cached-api|api).shoppingapp.decathlon.com/*",
-      "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca)/",
-      "https://www.decathlon.(hu|ro|com.tr)/"
+      "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/"
     ],
     "outofscope_domains": [
       "All domains, subdomains, apps not listed in-scope"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-01"
   },
   {
     "name": "DataDome Bot Bounty",
@@ -670,6 +669,25 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-13"
+  },
+  {
+    "name": "KOMOJU - Public Bug Bounty Program",
+    "program_url": "https://yeswehack.com/programs/komoju-public-bug-bounty-program",
+    "logo": "https://yeswehack.com/assets/images/favicon.ico",
+    "platform": "YesWeHack",
+    "reward": "$7000",
+    "inscope_domains": [
+      "https://yeswehack.staging.komoju.com",
+      "https://doc.komoju.com/docs/fields-overview",
+      "https://multipay.staging.komoju-dev.com"
+    ],
+    "outofscope_domains": [
+      "All domains or subdomains not listed in the above list of 'Scopes'",
+      "Account squatting, or registering accounts to prevent others from signing up, is out of scope."
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-01"
   },
   {
     "name": "Kiteworks Public Bug Bounty Program",
@@ -3929,40 +3947,6 @@
     "last_updated": "2026-10-23"
   },
   {
-    "name": "Ninja Kiwi Games Bug Bounty program",
-    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4125",
-    "inscope_domains": [
-      "analytics.ninjakiwi.com",
-      "api.ninjakiwi.com",
-      "guts.ninjakiwi.com",
-      "*.ninjakiwi.me",
-      "*.nkstatic.com",
-      "battles.tv",
-      "data.ninjakiwi.com",
-      "ninja.kiwi",
-      "ninjakiwi.com",
-      "alerts.ninjakiwi.com",
-      "boomer2.ninjakiwi.com",
-      "ct.ninjakiwi.com",
-      "mynk-dash.ninjakiwi.com",
-      "mynk.ninjakiwi.com",
-      "*.souparea.com"
-    ],
-    "outofscope_domains": [
-      "rancher.ninjakiwi.com",
-      "rancher.ninjakiwi.me",
-      "store.ninjakiwi.com",
-      "support.ninjakiwi.com",
-      "icarusadmin.ninjakiwi.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "NxtPort VDP",
     "program_url": "https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4084,24 +4068,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Partena Professional VDP",
-    "program_url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€0",
-    "inscope_domains": [
-      "*.brightstaffing.be",
-      "*.infino.be",
-      "*.parentia.be",
-      "*.easypay-group.com",
-      "*.partena-professional.be"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-30"
   },
   {
     "name": "PeopleCert VDP",
@@ -4778,7 +4744,20 @@
       "*.storebrand.no",
       "*.kron.no",
       "*.spp.se",
-      "*.kniftrygghet.no"
+      "*.kniftrygghet.no",
+      "storebrand.signature.api.prod.nobly.dk",
+      "storebrand.remoteapp.onbase.nobly.dk",
+      "storebrand.guacamoleprod.nobly.dk",
+      "api.contentflow.prod.storebrand.nobly.dk",
+      "storebrand.onbaseprod.nobly.dk",
+      "storebrand.app.onbaseprod.nobly.dk",
+      "storebrand.appmtls.onbaseprod.nobly.dk",
+      "storebrand.coco.api.onbasedev.nobly.dk",
+      "storebrand.coco.api.onbasetst.nobly.dk",
+      "storebrand.coco.onbasetst.nobly.dk",
+      "storebrand.onbasetst.nobly.dk",
+      "storebrand.app.onbasetst.nobly.dk",
+      "storebrand.appmtls.onbasetst.nobly.dk"
     ],
     "outofscope_domains": [
       "f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no",
@@ -4787,7 +4766,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-12"
+    "last_updated": "2026-12-01"
   },
   {
     "name": "Superdrug",
@@ -14376,16 +14355,17 @@
     "platform": "HackerOne",
     "reward": "-",
     "inscope_domains": [
-      "Fable 5.1",
+      "Fable 5.2",
       "Haiku Class Models",
       "Opus 5.5",
+      "Other Fable Class Models",
       "Other Opus Class Models",
       "Sonnet Class Models"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-16"
+    "last_updated": "2026-12-01"
   },
   {
     "name": "Epic Games VDP",
@@ -65324,6 +65304,58 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4125",
+    "inscope_domains": [
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "battles.tv",
+      "data.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com",
+      "alerts.ninjakiwi.com",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "*.souparea.com"
+    ],
+    "outofscope_domains": [
+      "rancher.ninjakiwi.com",
+      "rancher.ninjakiwi.me",
+      "store.ninjakiwi.com",
+      "support.ninjakiwi.com",
+      "icarusadmin.ninjakiwi.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Partena Professional VDP",
+    "program_url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.brightstaffing.be",
+      "*.infino.be",
+      "*.parentia.be",
+      "*.easypay-group.com",
+      "*.partena-professional.be"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-30"
+  },
+  {
     "name": "Here Technologies",
     "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -67573,24 +67605,6 @@
     ],
     "outofscope_domains": [
       "All domains or subdomains not listed in the above list of 'Scopes'"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "KOMOJU - Public Bug Bounty Program",
-    "program_url": "https://yeswehack.com/programs/komoju-public-bug-bounty-program",
-    "logo": "https://yeswehack.com/assets/images/favicon.ico",
-    "platform": "YesWeHack",
-    "reward": "$7000",
-    "inscope_domains": [
-      "https://yeswehack.staging.komoju.com",
-      "https://doc.komoju.com/docs/fields-overview"
-    ],
-    "outofscope_domains": [
-      "All domains or subdomains not listed in the above list of 'Scopes'",
-      "Account squatting, or registering accounts to prevent others from signing up, is out of scope."
     ],
     "issues_reported": [],
     "scamhit": "",

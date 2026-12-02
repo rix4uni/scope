@@ -354,6 +354,19 @@ cst2-*-*.cust.vodafone.cz
 *.sothebysrealty.com
 *.sqstitle.com
 *.trgc.com
+*.at.corporatetools.com
+*.at.two.one.corporatetools.com
+*api-v3*.corporatetools.com
+*api-v3*.onlineaccount
+*api-v3*.onlineaccount.net
+*staging*.corporatetools.com
+*staging*.epik.com
+*staging*.nameliquidate.com
+*test*.corporatetools.com
+*test*.epik.com
+*test*.nameliquidate.com
+*test*.onlineaccount
+*test*.onlineaccount.net
 *.hel.io
 *.plexlabs.io
 *.koho.ca
@@ -700,6 +713,7 @@ e.g.*.slackhq.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
+*.uphodl.com
 shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io
