@@ -132,6 +132,7 @@ careers.telenor.se
 *.play.ownit.se
 *.stream.telenor.se
 *.tv.telenor.se
+play-stb.ownit.se
 vdp.telenor.se
 *.bbcust.telenor.se
 *.cust.telenor.se

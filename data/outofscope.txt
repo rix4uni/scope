@@ -679,7 +679,6 @@ e.g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
-*.cineramabios.nl
 *.lxc.liferay.com
 *.monzo.me
 *.nexuzhealth.pro
@@ -968,6 +967,9 @@ blog-parceiros.ifood.com.br
 gogbackend.com
 godsunchained.com
 ropsten.imx.community
+powerpak.com
+medjobnetwork.com
+checkout.webmd.com
 irobot.com
 irobot.ca
 irobot.at
@@ -1115,6 +1117,7 @@ trust.octopus.com
 i.octopus.com
 ir.octopus.com
 shop.octopus.com
+portal.octopus.com
 personal.trexcloud.com
 1.oktapreview.com
 2.oktapreview.com
@@ -1428,6 +1431,7 @@ develop-app.ynab.com
 learn.ynab.com
 support.zendesk.com
 zendesk.com
+eid-service.de
 bundesdruckerei.de
 youniqx.com
 community.smartsheet.com
@@ -1481,6 +1485,8 @@ tena.com.sg
 tena.ph
 ai-answers.alpha.canada.ca
 ai-answers.cdssandbox.xyz
+app.login-connexion.canada.ca
+app.migration.login-connexion.canada.ca
 auth.login-connexion.canada.ca
 blawx.cdssandbox.xyz
 feedback-collection.cdssandbox.xyz
@@ -1771,6 +1777,13 @@ supabase.store
 supabase.sh
 advisoryworld.com
 issue-management.iontrading.com
+api-stage.pricerunner.com
+api-us.pricerunner.com
+api.pricerunner.com
+app.klarna.com
+jobs.pricerunner.com
+locker.klarna.com
+nuji.com
 docs.wallet.tg
 toncenter.walletbot.me
 wallet.helpscoutdocs.com
@@ -3669,15 +3682,6 @@ mail.gamma.be
 mail.gamma.nl
 mail.karwei.nl
 trismegistos.org
-dev.kinepolis.com
-helpdesk.landmarkcinemas.com
-jobs.kinepolis.com
-l.kinepolis.com
-openx.kinepolis.com
-shop.kinepolis.be
-shop.kinepolis.es
-shop.kinepolis.fr
-shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
@@ -3709,8 +3713,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net
@@ -3728,8 +3730,6 @@ internalshop.rivian.com
 media.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
@@ -3895,6 +3895,7 @@ tseflowscape.telenor.se
 merchportal.telenor.se
 villafiber.telenor.se
 careers.telenor.se
+play-stb.ownit.se
 vdp.telenor.se
 tc.ownit.se
 butik.vimla.se

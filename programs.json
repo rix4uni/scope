@@ -671,25 +671,6 @@
     "last_updated": "2026-11-13"
   },
   {
-    "name": "KOMOJU - Public Bug Bounty Program",
-    "program_url": "https://yeswehack.com/programs/komoju-public-bug-bounty-program",
-    "logo": "https://yeswehack.com/assets/images/favicon.ico",
-    "platform": "YesWeHack",
-    "reward": "$7000",
-    "inscope_domains": [
-      "https://yeswehack.staging.komoju.com",
-      "https://doc.komoju.com/docs/fields-overview",
-      "https://multipay.staging.komoju-dev.com"
-    ],
-    "outofscope_domains": [
-      "All domains or subdomains not listed in the above list of 'Scopes'",
-      "Account squatting, or registering accounts to prevent others from signing up, is out of scope."
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-01"
-  },
-  {
     "name": "Kiteworks Public Bug Bounty Program",
     "program_url": "https://yeswehack.com/programs/kiteworks-public-bug-bounty-program-1",
     "logo": "https://yeswehack.com/assets/images/favicon.ico",
@@ -1296,6 +1277,7 @@
       "*.play.ownit.se",
       "*.stream.telenor.se",
       "*.tv.telenor.se",
+      "play-stb.ownit.se",
       "vdp.telenor.se",
       "*.bbcust.telenor.se",
       "*.cust.telenor.se",
@@ -1316,7 +1298,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Tencent Bug Bounty Program",
@@ -1345,7 +1327,7 @@
     "program_url": "https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program",
     "logo": "https://yeswehack.com/assets/images/favicon.ico",
     "platform": "YesWeHack",
-    "reward": "$3500",
+    "reward": "$2000",
     "inscope_domains": [
       "https://thueringer-foerderportal.eu",
       "https://login.aufbaubank.de"
@@ -1356,7 +1338,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-23"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "VFS Global Bug Bounty Program",
@@ -1993,7 +1975,7 @@
     "program_url": "https://www.intigriti.com/programs/bpost/dummy/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "€1500",
+    "reward": "€0",
     "inscope_domains": [
       "www.bpost2.be",
       "imove.bpost.cloud",
@@ -2019,7 +2001,7 @@
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Bühler Group VDP",
@@ -3002,44 +2984,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Here Technologies",
-    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "HERE WeGo iOS",
-      "HERE WeGo Android",
-      "registry.service.api.platform.here.com",
-      "*.data.api.platform.here.com",
-      "*.metrics.platform.here.com",
-      "*.platform.here.com",
-      "search.hereapi.com",
-      "transit.hereapi.com",
-      "vector.hereapi.com",
-      "mobilitygraph.hereapi.com",
-      "*.router.hereapi.com",
-      "*.subp-router.hereapi.com",
-      "*.hereapi.com",
-      "account.api.here.com",
-      "account.here.com",
-      "listing.here.com",
-      "mapcreator.here.com",
-      "*.scbe.api.here.com",
-      "*.here.com",
-      "xyz.api.here.com",
-      "api.naksha.here.com",
-      "interactive.data.api.platform.here.com",
-      "Leaked/Compromised Employee Credentials",
-      "Leaked Service Credentials",
-      "All other related services owned by HERE"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-24"
-  },
-  {
     "name": "Het Laatste Nieuws",
     "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3365,81 +3309,6 @@
     ],
     "outofscope_domains": [
       "www.trismegistos.org"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Kinepolis Group",
-    "program_url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "*.klubcinema.fr",
-      "*.megatix.be  ",
-      "booking.mjrtheatres.com",
-      "extras.landmarkcinemas.com",
-      "identityserver.landmarkcinemas.com",
-      "kinepolis.megatix.be",
-      "luxfilmfestfilms.megatix.be",
-      "luxfilmfestproducts.megatix.be",
-      "luxfilmfesttickets.megatix.be",
-      "movieapi.kinepolis.megatix.be",
-      "tickets.kinepolis.be",
-      "tickets.kinepolis.ch",
-      "tickets.kinepolis.es",
-      "tickets.kinepolis.fr",
-      "tickets.kinepolis.lu",
-      "tickets.kinepolis.nl",
-      "userprofile-ui.landmarkcinemas.com",
-      "www.kinepolis.be ",
-      "www.kinepolis.ch ",
-      "www.kinepolis.com ",
-      "www.kinepolis.es ",
-      "www.kinepolis.fr ",
-      "www.kinepolis.lu ",
-      "www.kinepolis.nl ",
-      "www.landmarkcinemas.com",
-      "www.mjrtheatres.com",
-      "business.kinepolis.be",
-      "business.kinepolis.lu",
-      "business.kinepolis.nl",
-      "com.inthepocket.kinepolis",
-      "extras-acc.landmarkcinemas.com",
-      "https://movieclub-int.kinepolis.com",
-      "https://movienow-int.kinepolis.be/admin",
-      "https://shop-acc.kinepolis.be/",
-      "identityserver-acc.landmarkcinemas.com",
-      "kinepolis-studio.be",
-      "kinepolis/id368204284",
-      "nz.co.vista.android.movie.mjrtheatres",
-      "stage.landmarkcinemas.com",
-      "userprofile-acc.landmarkcinemas.com",
-      "www.kinepolis.biz",
-      "*.kinepolis.be",
-      "*.kinepolis.ch",
-      "*.kinepolis.com",
-      "*.kinepolis.fr",
-      "*.kinepolis.lu",
-      "*.kinepolis.nl",
-      "*.landmarkcinemas.com",
-      "*.mjrtheatres.com",
-      "522089287",
-      "egaming.kinepolis.es"
-    ],
-    "outofscope_domains": [
-      "*.cineramabios.nl",
-      "dev.kinepolis.com",
-      "helpdesk.landmarkcinemas.com",
-      "jobs.kinepolis.com",
-      "l.kinepolis.com",
-      "openx.kinepolis.com",
-      "shop.kinepolis.be ",
-      "shop.kinepolis.es",
-      "shop.kinepolis.fr ",
-      "shop.kinepolis.lu"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -3878,30 +3747,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "NVIDIA Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4292,72 +4137,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Posti Bug Bounty ",
-    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "rebl-ai-webchat-postikuori.azurewebsites.net",
-      "api.postikuori.posti.fi",
-      "cms.postikuori.posti.fi",
-      "admin.postikuori.posti.fi",
-      "iamapp.postikuori.posti.fi",
-      "iam.postikuori.posti.fi",
-      "etavarasto.posti.fi",
-      "postikuori.posti.fi",
-      "logout.id.posti.fi",
-      "mfa.posti.fi",
-      "id.posti.fi",
-      "orgadmin-ext.prd.account.posticloud.fi",
-      "developer.posti.com",
-      "www.posti.se",
-      "yritysmuutto.posti.fi",
-      "410789057",
-      "api.posti.fi",
-      "auth-service.posti.fi",
-      "cdn.posti.fi",
-      "connect.posti.fi",
-      "console.posti.com",
-      "elma.elma.fi",
-      "fi.itella.posti.android",
-      "gateway.posti.fi",
-      "https://kontakti.posti.fi",
-      "https://my.account.posti.fi",
-      "https://my.smartposti.ee/",
-      "https://my.smartposti.lt",
-      "https://my.smartposti.lv",
-      "https://oma.posti.fi/",
-      "https://printerdriver.posti.com/",
-      "https://pro.posti.fi",
-      "https://quicksight.aws.amazon.com",
-      "https://shop.posti.fi",
-      "https://tuleasiakkaaksi.posti.fi",
-      "https://www.posti.fi",
-      "https://www.smartposti.ee",
-      "https://www.smartposti.lt",
-      "https://www.smartposti.lv",
-      "https://www.webproteus.com/lpro-web/login",
-      "https://yrityksennoutopiste.posti.fi",
-      "jakelu.posti.fi",
-      "netposti.fi",
-      "nextshipping.posti.fi",
-      "partnerselfservice.posti.fi",
-      "picc.posti.fi",
-      "posti.com",
-      "tnt.posti.com",
-      "todentaminen.posti.fi",
-      "yhteystietoni.posti.fi"
-    ],
-    "outofscope_domains": [
-      "https://developer.posti.com/support-request",
-      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-17"
-  },
-  {
     "name": "Proof.com VDP",
     "program_url": "https://www.intigriti.com/programs/proof/proofvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4625,28 +4404,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-10"
-  },
-  {
-    "name": "Salto Home Solutions",
-    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "staging.api.danalock.com",
-      "Danalock Android",
-      "Danalock IOS",
-      "https://danalock.com/",
-      "https://staging.airbnb.danalock.com/login",
-      "https://api.danalock.com/swagger/index.html"
-    ],
-    "outofscope_domains": [
-      "https://api.danalock.com",
-      "https://dev.api.danalock.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-02"
   },
   {
     "name": "Salto Vulnerability Disclosure ",
@@ -8979,40 +8736,40 @@
     "platform": "Bugcrowd",
     "reward": "$2000",
     "inscope_domains": [
-      "██████████████████████████",
-      "██████████████████████",
-      "████████████████████████",
-      "██████████████████████",
-      "██████████████████████████",
-      "████████████████████",
-      "████████████████████████████",
-      "████████████████████████████████",
-      "█████████████████████",
-      "██████████████████████████",
-      "██████████████████████████",
-      "██████████████████████████████",
-      "██████████████████████████████",
-      "████████████████████████████████████",
-      "███████████████████████████████████████████████████████████████",
-      "████████████████████████████████████████████",
-      "█████████████████████████████████████████████████████████████████████████",
-      "███████████████████████████████████████████████████████████████",
-      "████████████████████████████████████████████████████████████████████",
-      "██████████████████████████████████████████████████████████",
-      "███████████████████████████████",
-      "██████████████████████████████",
-      "██████████████████████████████",
-      "██████████████████████████████████"
+      "https://www.carsdirect.com",
+      "https://pets.webmd.com",
+      "https://member.webmd.com",
+      "https://www.mdedge.com",
+      "https://accounts.webmd.com",
+      "https://powerpak.com",
+      "https://profreg.medscape.com",
+      "https://www.globalacademycme.com",
+      "https://www.webmd.com",
+      "https://login.medscape.com",
+      "https://portalv2.lh360.com",
+      "https://www.demandforced3.com/",
+      "https://www.internetbrands.com",
+      "https://ibconnect.internetbrands.com",
+      "https://exchange.pulsepoint.com/AdminPortal/AdminDashBoard.aspx",
+      "https://life.pulsepoint.com/Buyer/#/campaign",
+      "https://signal.pulsepoint.com/hcp365/#/dashboard/advertiser/6603/overview",
+      "https://life.pulsepoint.com/MediaPlanner/#/dashboard/targetview",
+      "https://signal.pulsepoint.com/hcpexplorer/#/dashboard/eventsExplorer",
+      "https://life.pulsepoint.com/EngagementAudience/#/dashboard",
+      "https://exchange.pulsepoint.com",
+      "https://lifeapi.pulsepoint.com",
+      "https://openapi.pulsepoint.com",
+      "https://openapitest.pulsepoint.com"
     ],
     "outofscope_domains": [
-      "███████",
-      "██████████████████████████████████████",
-      "█████████████████████████████",
-      "██████████████████████████"
+      "See PDF",
+      "https://www.powerpak.com/selectsurvey/",
+      "https://www.medjobnetwork.com",
+      "https://checkout.webmd.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-19"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "iRobot",
@@ -10579,11 +10336,12 @@
       "trust.octopus.com",
       "i.octopus.com",
       "ir.octopus.com",
-      "shop.octopus.com"
+      "shop.octopus.com",
+      "portal.octopus.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "oDesk ",
@@ -14191,6 +13949,10 @@
     "inscope_domains": [
       "d-you Wallet Android Test",
       "d-you Wallet iOS Test",
+      "https://pid-provider.bundesdruckerei.de/",
+      "https://pidp-tsl.pid-provider.bundesdruckerei.de/",
+      "https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/",
+      "https://preprod.pid-provider.bundesdruckerei.de/",
       "https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/status-lists",
       "https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/mdvm",
       "https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/pns",
@@ -14198,12 +13960,13 @@
       "https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/wpb"
     ],
     "outofscope_domains": [
-      "OOS: All domains from [*.]bundesdruckerei.de",
+      "OOS: All domains from [*.]eid-service.de",
+      "OOS: All other domains from [*.]bundesdruckerei.de",
       "OOS: All other domains from [*.]youniqx.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "GCash Vulnerability Disclosure",
@@ -15647,8 +15410,6 @@
       "api.forms-formulaires.alpha.canada.ca",
       "api.login-connexion.canada.ca",
       "api.migration.login-connexion.canada.ca",
-      "app.login-connexion.canada.ca",
-      "app.migration.login-connexion.canada.ca",
       "articles.alpha.canada.ca",
       "auth.cdssandbox.xyz",
       "auth.forms-formulaires.alpha.canada.ca",
@@ -15668,6 +15429,8 @@
       "All other assets",
       "ai-answers.alpha.canada.ca",
       "ai-answers.cdssandbox.xyz",
+      "app.login-connexion.canada.ca",
+      "app.migration.login-connexion.canada.ca",
       "auth.login-connexion.canada.ca",
       "blawx.cdssandbox.xyz",
       "feedback-collection.cdssandbox.xyz",
@@ -15678,7 +15441,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Bose (VDP)",
@@ -16834,7 +16597,10 @@
     "platform": "HackerOne",
     "reward": "-",
     "inscope_domains": [
+      "*.enerbank.com",
       "*.regions.com",
+      "*.regionsapps.com",
+      "*.rgbk.com",
       "*.sabal.com",
       "Regions Bank",
       "Regions Bank",
@@ -16858,7 +16624,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "1win",
@@ -21852,6 +21618,36 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-14"
+  },
+  {
+    "name": "Klarna",
+    "program_url": "https://hackerone.com/klarna",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.klarna.com",
+      "*.klarna.net",
+      "*.klarnacdn.net",
+      "*.pricerunner.com",
+      "Klarna Android App (com.myklarnamobile)",
+      "Klarna iOS App (com.klarna.app)",
+      "Merchant Portal",
+      "app.klarna.com"
+    ],
+    "outofscope_domains": [
+      "Kustom",
+      "https://api-stage.pricerunner.com/swagger-ui.html",
+      "https://api-us.pricerunner.com/swagger-ui.html",
+      "https://api.pricerunner.com/swagger-ui.html",
+      "https://app.klarna.com/us/api/connected_card_bff/",
+      "jobs.pricerunner.com",
+      "locker.klarna.com",
+      "nuji.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
   },
   {
     "name": "Unico IDtech",
@@ -45218,6 +45014,7 @@
       "dmc.johndeere.com",
       "dmd.deere.com",
       "dmz01.fw01.interfaces.news.kleemann.info",
+      "dncmdev.deere.com",
       "dns1.kleemann.info",
       "dns2.kleemann.info",
       "docs.harvestprofit.com",
@@ -46819,7 +46616,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Trendyol",
@@ -65184,7 +64981,6 @@
       "console.x.com",
       "cursor.com",
       "cursor.sh",
-      "grok-build-cli",
       "grok.com",
       "grokipedia.com",
       "money.x.com",
@@ -65196,11 +64992,12 @@
       "xadsacademy.com"
     ],
     "outofscope_domains": [
-      "authenticator.cursor.sh"
+      "authenticator.cursor.sh",
+      "grok-build-cli"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Cloudflare Public Bug Bounty",
@@ -65535,6 +65332,250 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "KOMOJU - Public Bug Bounty Program",
+    "program_url": "https://yeswehack.com/programs/komoju-public-bug-bounty-program",
+    "logo": "https://yeswehack.com/assets/images/favicon.ico",
+    "platform": "YesWeHack",
+    "reward": "$7000",
+    "inscope_domains": [
+      "https://yeswehack.staging.komoju.com",
+      "https://doc.komoju.com/docs/fields-overview",
+      "https://multipay.staging.komoju-dev.com"
+    ],
+    "outofscope_domains": [
+      "All domains or subdomains not listed in the above list of 'Scopes'",
+      "Account squatting, or registering accounts to prevent others from signing up, is out of scope."
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-01"
+  },
+  {
+    "name": "Here Technologies",
+    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "HERE WeGo iOS",
+      "HERE WeGo Android",
+      "registry.service.api.platform.here.com",
+      "*.data.api.platform.here.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "mobilitygraph.hereapi.com",
+      "*.router.hereapi.com",
+      "*.subp-router.hereapi.com",
+      "*.hereapi.com",
+      "account.api.here.com",
+      "account.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "*.scbe.api.here.com",
+      "*.here.com",
+      "xyz.api.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "Leaked/Compromised Employee Credentials",
+      "Leaked Service Credentials",
+      "All other related services owned by HERE"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-24"
+  },
+  {
+    "name": "Kinepolis Group",
+    "program_url": "https://www.intigriti.com/programs/kinepolis/website/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "*.klubcinema.fr",
+      "*.megatix.be  ",
+      "booking.mjrtheatres.com",
+      "extras.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis.megatix.be",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be ",
+      "www.kinepolis.ch ",
+      "www.kinepolis.com ",
+      "www.kinepolis.es ",
+      "www.kinepolis.fr ",
+      "www.kinepolis.lu ",
+      "www.kinepolis.nl ",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "extras-acc.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis/id368204284",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "userprofile-acc.landmarkcinemas.com",
+      "www.kinepolis.biz",
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.landmarkcinemas.com",
+      "*.mjrtheatres.com",
+      "522089287",
+      "egaming.kinepolis.es"
+    ],
+    "outofscope_domains": [
+      "*.cineramabios.nl",
+      "dev.kinepolis.com",
+      "helpdesk.landmarkcinemas.com",
+      "jobs.kinepolis.com",
+      "l.kinepolis.com",
+      "openx.kinepolis.com",
+      "shop.kinepolis.be ",
+      "shop.kinepolis.es",
+      "shop.kinepolis.fr ",
+      "shop.kinepolis.lu"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Posti Bug Bounty ",
+    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "rebl-ai-webchat-postikuori.azurewebsites.net",
+      "api.postikuori.posti.fi",
+      "cms.postikuori.posti.fi",
+      "admin.postikuori.posti.fi",
+      "iamapp.postikuori.posti.fi",
+      "iam.postikuori.posti.fi",
+      "etavarasto.posti.fi",
+      "postikuori.posti.fi",
+      "logout.id.posti.fi",
+      "mfa.posti.fi",
+      "id.posti.fi",
+      "orgadmin-ext.prd.account.posticloud.fi",
+      "developer.posti.com",
+      "www.posti.se",
+      "yritysmuutto.posti.fi",
+      "410789057",
+      "api.posti.fi",
+      "auth-service.posti.fi",
+      "cdn.posti.fi",
+      "connect.posti.fi",
+      "console.posti.com",
+      "elma.elma.fi",
+      "fi.itella.posti.android",
+      "gateway.posti.fi",
+      "https://kontakti.posti.fi",
+      "https://my.account.posti.fi",
+      "https://my.smartposti.ee/",
+      "https://my.smartposti.lt",
+      "https://my.smartposti.lv",
+      "https://oma.posti.fi/",
+      "https://printerdriver.posti.com/",
+      "https://pro.posti.fi",
+      "https://quicksight.aws.amazon.com",
+      "https://shop.posti.fi",
+      "https://tuleasiakkaaksi.posti.fi",
+      "https://www.posti.fi",
+      "https://www.smartposti.ee",
+      "https://www.smartposti.lt",
+      "https://www.smartposti.lv",
+      "https://www.webproteus.com/lpro-web/login",
+      "https://yrityksennoutopiste.posti.fi",
+      "jakelu.posti.fi",
+      "netposti.fi",
+      "nextshipping.posti.fi",
+      "partnerselfservice.posti.fi",
+      "picc.posti.fi",
+      "posti.com",
+      "tnt.posti.com",
+      "todentaminen.posti.fi",
+      "yhteystietoni.posti.fi"
+    ],
+    "outofscope_domains": [
+      "https://developer.posti.com/support-request",
+      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-17"
+  },
+  {
+    "name": "Salto Home Solutions",
+    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "staging.api.danalock.com",
+      "Danalock Android",
+      "Danalock IOS",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "https://api.danalock.com/swagger/index.html"
+    ],
+    "outofscope_domains": [
+      "https://api.danalock.com",
+      "https://dev.api.danalock.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "UZ Leuven",
@@ -66396,36 +66437,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-17"
-  },
-  {
-    "name": "Klarna",
-    "program_url": "https://hackerone.com/klarna",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "*.klarna.com",
-      "*.klarna.net",
-      "*.klarnacdn.net",
-      "*.pricerunner.com",
-      "Klarna Android App (com.myklarnamobile)",
-      "Klarna iOS App (com.klarna.app)",
-      "Merchant Portal",
-      "app.klarna.com"
-    ],
-    "outofscope_domains": [
-      "Kustom",
-      "https://api-stage.pricerunner.com/swagger-ui.html",
-      "https://api-us.pricerunner.com/swagger-ui.html",
-      "https://api.pricerunner.com/swagger-ui.html",
-      "https://app.klarna.com/us/api/connected_card_bff/",
-      "jobs.pricerunner.com",
-      "locker.klarna.com",
-      "nuji.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Water-Link",

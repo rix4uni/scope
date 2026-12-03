@@ -1,3 +1,4 @@
+eid-service.de
 bundesdruckerei.de
 youniqx.com
 community.smartsheet.com
@@ -64,6 +65,8 @@ tena.ph
 *.cdssandbox.xyz
 ai-answers.alpha.canada.ca
 ai-answers.cdssandbox.xyz
+app.login-connexion.canada.ca
+app.migration.login-connexion.canada.ca
 auth.login-connexion.canada.ca
 blawx.cdssandbox.xyz
 feedback-collection.cdssandbox.xyz
@@ -424,6 +427,13 @@ advisoryworld.com
 *.cyral.com
 *.varonis-preprod.com
 issue-management.iontrading.com
+api-stage.pricerunner.com
+api-us.pricerunner.com
+api.pricerunner.com
+app.klarna.com
+jobs.pricerunner.com
+locker.klarna.com
+nuji.com
 docs.wallet.tg
 toncenter.walletbot.me
 wallet.helpscoutdocs.com
