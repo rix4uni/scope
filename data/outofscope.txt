@@ -62,6 +62,7 @@ links*.nordvpn.com
 *.nuinternational.com
 *.nat-a.nubank.com.br
 *.octopus.app
+*.dev.octopus.com
 *.okta.com
 *.trexcloud.com
 *.onetrust.com
@@ -408,7 +409,6 @@ marketplace-*.freshworks.com
 *.travelguard.com
 *.fip.finra.org
 *.matic.network
-*.insight.ly
 *.aws.*
 *.dev
 *.cvs.com
@@ -679,6 +679,7 @@ e.g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
+*.cineramabios.nl
 *.lxc.liferay.com
 *.monzo.me
 *.nexuzhealth.pro
@@ -1098,9 +1099,10 @@ servicestage.nmfn.com
 servicetest.nmfn.com
 calculator.northwesternmutual.com
 gbpwealth.com
-mymhs.nmfn.com
 nmresearchlibrary.nml.com
 nwm.com
+m3.nml.com
+mymhs.nmfn.com
 sparks-financial.com
 theandersonfinancialgroupnm.com
 themint.org
@@ -1118,6 +1120,7 @@ i.octopus.com
 ir.octopus.com
 shop.octopus.com
 portal.octopus.com
+learning.octopus.com
 personal.trexcloud.com
 1.oktapreview.com
 2.oktapreview.com
@@ -2451,20 +2454,6 @@ roadmap.vendasta.com
 t.yesware.com
 vendasta.com
 yesware.com
-wearehackerone.com
-blog.insightly.com
-chloe.insightly.com
-play.google.com
-frontdoorproxy.insightly.com
-gmailaddon.insightly.com
-help.insightly.com
-insight.ly
-insightly.com
-my.insightly.com
-newsletter.insightly.com
-podapi.na1.insightly.com
-support.insightly.com
-webhook.insightly.com
 designsystems.com
 event.us-east-1.sws.siemens.com
 o0pv3l7chl.execute-api.us-east-1.amazonaws.com
@@ -2675,8 +2664,7 @@ api-staging.gocardless.com
 api.gocardless.com
 brand.gocardless.com
 connect.gocardless.com
-gc4x-api-sandbox.gocardless.com
-manage-sandbox.gocardless.com
+gc4x-api.gocardless.com
 gocardless-status.com
 status.gocardless.com
 incident.io
@@ -2694,8 +2682,6 @@ privacy.gocardless.com
 qbo-api.gocardless.com
 storybook.gocardless.io
 support.gocardless.com
-xero-sandbox.gocardless.com
-manage.gocardless
 xero-staging.gocardless.com
 xero.gocardless.com
 app.disputeprocessing-test.equifax.com
@@ -2747,6 +2733,7 @@ citymapper.com
 remix.com
 ridewithvia.com
 ridewithvia.okta.com
+wearehackerone.com
 asos-idcheck.capitalone.co.uk
 idcheck.capitalone.co.uk
 jamfproqa.capitalone.com
@@ -3682,6 +3669,15 @@ mail.gamma.be
 mail.gamma.nl
 mail.karwei.nl
 trismegistos.org
+dev.kinepolis.com
+helpdesk.landmarkcinemas.com
+jobs.kinepolis.com
+l.kinepolis.com
+openx.kinepolis.com
+shop.kinepolis.be
+shop.kinepolis.es
+shop.kinepolis.fr
+shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
@@ -3713,6 +3709,8 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
+developer.posti.com
+posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net
@@ -3896,6 +3894,7 @@ merchportal.telenor.se
 villafiber.telenor.se
 careers.telenor.se
 play-stb.ownit.se
+on.vimla.se
 vdp.telenor.se
 tc.ownit.se
 butik.vimla.se

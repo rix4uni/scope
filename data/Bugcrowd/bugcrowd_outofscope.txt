@@ -409,9 +409,10 @@ servicestage.nmfn.com
 servicetest.nmfn.com
 calculator.northwesternmutual.com
 gbpwealth.com
-mymhs.nmfn.com
 nmresearchlibrary.nml.com
 nwm.com
+m3.nml.com
+mymhs.nmfn.com
 sparks-financial.com
 theandersonfinancialgroupnm.com
 themint.org
@@ -432,6 +433,8 @@ i.octopus.com
 ir.octopus.com
 shop.octopus.com
 portal.octopus.com
+learning.octopus.com
+*.dev.octopus.com
 personal.trexcloud.com
 1.oktapreview.com
 2.oktapreview.com

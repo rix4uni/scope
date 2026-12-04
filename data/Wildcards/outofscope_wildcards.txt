@@ -62,6 +62,7 @@ links*.nordvpn.com
 *.nuinternational.com
 *.nat-a.nubank.com.br
 *.octopus.app
+*.dev.octopus.com
 *.okta.com
 *.trexcloud.com
 *.onetrust.com
@@ -408,7 +409,6 @@ marketplace-*.freshworks.com
 *.travelguard.com
 *.fip.finra.org
 *.matic.network
-*.insight.ly
 *.aws.*
 *.dev
 *.cvs.com
@@ -679,6 +679,7 @@ e.g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
+*.cineramabios.nl
 *.lxc.liferay.com
 *.monzo.me
 *.nexuzhealth.pro
