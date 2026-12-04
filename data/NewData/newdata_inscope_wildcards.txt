@@ -1,1 +1,2 @@
-*.datacamp.com
+*.topperpay.com
+*.uphold.com

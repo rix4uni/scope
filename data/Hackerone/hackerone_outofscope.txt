@@ -367,8 +367,6 @@ careers.msci.com
 *.hotmart.com
 *.teachable.com
 *ctf*.buildstaging.com
-hosted.mender.io
-staging.hosted.mender.io
 docs.stripe.com
 okta.whoop.com
 connect.com
