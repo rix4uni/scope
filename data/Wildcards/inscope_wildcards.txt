@@ -1001,6 +1001,7 @@ devdegree*.shopifycloud.com
 *.dpgmedia.be
 *.dpgmedia.nl
 *.dashlane.com
+*.datacamp.com
 *.demorgen.be
 *.volkskrant.nl
 *.digitalocean.com
@@ -1162,8 +1163,6 @@ sks-*.exo.io
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.topperpay.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk
