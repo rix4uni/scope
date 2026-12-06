@@ -680,7 +680,6 @@ e.g.*.slackhq.com
 *.configuratoren.nl
 *.zoofy.nl
 *.lxc.liferay.com
-*.monzo.me
 *.nexuzhealth.pro
 *.vectus.in
 *.pdq.com
@@ -3672,9 +3671,6 @@ libelle.nl
 actie.libelle.nl
 login.liferay.com
 support.lightspark.com
-community.monzo.com
-login.internal.monzo.com
-monzo.me
 static.nexuzhealth.com
 pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
