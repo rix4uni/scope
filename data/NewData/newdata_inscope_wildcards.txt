@@ -1,2 +1,3 @@
-*.topperpay.com
-*.uphold.com
+*.ninjakiwi.me
+*.nkstatic.com
+*.telegraph.co.uk

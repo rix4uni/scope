@@ -23,8 +23,6 @@ bugcrowd*.freshdesk.com
 *.db.fivetran.com
 *.hostgator.com.br
 *.hostgator.mx
-*.arubanetworks.com
-*.hpe.com
 *dev.ibotta.com
 *.ecomanda.com.br
 *.ecomanda.app

@@ -230,8 +230,6 @@ academy.hostgator.com
 hostgator.com.br
 *.hostgator.com.br
 *.hostgator.mx
-*.arubanetworks.com
-*.hpe.com
 myprotein.com.tr
 backend.ibotta.com
 ir.ibotta.com

@@ -23,8 +23,6 @@ bugcrowd*.freshdesk.com
 *.db.fivetran.com
 *.hostgator.com.br
 *.hostgator.mx
-*.arubanetworks.com
-*.hpe.com
 *dev.ibotta.com
 *.ecomanda.com.br
 *.ecomanda.app
@@ -1971,6 +1969,7 @@ training.palantir.com
 community.modernfertility.com
 login.ro.co
 ro.co
+plugins.jetbrains.com
 deribit.zendesk.com
 office.deribit.com
 support.deribit.com
@@ -2483,14 +2482,6 @@ faraday.atlassian.net
 help.evernote.com
 signrequest.com
 sr-staging-1.com
-api.lemlist.com
-api.taplio.com
-api.tweethunter.io
-lemwarm.com
-taplio.com
-tweethunter.io
-lemcal.com
-lemlist.com
 atp-exodus.com
 api-p.xoswap.com
 api.passkeys.network
@@ -3192,6 +3183,7 @@ svn.dyson.com
 test.oepay.dyson.cn
 view.dyson.com
 dyson.ovh
+hg.weblate.org
 help.lyst.com
 domainkey.kiwi.com
 domainkey.skypicker.com
@@ -3233,6 +3225,10 @@ stats.rubygems.org
 status.rubygems.org
 support.rubygems.org
 uptime.rubygems.org
+exavault.com
+files.com
+expandrive.com
+mover.files.com
 developers.files.com
 mail.files.com
 status.files.com
@@ -3676,6 +3672,11 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
+rancher.ninjakiwi.com
+rancher.ninjakiwi.me
+store.ninjakiwi.com
+support.ninjakiwi.com
+icarusadmin.ninjakiwi.com
 a.simplemdm.com
 personio.de
 personio.slack.com
@@ -3692,8 +3693,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net

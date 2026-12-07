@@ -1,4 +1,5 @@
 github.com
+eudi-hub.gov.de
 pid-provider.bundesdruckerei.de
 pidp-tsl.pid-provider.bundesdruckerei.de
 pidp-tsl.preprod.pid-provider.bundesdruckerei.de
@@ -1413,7 +1414,6 @@ feedback.mongodb.com
 charts.mongodb.com
 account.mongodb.com
 cloud.mongodb.com
-plugins.jetbrains.com
 marketplace.visualstudio.com
 mongodb.mongodb
 voyageai.com
@@ -2228,9 +2228,9 @@ mercadolibre.com.py
 mercadolibre.com.sv
 mercadolivre.com
 mercadopago.com.ec
-urbanclap.com
 urbancompany.com
-**partner.urbancompany.com
+partner.urbancompany.com
+urbanclap.com
 *.dev.remitly.com
 *.int.remitly.com
 ablink.info.remitly.com

@@ -81,7 +81,6 @@ casino.*.betmgm.com
 *.xyzbmojn.net
 *.kiln.it
 *.staging.gearset.com
-*.central.arubanetworks.com
 *.cultbeauty.co.uk
 *.lookfantastic.com
 *.myprotein.com
@@ -632,7 +631,6 @@ support*.earlywarning.com
 *.mercadopago.com.pe
 *.mercadopago.com.uy
 *.mlstatic.com
-**partner.urbancompany.com
 *.dev.remitly.com
 *.int.remitly.com
 *.flickr.com
@@ -1073,6 +1071,8 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
+*.ninjakiwi.me
+*.nkstatic.com
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
@@ -1124,6 +1124,7 @@ sks-*.exo.io
 *.savers.co.uk
 *.tempo-team.*
 *.theperfumeshop.com
+*.telegraph.co.uk
 *.toasttab.com
 *.xtrachef.com
 *.getsling.com

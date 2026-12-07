@@ -668,6 +668,7 @@ ro.co
 *.windstreamdeals.com
 *.windstreamoffers.com
 *.windstreamsmallbusiness.com
+plugins.jetbrains.com
 *.chattest.deribit.com
 deribit.zendesk.com
 office.deribit.com
@@ -1279,14 +1280,6 @@ sr-staging-1.com
 *.chealth.io
 *.currenthealth.com
 *.snap40.com
-api.lemlist.com
-api.taplio.com
-api.tweethunter.io
-lemwarm.com
-taplio.com
-tweethunter.io
-lemcal.com
-lemlist.com
 *.atp-exodus.com
 atp-exodus.com
 *.grateful.me
@@ -2141,6 +2134,7 @@ svn.dyson.com
 test.oepay.dyson.cn
 view.dyson.com
 dyson.ovh
+hg.weblate.org
 help.lyst.com
 domainkey.kiwi.com
 *.coupons.kiwi.com
@@ -2195,6 +2189,10 @@ stats.rubygems.org
 status.rubygems.org
 support.rubygems.org
 uptime.rubygems.org
+exavault.com
+files.com
+expandrive.com
+mover.files.com
 developers.files.com
 mail.files.com
 status.files.com

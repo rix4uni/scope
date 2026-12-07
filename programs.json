@@ -3890,6 +3890,40 @@
     "last_updated": "2026-10-23"
   },
   {
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4125",
+    "inscope_domains": [
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "battles.tv",
+      "data.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com",
+      "alerts.ninjakiwi.com",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "*.souparea.com"
+    ],
+    "outofscope_domains": [
+      "rancher.ninjakiwi.com",
+      "rancher.ninjakiwi.me",
+      "store.ninjakiwi.com",
+      "support.ninjakiwi.com",
+      "icarusadmin.ninjakiwi.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "NxtPort VDP",
     "program_url": "https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4156,72 +4190,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Posti Bug Bounty ",
-    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "rebl-ai-webchat-postikuori.azurewebsites.net",
-      "api.postikuori.posti.fi",
-      "cms.postikuori.posti.fi",
-      "admin.postikuori.posti.fi",
-      "iamapp.postikuori.posti.fi",
-      "iam.postikuori.posti.fi",
-      "etavarasto.posti.fi",
-      "postikuori.posti.fi",
-      "logout.id.posti.fi",
-      "mfa.posti.fi",
-      "id.posti.fi",
-      "orgadmin-ext.prd.account.posticloud.fi",
-      "developer.posti.com",
-      "www.posti.se",
-      "yritysmuutto.posti.fi",
-      "410789057",
-      "api.posti.fi",
-      "auth-service.posti.fi",
-      "cdn.posti.fi",
-      "connect.posti.fi",
-      "console.posti.com",
-      "elma.elma.fi",
-      "fi.itella.posti.android",
-      "gateway.posti.fi",
-      "https://kontakti.posti.fi",
-      "https://my.account.posti.fi",
-      "https://my.smartposti.ee/",
-      "https://my.smartposti.lt",
-      "https://my.smartposti.lv",
-      "https://oma.posti.fi/",
-      "https://printerdriver.posti.com/",
-      "https://pro.posti.fi",
-      "https://quicksight.aws.amazon.com",
-      "https://shop.posti.fi",
-      "https://tuleasiakkaaksi.posti.fi",
-      "https://www.posti.fi",
-      "https://www.smartposti.ee",
-      "https://www.smartposti.lt",
-      "https://www.smartposti.lv",
-      "https://www.webproteus.com/lpro-web/login",
-      "https://yrityksennoutopiste.posti.fi",
-      "jakelu.posti.fi",
-      "netposti.fi",
-      "nextshipping.posti.fi",
-      "partnerselfservice.posti.fi",
-      "picc.posti.fi",
-      "posti.com",
-      "tnt.posti.com",
-      "todentaminen.posti.fi",
-      "yhteystietoni.posti.fi"
-    ],
-    "outofscope_domains": [
-      "https://developer.posti.com/support-request",
-      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-17"
   },
   {
     "name": "Proof.com VDP",
@@ -5012,6 +4980,22 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "The Telegraph VDP",
+    "program_url": "https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.telegraph.co.uk",
+      "telegraphmediagroup.com",
+      "secure.telegraph.co.uk"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Toast VDP",
@@ -8477,42 +8461,6 @@
       "https://www.academy.hostgator.com",
       "https://www.hostgator.com.br",
       "*.hostgator.mx"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "HPE Networking Product Public Program",
-    "program_url": "https://bugcrowd.com/engagements/hpe-networking-product-public",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$5000",
-    "inscope_domains": [
-      "HPE Aruba Networking Wireless - AOS-10.7 and above Gateways (GW)",
-      "HPE Aruba Networking Wireless - AOS-10.7 and above Access Points (AP)",
-      "HPE Aruba Networking Central - New UI (see Scope Details)",
-      "ArubaOS-CX Switches",
-      "HPE Aruba Networking Wireless - AOS-8 Controllers",
-      "HPE Aruba Networking Wireless - AOS-8 Instant AP (IAP)",
-      "HPE Aruba Networking Wireless - AOS-10.4 Gateways (GW)",
-      "HPE Aruba Networking Wireless - AOS-10.4 Access Points (AP)",
-      "HPE Aruba Networking ClearPass Policy Manager",
-      "HPE Aruba Networking EdgeConnect SD-WAN Orchestrator",
-      "HPE Networking Instant On APs and supporting backend infrastructure",
-      "HPE Aruba Networking Fabric Composer",
-      "HPE Aruba Networking NetEdit",
-      "HPE Aruba Networking Private 5G",
-      "HPE Aruba Networking SSE",
-      "HPE Aruba Networking VIA",
-      "*.central.arubanetworks.com",
-      "Aruba AirWave AMP",
-      "Aruba InstantOn Switches",
-      "Aruba User Experience Insight Sensors"
-    ],
-    "outofscope_domains": [
-      "*.arubanetworks.com not in scope above - see in scope",
-      "*.hpe.com"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -13980,6 +13928,7 @@
     "inscope_domains": [
       "d-you Wallet Android Test",
       "d-you Wallet iOS Test",
+      "eudi-hub.gov.de",
       "https://pid-provider.bundesdruckerei.de/",
       "https://pidp-tsl.pid-provider.bundesdruckerei.de/",
       "https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/",
@@ -13997,7 +13946,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "GCash Vulnerability Disclosure",
@@ -20091,10 +20040,15 @@
       "https://github.com/circlefin/evm-cpn-contracts",
       "https://github.com/circlefin/evm-gateway-contracts",
       "https://github.com/circlefin/evm-xreserve-contracts",
+      "https://github.com/circlefin/fee-orchestrator-contracts",
+      "https://github.com/circlefin/hyperevm-circle-contracts",
       "https://github.com/circlefin/noble-fiattokenfactory",
+      "https://github.com/circlefin/seizure-registry-contracts",
       "https://github.com/circlefin/solana-cctp-contracts",
       "https://github.com/circlefin/solana-gateway-contracts",
+      "https://github.com/circlefin/sponsored-cctp-extension-contracts",
       "https://github.com/circlefin/stablecoin-aptos",
+      "https://github.com/circlefin/stablecoin-canton",
       "https://github.com/circlefin/stablecoin-evm",
       "https://github.com/circlefin/stablecoin-near",
       "https://github.com/circlefin/stablecoin-starknet",
@@ -20107,7 +20061,7 @@
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "LPL Financial VDP",
@@ -31349,7 +31303,6 @@
       "MongoDB Atlas Agent Engine ",
       "MongoDB Atlas Agent Engine CLI and First Party Libraries",
       "MongoDB Connectors",
-      "MongoDB IntelliJ Plugin",
       "MongoDB MCP Server",
       "MongoDB Owned GitHub Repositories",
       "MongoDB Partner Integrations",
@@ -31361,10 +31314,12 @@
       "VS Code Plugin",
       "voyageai.com"
     ],
-    "outofscope_domains": [],
+    "outofscope_domains": [
+      "MongoDB IntelliJ Plugin"
+    ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Ripio",
@@ -46938,6 +46893,8 @@
       "4.4.74.234",
       "4.79.22.110",
       "40.129.202.162",
+      "40.75.137.53",
+      "40.75.140.95",
       "40.83.138.117",
       "40.86.184.158",
       "45.61.25.242",
@@ -47853,7 +47810,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-19"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "BlackRock",
@@ -58430,33 +58387,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "lemlist",
-    "program_url": "https://hackerone.com/lemlist",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "app.lemcal.com",
-      "app.lemlist.com",
-      "app.lemwarm.com",
-      "app.taplio.com",
-      "app.tweethunter.io"
-    ],
-    "outofscope_domains": [
-      "api.lemlist.com",
-      "api.taplio.com",
-      "api.tweethunter.io",
-      "lemwarm.com",
-      "taplio.com",
-      "tweethunter.io",
-      "www.lemcal.com",
-      "www.lemlist.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Exodus",
     "program_url": "https://hackerone.com/exodus",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -59488,6 +59418,11 @@
       "*.boavistaservicos.com.br",
       "*.bvsnet.com.br",
       "*.certificadoboavista.com.br",
+      "*.circuloapps.com",
+      "*.circuloapps.mx",
+      "*.circulodecredito.com.mx",
+      "*.circulodeinnovacion.com",
+      "*.circulodeinnovacion.com.mx",
       "*.creditapps.com.au",
       "*.datacredito.com",
       "*.datacredito.com.do",
@@ -59526,6 +59461,8 @@
       "*.paynetonline.us,*.paynetonline.ca,*.paynetonline.com,*.paynetonline.site,*.paynetonline.mobi",
       "*.redeverdeamarela.com.br",
       "*.scpcnet.com.br",
+      "*.solicita-tu-credito.com",
+      "*.solicituddigital.com",
       "*.talx.com",
       "*.vedaadvantage.com",
       "*.vedaadvantage.com.au",
@@ -59772,7 +59709,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "ForeScout Technologies",
@@ -60686,10 +60623,16 @@
     "platform": "HackerOne",
     "reward": "$$$",
     "inscope_domains": [
+      " Other Urban Company properties and passive findings on non-production hosts",
       "1032480595",
       "982922982",
+      "Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3",
       "com.urbanclap.provider",
       "com.urbanclap.urbanclap",
+      "partner.urbancompany.com",
       "www.urbanclap.com",
       "www.urbancompany.com"
     ],
@@ -60698,7 +60641,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Remitly",
@@ -62958,6 +62901,27 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Weblate",
+    "program_url": "https://hackerone.com/weblate",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "hosted.weblate.org",
+      "https://github.com/WeblateOrg/docker",
+      "https://github.com/WeblateOrg/translation-finder",
+      "https://github.com/WeblateOrg/weblate",
+      "https://github.com/WeblateOrg/website",
+      "https://github.com/WeblateOrg/wlc"
+    ],
+    "outofscope_domains": [
+      "hg.weblate.org"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-06"
+  },
+  {
     "name": "Disclosure Assistance",
     "program_url": "https://hackerone.com/disclosure-assistance",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -63184,6 +63148,24 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "Brave Browser Desktop",
+      "Brave websites",
+      "com.brave.browser",
+      "com.brave.ios.browser",
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "PortSwigger Web Security",
     "program_url": "https://hackerone.com/portswigger",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -63256,14 +63238,17 @@
       "your-assigned-subdomain.hosted-by-files.com"
     ],
     "outofscope_domains": [
+      "ExaVault (exavault.com and all ExaVault software)",
+      "ExpanDrive (expandrive.com and the ExpanDrive app)",
       "In-App AI Assistant",
+      "Mover (mover.files.com)",
       "developers.files.com",
       "mail.files.com",
       "status.files.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "OWOX, Inc.",
@@ -64879,7 +64864,7 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "X / xAI",
+    "name": "SpaceXSI",
     "program_url": "https://hackerone.com/spacexsi",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
     "platform": "HackerOne",
@@ -64923,7 +64908,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Cloudflare Public Bug Bounty",
@@ -65260,6 +65245,182 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Posti Bug Bounty ",
+    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "rebl-ai-webchat-postikuori.azurewebsites.net",
+      "api.postikuori.posti.fi",
+      "cms.postikuori.posti.fi",
+      "admin.postikuori.posti.fi",
+      "iamapp.postikuori.posti.fi",
+      "iam.postikuori.posti.fi",
+      "etavarasto.posti.fi",
+      "postikuori.posti.fi",
+      "logout.id.posti.fi",
+      "mfa.posti.fi",
+      "id.posti.fi",
+      "orgadmin-ext.prd.account.posticloud.fi",
+      "developer.posti.com",
+      "www.posti.se",
+      "yritysmuutto.posti.fi",
+      "410789057",
+      "api.posti.fi",
+      "auth-service.posti.fi",
+      "cdn.posti.fi",
+      "connect.posti.fi",
+      "console.posti.com",
+      "elma.elma.fi",
+      "fi.itella.posti.android",
+      "gateway.posti.fi",
+      "https://kontakti.posti.fi",
+      "https://my.account.posti.fi",
+      "https://my.smartposti.ee/",
+      "https://my.smartposti.lt",
+      "https://my.smartposti.lv",
+      "https://oma.posti.fi/",
+      "https://printerdriver.posti.com/",
+      "https://pro.posti.fi",
+      "https://quicksight.aws.amazon.com",
+      "https://shop.posti.fi",
+      "https://tuleasiakkaaksi.posti.fi",
+      "https://www.posti.fi",
+      "https://www.smartposti.ee",
+      "https://www.smartposti.lt",
+      "https://www.smartposti.lv",
+      "https://www.webproteus.com/lpro-web/login",
+      "https://yrityksennoutopiste.posti.fi",
+      "jakelu.posti.fi",
+      "netposti.fi",
+      "nextshipping.posti.fi",
+      "partnerselfservice.posti.fi",
+      "picc.posti.fi",
+      "posti.com",
+      "tnt.posti.com",
+      "todentaminen.posti.fi",
+      "yhteystietoni.posti.fi"
+    ],
+    "outofscope_domains": [
+      "https://developer.posti.com/support-request",
+      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-17"
+  },
+  {
+    "name": "HPE Networking Product Public Program",
+    "program_url": "https://bugcrowd.com/engagements/hpe-networking-product-public",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$5000",
+    "inscope_domains": [
+      "HPE Aruba Networking Wireless - AOS-10.7 and above Gateways (GW)",
+      "HPE Aruba Networking Wireless - AOS-10.7 and above Access Points (AP)",
+      "HPE Aruba Networking Central - New UI (see Scope Details)",
+      "ArubaOS-CX Switches",
+      "HPE Aruba Networking Wireless - AOS-8 Controllers",
+      "HPE Aruba Networking Wireless - AOS-8 Instant AP (IAP)",
+      "HPE Aruba Networking Wireless - AOS-10.4 Gateways (GW)",
+      "HPE Aruba Networking Wireless - AOS-10.4 Access Points (AP)",
+      "HPE Aruba Networking ClearPass Policy Manager",
+      "HPE Aruba Networking EdgeConnect SD-WAN Orchestrator",
+      "HPE Networking Instant On APs and supporting backend infrastructure",
+      "HPE Aruba Networking Fabric Composer",
+      "HPE Aruba Networking NetEdit",
+      "HPE Aruba Networking Private 5G",
+      "HPE Aruba Networking SSE",
+      "HPE Aruba Networking VIA",
+      "*.central.arubanetworks.com",
+      "Aruba AirWave AMP",
+      "Aruba InstantOn Switches",
+      "Aruba User Experience Insight Sensors"
+    ],
+    "outofscope_domains": [
+      "*.arubanetworks.com not in scope above - see in scope",
+      "*.hpe.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "lemlist",
+    "program_url": "https://hackerone.com/lemlist",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "app.lemcal.com",
+      "app.lemlist.com",
+      "app.lemwarm.com",
+      "app.taplio.com",
+      "app.tweethunter.io"
+    ],
+    "outofscope_domains": [
+      "api.lemlist.com",
+      "api.taplio.com",
+      "api.tweethunter.io",
+      "lemwarm.com",
+      "taplio.com",
+      "tweethunter.io",
+      "www.lemcal.com",
+      "www.lemlist.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "X / xAI",
+    "program_url": "https://hackerone.com/spacexsi",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.grok.com",
+      "*.twimg.com",
+      "*.twitter.com",
+      "*.vine.co",
+      "*.x.ai",
+      "*.x.com",
+      "Grok Bot Desktop",
+      "Grok Build Desktop",
+      "X Pixel Helper (Chrome Extension)",
+      "accounts.x.ai",
+      "ai.x.GrokApp",
+      "ai.x.grok",
+      "ai.x.grok.bot",
+      "chat.x.com",
+      "co.anysphere.cursor",
+      "co.anysphere.sand",
+      "com.atebits.Tweetie2",
+      "com.twitter.android",
+      "console.x.ai",
+      "console.x.com",
+      "cursor.com",
+      "cursor.sh",
+      "grok-build-cli",
+      "grok.com",
+      "grokipedia.com",
+      "money.x.com",
+      "pscp.tv",
+      "spacexsi.com",
+      "t.co",
+      "x.ai",
+      "x.com",
+      "xadsacademy.com"
+    ],
+    "outofscope_domains": [
+      "authenticator.cursor.sh"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-04"
+  },
+  {
     "name": "Monzo Public Bug Bounty Program",
     "program_url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -65485,24 +65646,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-25"
-  },
-  {
-    "name": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "Brave Browser Desktop",
-      "Brave websites",
-      "com.brave.browser",
-      "com.brave.ios.browser",
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Stellar.org",
@@ -65795,40 +65938,6 @@
     "last_updated": "2026-12-01"
   },
   {
-    "name": "Ninja Kiwi Games Bug Bounty program",
-    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4125",
-    "inscope_domains": [
-      "analytics.ninjakiwi.com",
-      "api.ninjakiwi.com",
-      "guts.ninjakiwi.com",
-      "*.ninjakiwi.me",
-      "*.nkstatic.com",
-      "battles.tv",
-      "data.ninjakiwi.com",
-      "ninja.kiwi",
-      "ninjakiwi.com",
-      "alerts.ninjakiwi.com",
-      "boomer2.ninjakiwi.com",
-      "ct.ninjakiwi.com",
-      "mynk-dash.ninjakiwi.com",
-      "mynk.ninjakiwi.com",
-      "*.souparea.com"
-    ],
-    "outofscope_domains": [
-      "rancher.ninjakiwi.com",
-      "rancher.ninjakiwi.me",
-      "store.ninjakiwi.com",
-      "support.ninjakiwi.com",
-      "icarusadmin.ninjakiwi.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Partena Professional VDP",
     "program_url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -65845,27 +65954,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-30"
-  },
-  {
-    "name": "Weblate",
-    "program_url": "https://hackerone.com/weblate",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "hosted.weblate.org",
-      "https://github.com/WeblateOrg/docker",
-      "https://github.com/WeblateOrg/translation-finder",
-      "https://github.com/WeblateOrg/weblate",
-      "https://github.com/WeblateOrg/website",
-      "https://github.com/WeblateOrg/wlc"
-    ],
-    "outofscope_domains": [
-      "hg.weblate.org"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-06"
   },
   {
     "name": "Venly",

@@ -5,10 +5,15 @@ https://github.com/circlefin/evm-cctp-contracts
 https://github.com/circlefin/evm-cpn-contracts
 https://github.com/circlefin/evm-gateway-contracts
 https://github.com/circlefin/evm-xreserve-contracts
+https://github.com/circlefin/fee-orchestrator-contracts
+https://github.com/circlefin/hyperevm-circle-contracts
 https://github.com/circlefin/noble-fiattokenfactory
+https://github.com/circlefin/seizure-registry-contracts
 https://github.com/circlefin/solana-cctp-contracts
 https://github.com/circlefin/solana-gateway-contracts
+https://github.com/circlefin/sponsored-cctp-extension-contracts
 https://github.com/circlefin/stablecoin-aptos
+https://github.com/circlefin/stablecoin-canton
 https://github.com/circlefin/stablecoin-evm
 https://github.com/circlefin/stablecoin-near
 https://github.com/circlefin/stablecoin-starknet
@@ -132,6 +137,7 @@ https://github.com/plaid/plaid-link-ios
 https://github.com/plaid/plaid-ruby
 https://github.com/plaid/react-native-plaid-link-sdk
 https://github.com/plaid/react-plaid-link
+https://github.com/brave/*,
 https://github.com/Shopify
 https://github.com/cdnjs/cdnjs
 https://github.com/cloudflare
