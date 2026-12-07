@@ -141,6 +141,11 @@ media.nexuzhealth.be
 idp-contact.nexuzhealth.be
 *.nexuzhealth.pro
 *.vectus.in
+a.simplemdm.com
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 personio.de
 personio.slack.com
 statuspage.personio.de
@@ -156,6 +161,8 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
+developer.posti.com
+posti.fi
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
