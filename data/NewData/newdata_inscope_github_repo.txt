@@ -1,6 +1,1 @@
-https://github.com/circlefin/fee-orchestrator-contracts
-https://github.com/circlefin/hyperevm-circle-contracts
-https://github.com/circlefin/seizure-registry-contracts
-https://github.com/circlefin/sponsored-cctp-extension-contracts
-https://github.com/circlefin/stablecoin-canton
-https://github.com/brave/*,
+https://github.com/omise

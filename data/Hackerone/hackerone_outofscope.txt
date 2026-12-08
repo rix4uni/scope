@@ -250,6 +250,7 @@ rooms.docusign.com
 accounts.britishairways.com
 holiday.britishairways.com
 regionstest.com
+regionssecuremail.regions.com
 *.partners.wavelo.com
 *.tucows.com
 partners.wavelo.com
@@ -1280,6 +1281,14 @@ sr-staging-1.com
 *.chealth.io
 *.currenthealth.com
 *.snap40.com
+api.lemlist.com
+api.taplio.com
+api.tweethunter.io
+lemwarm.com
+taplio.com
+tweethunter.io
+lemcal.com
+lemlist.com
 *.atp-exodus.com
 atp-exodus.com
 *.grateful.me
@@ -1660,6 +1669,7 @@ blog.urbancompany.com
 blog.urbanclap.com
 sherlock.urbanclap.com
 sherlock.urbancompany.com
+event-api.urbanclap.com
 ops.urbanclap.com
 ops.urbancompany.com
 configs.urbanclap.com
@@ -2359,6 +2369,7 @@ awscpasslab.booking.com
 business.booking.com
 *.business.booking.com
 cpass.booking.com
+cruises.booking.com
 desk-demo-api.fareharbor.engineering
 desk-demo.fareharbor.engineering
 fareharbor.com

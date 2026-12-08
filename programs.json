@@ -1324,24 +1324,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Thüringer Aufbaubank Bug Bounty Program",
-    "program_url": "https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program",
-    "logo": "https://yeswehack.com/assets/images/favicon.ico",
-    "platform": "YesWeHack",
-    "reward": "$2000",
-    "inscope_domains": [
-      "https://thueringer-foerderportal.eu",
-      "https://login.aufbaubank.de"
-    ],
-    "outofscope_domains": [
-      "All domains not listed In-Scope",
-      "All 3rd parties are out of scope"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-03"
-  },
-  {
     "name": "VFS Global Bug Bounty Program",
     "program_url": "https://yeswehack.com/programs/vfs-global-bug-bounty-program",
     "logo": "https://yeswehack.com/assets/images/favicon.ico",
@@ -1590,7 +1572,7 @@
     "program_url": "https://www.intigriti.com/programs/aikido/aikido/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "€2500",
+    "reward": "€3000",
     "inscope_domains": [
       "app.aikido.dev"
     ],
@@ -1599,7 +1581,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Algemeen Dagblad",
@@ -1620,6 +1602,46 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
+  },
+  {
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4000",
+    "inscope_domains": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "outofscope_domains": [
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Altera",
+    "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$4000",
+    "inscope_domains": [
+      "Firmware",
+      "Hardware",
+      "FPGA Solution Development Tools and Utilities",
+      "Software",
+      "Non Altera Products"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-14"
   },
   {
     "name": "Arbonia VDP program",
@@ -2831,23 +2853,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Fing Bug Bounty Program",
-    "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€3500",
-    "inscope_domains": [
-      "service.fing.com",
-      "app.fing.com",
-      "Fing desktop",
-      "www.fing.com*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Fluvius",
     "program_url": "https://www.intigriti.com/programs/fluvius/fluvius/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3726,30 +3731,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "NVIDIA Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3870,40 +3851,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-23"
-  },
-  {
-    "name": "Ninja Kiwi Games Bug Bounty program",
-    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4125",
-    "inscope_domains": [
-      "analytics.ninjakiwi.com",
-      "api.ninjakiwi.com",
-      "guts.ninjakiwi.com",
-      "*.ninjakiwi.me",
-      "*.nkstatic.com",
-      "battles.tv",
-      "data.ninjakiwi.com",
-      "ninja.kiwi",
-      "ninjakiwi.com",
-      "alerts.ninjakiwi.com",
-      "boomer2.ninjakiwi.com",
-      "ct.ninjakiwi.com",
-      "mynk-dash.ninjakiwi.com",
-      "mynk.ninjakiwi.com",
-      "*.souparea.com"
-    ],
-    "outofscope_domains": [
-      "rancher.ninjakiwi.com",
-      "rancher.ninjakiwi.me",
-      "store.ninjakiwi.com",
-      "support.ninjakiwi.com",
-      "icarusadmin.ninjakiwi.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "NxtPort VDP",
@@ -5088,6 +5035,67 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
+  },
+  {
+    "name": "TrueLayer",
+    "program_url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€6000",
+    "inscope_domains": [
+      "api.truelayer[-sandbox].com",
+      "api.mtls.truelayer[-sandbox].com",
+      "auth.truelayer[-sandbox].com",
+      "auth.mtls.truelayer[-sandbox].com",
+      "app.truelayer[-sandbox].com",
+      "login-api.truelayer[-sandbox].com",
+      "login.truelayer[-sandbox].com",
+      "onboarding-api.truelayer.com",
+      "pay-api.truelayer[-sandbox].com",
+      "pay.truelayer[-sandbox].com",
+      "paydirect.truelayer[-sandbox].com",
+      "payment.truelayer[-sandbox].com",
+      "payments-experience-api.truelayer[-sandbox].com",
+      "user-authentication-api.truelayer[-sandbox].com",
+      "users-api.truelayer.com",
+      "C# SDK",
+      "console-backend.truelayer[-sandbox].com",
+      "console.truelayer[-sandbox].com",
+      "sftp.reports.truelayer.com",
+      "Java SDK",
+      "PHP SDK",
+      "TrueLayer for Magento (Magento plugin)",
+      "shopify-admin.truelayer.com",
+      "shop-pay-app-api.truelayer.com",
+      "truelayer-signing",
+      "webhooks.truelayer[-sandbox].com",
+      "*.truelayer.cloud",
+      "*.truelayer.com",
+      "*.truelayer.io",
+      "mcp.truelayer.com",
+      "iOS SDK",
+      "React Native SDK",
+      "Web SDK",
+      "Rust SDK"
+    ],
+    "outofscope_domains": [
+      "trust.truelayer.com",
+      "TrueLayer for WooCommerce (WordPress plugin)",
+      "banks.truelayer.com",
+      "careers.truelayer.com",
+      "docs.truelayer.com",
+      "docs.houston.truelayer.com",
+      "https://truelayer.com/contact/",
+      "index.truelayer.com",
+      "info.truelayer.com",
+      "signin.truelayer.com",
+      "support.truelayer.com",
+      "status.truelayer.com",
+      "truelayer.zendesk.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-08"
   },
   {
     "name": "TrueLayer VDP",
@@ -8486,12 +8494,12 @@
       "https://hytale.com/",
       "3rd Party Integrations (Hytale-side issues only)",
       "https://hytale.dev/",
-      "http://arcanitegames.ca/"
+      "http://hytale.dev"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Ibotta",
@@ -8933,15 +8941,12 @@
       "https://marketplace.atlassian.com/apps/1215262/k-sso-saml-sso-oauth-kerberos-user-management-for-bamboo?hosting=datacenter&tab=overview",
       "https://marketplace.atlassian.com/apps/1213019/k-sso-saml-sso-oauth-kerberos-user-management-for-bitbucket?hosting=datacenter",
       "https://marketplace.atlassian.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1233591/kantega-user-management-license-optimizer-for-confluence?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1230481/kantega-user-management-license-optimizer-for-jira?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1228920/issue-work-item-summary-description-templates-for-jira?hosting=cloud&tab=overview"
+      "https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-26"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Keeper Security Public Bounty Program",
@@ -16581,11 +16586,12 @@
       "sabal.com"
     ],
     "outofscope_domains": [
-      "http://regionstest.com"
+      "http://regionstest.com",
+      "regionssecuremail.regions.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "1win",
@@ -17682,22 +17688,6 @@
       "Support System",
       "okta.whoop.com"
     ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Hex",
-    "program_url": "https://hackerone.com/hex",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "https://*.hex.tech",
-      "https://app.hex.tech",
-      "https://hex.tech"
-    ],
-    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -32108,6 +32098,26 @@
       "Schlage LE/LEB",
       "Schlage NDE/NDEB",
       "SimonsVoss AX Manager",
+      "SimonsVoss Block Lock 3066",
+      "SimonsVoss Digital Cylinder",
+      "SimonsVoss FORTLOX Cylinder",
+      "SimonsVoss FORTLOX Key",
+      "SimonsVoss GatewayNode",
+      "SimonsVoss LockNode",
+      "SimonsVoss Locking System Management",
+      "SimonsVoss PinCode",
+      "SimonsVoss RouterNode",
+      "SimonsVoss SmartBridge",
+      "SimonsVoss SmartCD.MP",
+      "SimonsVoss SmartCD2.G2",
+      "SimonsVoss SmartHandle",
+      "SimonsVoss SmartLocker AX",
+      "SimonsVoss SmartOutput Module",
+      "SimonsVoss SmartRelay",
+      "SimonsVoss SmartStick AX",
+      "SimonsVoss Transponder",
+      "SimonsVoss USB Programming Device",
+      "SimonsVoss WaveNet",
       "Smart Software 4",
       "Stanley Access Technologies Bluetooth Adapter Kit",
       "Stanley Access Technologies MC521 Controller",
@@ -32145,9 +32155,13 @@
       "com.schlage.engage",
       "com.schlage.overtur",
       "com.schlage.overtur",
+      "com.simonsvoss.ax2go",
+      "com.simonsvoss.ax2go",
       "com.simonsvoss.mobilekey.adminapp",
       "com.simonsvoss.mobilekey.adminapp",
       "com.simonsvoss.mobilekey.key4android",
+      "com.simonsvoss.sync2go",
+      "com.simonsvoss.sync2go",
       "com.stanleyaccesstechnologies.iqtoolbox",
       "https://apps.apple.com/au/app/schlage-breeze-guest/id1533768823",
       "https://apps.apple.com/au/app/schlage-breeze-hotel/id1533768772",
@@ -32182,8 +32196,6 @@
       "https://play.google.com/store/apps/details?id=com.schlage.overtur",
       "https://play.google.com/store/apps/details?id=com.schlage.smart",
       "https://play.google.com/store/apps/details?id=com.schlageabode.lock&hl=en_NZ",
-      "https://play.google.com/store/apps/details?id=com.simonsvoss.mobilekey.adminapp",
-      "https://play.google.com/store/apps/details?id=com.simonsvoss.mobilekey.key4android",
       "https://play.google.com/store/apps/details?id=com.sp_expert_connect.app",
       "https://play.google.com/store/apps/details?id=com.yonomi",
       "https://play.google.com/store/apps/details?id=com.yudu.kryptonite.na&hl=en_US&gl=US",
@@ -32222,7 +32234,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-19"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Wickr",
@@ -44645,6 +44657,7 @@
       "api-meubanco.deere.com",
       "api-pay-qual.deere.com",
       "api-qual-casemanagement-financeconnect.deere.com",
+      "api-space-viewer-devl.tal.deere.com",
       "api-trade-mgmt.supplymgmt-tariffs-devl-vpn.use1.e15.c01.johndeerecloud.com",
       "api-us-devl-e00.deere.com",
       "api-us-prod-e00.deere.com",
@@ -44741,6 +44754,7 @@
       "bantotal-ar-cert.deere.com",
       "bantotal-ar-prod.deere.com",
       "barcode.johndeereandco.com",
+      "barcodeapi.deere.com",
       "beaconx.deere.com",
       "bearflagrobotics.com",
       "beneficios-feria.com",
@@ -45749,6 +45763,7 @@
       "revalwebinterface.deere.com",
       "rewards.deere.com",
       "rf.dev.myvirtualsuper.com",
+      "rg-node.devl.myvirtualsuper.com",
       "rico-manager-admin-dev.services.wirtgen-group.com",
       "rico-manager-admin.services.wirtgen-group.com",
       "rico-manager-control-dev.services.wirtgen-group.com",
@@ -45904,6 +45919,7 @@
       "solutionviewer.deere.com",
       "sonar13.marketing-devl.us.e06.c01.johndeerecloud.com",
       "sonarqube.nprd-exco.deere.com",
+      "space-viewer.mfg-emerging-technologies-devl-floating.us.e11.c01.johndeerecloud.com",
       "spark.ai",
       "sparkai.co",
       "sprayers-ws-dev.bluerivertech.com",
@@ -46566,7 +46582,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Trendyol",
@@ -58370,6 +58386,33 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "lemlist",
+    "program_url": "https://hackerone.com/lemlist",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "app.lemcal.com",
+      "app.lemlist.com",
+      "app.lemwarm.com",
+      "app.taplio.com",
+      "app.tweethunter.io"
+    ],
+    "outofscope_domains": [
+      "api.lemlist.com",
+      "api.taplio.com",
+      "api.tweethunter.io",
+      "lemwarm.com",
+      "taplio.com",
+      "tweethunter.io",
+      "www.lemcal.com",
+      "www.lemlist.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Exodus",
     "program_url": "https://hackerone.com/exodus",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -62679,6 +62722,26 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Omise",
+    "program_url": "https://hackerone.com/omise",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "api.omise.co",
+      "dashboard.omise.co",
+      "github.com",
+      "offsite.omise.co",
+      "vault.omise.co",
+      "www.omise.co",
+      "www.opn.ooo"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-08"
+  },
+  {
     "name": "Spotify",
     "program_url": "https://hackerone.com/spotify",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -64260,6 +64323,7 @@
       "awscpasslab.booking.com",
       "business.booking.com/",
       "cpass.booking.com",
+      "cruises.booking.com",
       "desk-demo-api.fareharbor.engineering",
       "desk-demo.fareharbor.engineering",
       "https://fareharbor.com/demo/",
@@ -64286,7 +64350,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Airtable",
@@ -65225,22 +65289,113 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Altera",
-    "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
+    "name": "Thüringer Aufbaubank Bug Bounty Program",
+    "program_url": "https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program",
+    "logo": "https://yeswehack.com/assets/images/favicon.ico",
+    "platform": "YesWeHack",
+    "reward": "$2000",
+    "inscope_domains": [
+      "https://thueringer-foerderportal.eu",
+      "https://login.aufbaubank.de"
+    ],
+    "outofscope_domains": [
+      "All domains not listed In-Scope",
+      "All 3rd parties are out of scope"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-03"
+  },
+  {
+    "name": "Fing Bug Bounty Program",
+    "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "$4000",
+    "reward": "€3500",
     "inscope_domains": [
-      "Firmware",
-      "Hardware",
-      "FPGA Solution Development Tools and Utilities",
-      "Software",
-      "Non Altera Products"
+      "service.fing.com",
+      "app.fing.com",
+      "Fing desktop",
+      "www.fing.com*"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-14"
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4125",
+    "inscope_domains": [
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "battles.tv",
+      "data.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com",
+      "alerts.ninjakiwi.com",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "*.souparea.com"
+    ],
+    "outofscope_domains": [
+      "rancher.ninjakiwi.com",
+      "rancher.ninjakiwi.me",
+      "store.ninjakiwi.com",
+      "support.ninjakiwi.com",
+      "icarusadmin.ninjakiwi.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Hex",
+    "program_url": "https://hackerone.com/hex",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "https://*.hex.tech",
+      "https://app.hex.tech",
+      "https://hex.tech"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
   },
   {
     "name": "Posti Bug Bounty ",
@@ -65339,33 +65494,6 @@
     "outofscope_domains": [
       "*.arubanetworks.com not in scope above - see in scope",
       "*.hpe.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "lemlist",
-    "program_url": "https://hackerone.com/lemlist",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "app.lemcal.com",
-      "app.lemlist.com",
-      "app.lemwarm.com",
-      "app.taplio.com",
-      "app.tweethunter.io"
-    ],
-    "outofscope_domains": [
-      "api.lemlist.com",
-      "api.taplio.com",
-      "api.tweethunter.io",
-      "lemwarm.com",
-      "taplio.com",
-      "tweethunter.io",
-      "www.lemcal.com",
-      "www.lemlist.com"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -65970,28 +66098,6 @@
       "api-wallet-sandbox.venly.io"
     ],
     "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
-    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -67837,66 +67943,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-26"
-  },
-  {
-    "name": "TrueLayer",
-    "program_url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€6000",
-    "inscope_domains": [
-      "api.truelayer[-sandbox].com",
-      "api.mtls.truelayer[-sandbox].com",
-      "auth.truelayer[-sandbox].com",
-      "auth.mtls.truelayer[-sandbox].com",
-      "app.truelayer[-sandbox].com",
-      "login-api.truelayer[-sandbox].com",
-      "login.truelayer[-sandbox].com",
-      "onboarding-api.truelayer.com",
-      "pay-api.truelayer[-sandbox].com",
-      "pay.truelayer[-sandbox].com",
-      "paydirect.truelayer[-sandbox].com",
-      "payment.truelayer[-sandbox].com",
-      "payments-experience-api.truelayer[-sandbox].com",
-      "user-authentication-api.truelayer[-sandbox].com",
-      "users-api.truelayer.com",
-      "C# SDK",
-      "console-backend.truelayer[-sandbox].com",
-      "console.truelayer[-sandbox].com",
-      "sftp.reports.truelayer.com",
-      "Java SDK",
-      "PHP SDK",
-      "TrueLayer for Magento (Magento plugin)",
-      "shopify-admin.truelayer.com",
-      "shop-pay-app-api.truelayer.com",
-      "truelayer-signing",
-      "webhooks.truelayer[-sandbox].com",
-      "*.truelayer.cloud",
-      "*.truelayer.com",
-      "*.truelayer.io",
-      "iOS SDK",
-      "React Native SDK",
-      "Web SDK",
-      "Rust SDK"
-    ],
-    "outofscope_domains": [
-      "trust.truelayer.com",
-      "TrueLayer for WooCommerce (WordPress plugin)",
-      "banks.truelayer.com",
-      "careers.truelayer.com",
-      "docs.truelayer.com",
-      "docs.houston.truelayer.com",
-      "https://truelayer.com/contact/",
-      "index.truelayer.com",
-      "info.truelayer.com",
-      "signin.truelayer.com",
-      "support.truelayer.com",
-      "status.truelayer.com",
-      "truelayer.zendesk.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Rocket.Chat",

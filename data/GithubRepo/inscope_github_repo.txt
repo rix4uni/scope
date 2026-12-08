@@ -167,6 +167,7 @@ https://github.com/smartcontractkit/chainlink-solana
 https://github.com/smartcontractkit/external-adapters-js
 https://github.com/smartcontractkit/staking-v0.1
 https://github.com/nodejs/node
+https://github.com/omise
 https://github.com/backstage/backstage
 https://github.com/discourse/discourse
 https://github.com/plaid/plaid-link-android

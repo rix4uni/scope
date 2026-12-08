@@ -486,8 +486,6 @@ ownit.se
 *.bredbandsbolaget.se
 *.europolitan.se
 en.security.tencent.com
-thueringer-foerderportal.eu
-login.aufbaubank.de
 *.vfsglobal.com
 *.vfsglobal.co.uk
 *.vfsglobal.ca
