@@ -653,6 +653,8 @@ jp-api-staging.getmoneytree.com
 mcp-staging.getmoneytree.com
 fitbit-lottery-staging.getmoneytree.com
 support.moovitapp.com
+blog.myfitnesspal.com
+news.myfitnesspal.com
 *.myfitnesspal.com
 app.navan.com
 secure.neogov.com
@@ -1234,6 +1236,7 @@ services.unity.com
 unity.com
 upwork.com
 api.upwork.com
+mcp.upwork.com
 api.usaa.com
 api-a.usaa.com
 b2bapi-a.usaa.com

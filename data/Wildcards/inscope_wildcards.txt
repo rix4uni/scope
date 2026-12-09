@@ -404,6 +404,7 @@ test*.redoxengine.com
 *.napoleoncasino.be
 *.napoleondice.be
 *.napoleongames.be
+*.napoleongames.ro
 *.napoleonsports.be
 *.super.xyz
 *.superbet.com
@@ -965,9 +966,6 @@ devdegree*.shopifycloud.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -1002,6 +1000,7 @@ devdegree*.shopifycloud.com
 *.dpgmedia.be
 *.dpgmedia.nl
 *.dashlane.com
+*.datacamp.com
 *.demorgen.be
 *.volkskrant.nl
 *.digitalocean.com
@@ -1070,6 +1069,10 @@ sks-*.exo.io
 *.marionnaud.cz
 *.marionnaud.ro
 *.marionnaud.sk
+*.mas.mobilevikings.be
+*.mobilevikings.be
+*.prd-pub.mobilevikings.be
+*.prd.mobilevikings.be
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
@@ -1117,6 +1120,8 @@ sks-*.exo.io
 *.vintia.com
 *.wecosystem.com
 *.app.spacelift.dev
+*.sqills.com
+*.sqills.team
 *.superdrug.com
 *.savers.co.uk
 *.tempo-team.*
@@ -1140,7 +1145,9 @@ sks-*.exo.io
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
+*.truelayer.cloud
 *.truelayer.com
+*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
@@ -1148,8 +1155,16 @@ sks-*.exo.io
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
+*.topperpay.com
+*.uphold.com
 *.vtm.be
 *.vtmgo.be
+*.deliciousbrains.com
+*.localwp.com
+*.nitropack.io
+*.studiopress.com
+*.wpengine.io
+*.wpesvc.net
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw

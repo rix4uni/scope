@@ -104,9 +104,6 @@ checkout-service.paddle.com
 buy.paddle.com
 cyber.gouv.qc.ca
 poc-op-ywh.it.authentification.si.gouv.qc.ca
-sogexia.com
-support.sogexia.com
-sogexiaclub.com
 *dev.swapcard.com
 page.swapcard.com
 blog.swapcard.com
@@ -124,6 +121,7 @@ incamail-dev.post.ch
 incamail-test.post.ch
 service.post.ch
 pccweb.api.post.ch
+tseconnect.telenor.se
 mediearkivet.telenor.se
 tseflowscape.telenor.se
 merchportal.telenor.se

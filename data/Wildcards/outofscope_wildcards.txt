@@ -646,10 +646,6 @@ e.g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.allegro.cz
-*.allegro.pl
-*.allegro.sk
-*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -664,6 +660,7 @@ e.g.*.slackhq.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
+*.it.datacamp.com
 *.snapshooter.com
 *.db.ondigitalocean.com
 *.db1.ondigitalocean.com
@@ -688,6 +685,7 @@ e.g.*.slackhq.com
 *.pdq.tools
 *.simplemdm.com
 *.smartdeploy.com
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
@@ -709,10 +707,14 @@ e.g.*.slackhq.com
 *.randstad.in
 *.newyorkredbulls.com
 *.event.sbb.ch
+*.red.sqills.team
+booking.*.cloud.sqills.com
+booking.*.sqills.com
 *.ccnag.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
+*.uphodl.com
 shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io

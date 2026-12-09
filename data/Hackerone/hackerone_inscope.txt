@@ -1132,6 +1132,7 @@ rsolution.be
 rijksregister-nummer-generator.rsolution
 *.napoleondice.be
 *.napoleongames.be
+*.napoleongames.ro
 *.napoleonsports.be
 *.super.xyz
 *.superbet.com
