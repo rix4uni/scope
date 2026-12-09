@@ -508,10 +508,6 @@ hoop.nba.com
 hoopsfortroops.nba.com
 huddle.nba.com
 id.nba.com
-identity-dev.nba.com
-identity-ng.nba.com
-identity-ping.nba.com
-identity-qa.nba.com
 identity-server-dev.nba.com
 identity-server-ping-dev.nba.com
 identity-server-ping-qa.nba.com
@@ -520,9 +516,6 @@ identity-server-ping.nba.com
 identity-server-qa.nba.com
 identity-server-uat.nba.com
 identity-server.nba.com
-identity-uat.nba.com
-identity.nba.com
-identity.wnba.com
 ignite-dev.gleague.nba.com
 ignite-qa.gleague.nba.com
 ignite.gleague.nba.com
@@ -950,6 +943,7 @@ static.zara.com
 admin-portal.api-xperience.com
 africa.visa.com
 askpeopleteam.visa.com
+atmlocatoradmin.visaonline.com
 bd.visa.com
 by.visa.com
 capability.prod.innovexperiments.com
@@ -965,6 +959,7 @@ developers.pismo.io
 direct-demo.currencycloud.com
 dwy.visa.com
 ebctest.cybersource.com
+feeschedule.visaonline.com
 forms.cybersource.com
 myvisainfinite.com
 ebc2test.cybersource.com
@@ -975,6 +970,7 @@ currencycloud.com
 myvisacardportal.com
 visa.com.az
 visa.com.ua
+indiairf.visaonline.com
 lac-visa-payments-day.visa.com
 my.visa.fr
 myanmar.visa.com
@@ -990,6 +986,7 @@ test.payworks.io
 testbank.xs2a.com
 vasdemos.visa.com
 vgov.catalogue.digitalcontrolroom.com
+virpcm.visaonline.com
 visa.co.za
 visa.com.au
 visa.com.jm
