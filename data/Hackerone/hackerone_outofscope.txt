@@ -945,6 +945,7 @@ travelproducts.jetblue.com
 *.fetchcore-cloud.com
 *.mobicontrolcloud.com
 *.profitect.com
+*.rws.reflexisinc.com
 *.rwsofficedepot.reflexisinc.com
 *.zebracard.com
 *medialibrary.zebra.com
@@ -956,6 +957,7 @@ healthcare-ws.virtualzebra.com
 healthcare.virtualzebra.com
 laserband.co.uk
 laserband.com
+rws*.reflexisinc.com
 sellandwinclub.com
 swecoin.com
 swecoin.nu

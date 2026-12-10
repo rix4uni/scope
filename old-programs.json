@@ -1108,28 +1108,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Sogexia",
-    "program_url": "https://yeswehack.com/programs/sogexia",
-    "logo": "https://yeswehack.com/assets/images/favicon.ico",
-    "platform": "YesWeHack",
-    "reward": "$2000",
-    "inscope_domains": [
-      "https://my.sogexia.com",
-      "https://play.google.com/store/apps/details?id=io.gonative.android.xjndrq&hl=fr",
-      "itmss://apps.apple.com/us/app/id1510360750?ign-mscache=1"
-    ],
-    "outofscope_domains": [
-      "all domains not listed in scopes, noteworthy:",
-      "www.sogexia.com",
-      "support.sogexia.com",
-      "www.sogexiaclub.com",
-      "Social media accounts"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Swapcard",
     "program_url": "https://yeswehack.com/programs/swapcard",
     "logo": "https://yeswehack.com/assets/images/favicon.ico",
@@ -1269,6 +1247,7 @@
       "*.europolitan.se"
     ],
     "outofscope_domains": [
+      "tseconnect.telenor.se",
       "mediearkivet.telenor.se",
       "tseflowscape.telenor.se",
       "merchportal.telenor.se",
@@ -1299,7 +1278,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Tencent Bug Bounty Program",
@@ -1602,28 +1581,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
-  },
-  {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Altera",
@@ -2403,6 +2360,48 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "DataCamp",
+    "program_url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€1500",
+    "inscope_domains": [
+      "profiles-api.datacamp.com",
+      "app.datacamp.com/certification",
+      "app.datacamp.com/groups",
+      "app.datacamp.com/learn",
+      "assessment-api.datacamp.com",
+      "assessment-v2.datacamp.com ",
+      "assessment.datacamp.com",
+      "campus.datacamp.com",
+      "com.datacamp",
+      "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
+      "practice.datacamp.com",
+      "projects.datacamp.com",
+      "www.datacamp.com",
+      "www.datacamp.com/datalab",
+      "*.datacamp.com"
+    ],
+    "outofscope_domains": [
+      "*.it.datacamp.com",
+      "app.datacamp.com/recruit",
+      "ast-viewer.datacamp.com",
+      "confluence.datacamp.com",
+      "dccertified.datacamp.com",
+      "intranet.datacamp.com",
+      "jira.datacamp.com",
+      "links.datacamp.com",
+      "rdocumentation.datacamp.com",
+      "signature.datacamp.com",
+      "status.datacamp.com",
+      "support.datacamp.com",
+      "talent-jobs-api.datacamp.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-09"
+  },
+  {
     "name": "De Morgen",
     "program_url": "https://www.intigriti.com/programs/dpgm/demorgen/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2848,6 +2847,23 @@
       "CDN service",
       "Marketplace products"
     ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Fing Bug Bounty Program",
+    "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€3500",
+    "inscope_domains": [
+      "service.fing.com",
+      "app.fing.com",
+      "Fing desktop",
+      "www.fing.com*"
+    ],
+    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -3700,6 +3716,61 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Mobile Vikings",
+    "program_url": "https://www.intigriti.com/programs/mv/mobilevikings/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "mobilevikings.be",
+      "api.unleashed.be",
+      "uwa.mobilevikings.be",
+      "jimmobile.be",
+      "vpn.mobilevikings.be",
+      "*.mas.mobilevikings.be",
+      "*.mobilevikings.be",
+      "*.prd-pub.mobilevikings.be",
+      "*.prd.mobilevikings.be",
+      "mgm.mobilevikings.be",
+      "vikingco.be",
+      "vikingdeals.be",
+      "*.acc-pub.mobilevikings.be",
+      "*.acc.mobilevikings.be",
+      "*.dev-pub.mobilevikings.be",
+      "*.dev.mobilevikings.be",
+      "vikinglab.be",
+      "forms.mobilevikings.be"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "NVIDIA Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3985,6 +4056,7 @@
       "Other assets owned by Personio"
     ],
     "outofscope_domains": [
+      "*.circula.com",
       " www.personio.de",
       "personio.slack.com",
       "statuspage.personio.de",
@@ -3994,7 +4066,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Port of Antwerp-Bruges",
@@ -4460,19 +4532,23 @@
     "platform": "Intigriti",
     "reward": "€1000",
     "inscope_domains": [
+      "www.socialdeal.nl",
       "Social Deal IOS APP",
+      "https://partner.socialdeal.nl/",
+      "http://partner.socialdeal.de/",
+      "http://affiliate.socialdeal.nl/",
       "www.socialdeal.nl/blog/",
-      "https://www.spontaan.nl/",
       "app.nl.socialdeal",
       "http://socialdeal.nl/inspirations/bluemonday/",
+      "https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/",
+      "https://www.spontaan.nl/",
       "http://www.whynot.com/",
-      "https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/",
-      "www.socialdeal.nl"
+      "https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-19"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "SolarWinds VDP",
@@ -4523,6 +4599,27 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Sqills",
+    "program_url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2500",
+    "inscope_domains": [
+      "*.sqills.com",
+      "*.sqills.team"
+    ],
+    "outofscope_domains": [
+      "*.red.sqills.team",
+      "booking.*.cloud.sqills.com",
+      "booking.*.sqills.com",
+      "careers.sqills.com",
+      "welcome.sqills.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-10"
+  },
+  {
     "name": "Storebrand Responsible Disclosure",
     "program_url": "https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4568,20 +4665,7 @@
       "*.storebrand.no",
       "*.kron.no",
       "*.spp.se",
-      "*.kniftrygghet.no",
-      "storebrand.signature.api.prod.nobly.dk",
-      "storebrand.remoteapp.onbase.nobly.dk",
-      "storebrand.guacamoleprod.nobly.dk",
-      "api.contentflow.prod.storebrand.nobly.dk",
-      "storebrand.onbaseprod.nobly.dk",
-      "storebrand.app.onbaseprod.nobly.dk",
-      "storebrand.appmtls.onbaseprod.nobly.dk",
-      "storebrand.coco.api.onbasedev.nobly.dk",
-      "storebrand.coco.api.onbasetst.nobly.dk",
-      "storebrand.coco.onbasetst.nobly.dk",
-      "storebrand.onbasetst.nobly.dk",
-      "storebrand.app.onbasetst.nobly.dk",
-      "storebrand.appmtls.onbasetst.nobly.dk"
+      "*.kniftrygghet.no"
     ],
     "outofscope_domains": [
       "f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no",
@@ -4590,7 +4674,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Superdrug",
@@ -5006,6 +5090,67 @@
     "last_updated": "2026-11-26"
   },
   {
+    "name": "TrueLayer",
+    "program_url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€6000",
+    "inscope_domains": [
+      "api.truelayer[-sandbox].com",
+      "api.mtls.truelayer[-sandbox].com",
+      "auth.truelayer[-sandbox].com",
+      "auth.mtls.truelayer[-sandbox].com",
+      "app.truelayer[-sandbox].com",
+      "login-api.truelayer[-sandbox].com",
+      "login.truelayer[-sandbox].com",
+      "onboarding-api.truelayer.com",
+      "pay-api.truelayer[-sandbox].com",
+      "pay.truelayer[-sandbox].com",
+      "paydirect.truelayer[-sandbox].com",
+      "payment.truelayer[-sandbox].com",
+      "payments-experience-api.truelayer[-sandbox].com",
+      "user-authentication-api.truelayer[-sandbox].com",
+      "users-api.truelayer.com",
+      "C# SDK",
+      "console-backend.truelayer[-sandbox].com",
+      "console.truelayer[-sandbox].com",
+      "sftp.reports.truelayer.com",
+      "Java SDK",
+      "PHP SDK",
+      "TrueLayer for Magento (Magento plugin)",
+      "shopify-admin.truelayer.com",
+      "shop-pay-app-api.truelayer.com",
+      "truelayer-signing",
+      "webhooks.truelayer[-sandbox].com",
+      "*.truelayer.cloud",
+      "*.truelayer.com",
+      "*.truelayer.io",
+      "mcp.truelayer.com",
+      "iOS SDK",
+      "React Native SDK",
+      "Web SDK",
+      "Rust SDK"
+    ],
+    "outofscope_domains": [
+      "trust.truelayer.com",
+      "TrueLayer for WooCommerce (WordPress plugin)",
+      "banks.truelayer.com",
+      "careers.truelayer.com",
+      "docs.truelayer.com",
+      "docs.houston.truelayer.com",
+      "https://truelayer.com/contact/",
+      "index.truelayer.com",
+      "info.truelayer.com",
+      "signin.truelayer.com",
+      "support.truelayer.com",
+      "status.truelayer.com",
+      "truelayer.zendesk.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-08"
+  },
+  {
     "name": "TrueLayer VDP",
     "program_url": "https://www.intigriti.com/programs/truelayer/truelayervdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -5099,6 +5244,69 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Uphold",
+    "program_url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€6000",
+    "inscope_domains": [
+      "portal.enterprise.uphold.com",
+      "api.portal.enterprise.uphold.com ",
+      "Uphold: Buy BTC, ETH and 360+",
+      "Uphold: Buy BTC, ETH and 300+",
+      "wallet-sandbox.uphold.com",
+      "api-sandbox.uphold.com",
+      "docs.uphold.com",
+      "api-sandbox.uphold.com/graphql",
+      "app.sandbox.topperpay.com",
+      "api.sandbox.topperpay.com",
+      "graphql.sandbox.topperpay.com/graphql",
+      "docs.topperpay.com",
+      "www.topperpay.com",
+      "*.topperpay.com",
+      "https://api.enterprise.sandbox.uphold.com/widgets",
+      "https://api.enterprise.sandbox.uphold.com/trading",
+      "https://api.enterprise.sandbox.uphold.com/market-pulse",
+      "https://api.enterprise.sandbox.uphold.com/kyc-connector",
+      "https://api.enterprise.sandbox.uphold.com/core",
+      "https://api.enterprise.sandbox.uphold.com/topper",
+      "uatcms.optimuscards.com",
+      "docs.optimuscards.com",
+      "*.optimuscards.com",
+      "www.optimuscards.com",
+      "github.com/uphold/*",
+      "*.uphold.com",
+      "www.uphold.com"
+    ],
+    "outofscope_domains": [
+      "api.uphold.com",
+      "api.uphold.com/graphql",
+      "wallet.uphold.com",
+      "api.topperpay.com",
+      "app.topperpay.com",
+      "graphql.topperpay.com/graphql",
+      "https://api.enterprise.uphold.com/widgets",
+      "https://api.enterprise.uphold.com/trading",
+      "https://api.enterprise.uphold.com/market-pulse",
+      "https://api.enterprise.uphold.com/kyc-connector",
+      "https://api.enterprise.uphold.com/core",
+      "https://api.enterprise.uphold.com/topper",
+      "cms.optimuscards.com",
+      "status.uphold.com",
+      "www.uphodl.com",
+      "*.uphodl.com",
+      "UpHODL",
+      "UpHODL",
+      "support.topperpay.com",
+      "support-staging.topperpay.com",
+      "support.uphold.com",
+      "support-sandbox.uphold.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-22"
   },
   {
     "name": "VDP",
@@ -5222,6 +5430,39 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "WP Engine Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2500",
+    "inscope_domains": [
+      "https://app.getflywheel.com",
+      "https://getflywheel.com",
+      "https://my.wpengine.com",
+      "https://payments.wpengine.com",
+      "https://wpengine.com",
+      "*. advancedcustomfields.com",
+      "*. bettersearchreplace.com",
+      "*.deliciousbrains.com",
+      "*.localwp.com",
+      "*.nitropack.io",
+      "*.studiopress.com",
+      "*.wpengine.io",
+      "*.wpesvc.net",
+      "WP Engine-developed WordPress Plugins and Themes",
+      "https://makeshift.film",
+      "https://studiopress.blog",
+      "https://torquemag.io",
+      "https://velocitize.com"
+    ],
+    "outofscope_domains": [
+      "marketing.nitropack.io"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-15"
   },
   {
     "name": "WP Engine VDP",
@@ -9884,6 +10125,8 @@
     "inscope_domains": [
       "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android",
       "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
+      "https://blog.myfitnesspal.com",
+      "https://news.myfitnesspal.com",
       "*.myfitnesspal.com"
     ],
     "outofscope_domains": [
@@ -9892,7 +10135,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Navan",
@@ -13157,7 +13400,10 @@
       "Upwork - Messages",
       "Upwork - Mobile Application IOS",
       "Upwork - Mobile Application Android",
-      "Upwork - api.upwork.com/graphql"
+      "Upwork - api.upwork.com/graphql",
+      "https://mcp.upwork.com/mcp",
+      "https://mcp.upwork.com/register",
+      "https://upwork.com/api/v3/oauth2/token"
     ],
     "outofscope_domains": [
       "Social media hijacking",
@@ -13177,7 +13423,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "USAA",
@@ -16483,7 +16729,6 @@
       "enerbank.com",
       "firststerling.com",
       "http://regions.com",
-      "http://sabal.com",
       "regions.us",
       "regionsapps.com",
       "regionsdev.com",
@@ -16499,7 +16744,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "1win",
@@ -23550,6 +23795,7 @@
       "*.napoleoncasino.be",
       "*.napoleondice.be",
       "*.napoleongames.be",
+      "*.napoleongames.ro",
       "*.napoleonsports.be",
       "*.super.xyz",
       "*.superbet.com",
@@ -23593,7 +23839,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-11"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "ABN AMRO Bank VDP",
@@ -44615,6 +44861,7 @@
       "asnpro.deere.com",
       "asnpromcp-prod.deere.com",
       "assets.harvestprofit.com",
+      "athenaeum.ghns-integration-enablement-devl-standalone.us.e00.c01.johndeerecloud.com",
       "atlantis.spark.ai",
       "atpqual.tal.deere.com",
       "atrium.deere.com",
@@ -44796,6 +45043,7 @@
       "dam.deere.com",
       "data-catalog.deere.com",
       "data-conversion-qual.deere.com",
+      "data-conversion.deere.com",
       "data-sync.deere.com",
       "data.sentera.com",
       "dataprotection-qs.applications.wirtgen-group.com",
@@ -44893,6 +45141,7 @@
       "dncmdev.deere.com",
       "dns1.kleemann.info",
       "dns2.kleemann.info",
+      "dnsbatchv.dpn.deere.com",
       "docs.harvestprofit.com",
       "docs.spark.ai",
       "docusign-receiver.qual.r2crm.deere.com",
@@ -45009,6 +45258,7 @@
       "fieldagentdev.sentera.com",
       "fieldagentstaging.sentera.com",
       "fieldagentstaging2.sentera.com",
+      "fiftyone-teams.deere.com",
       "file.kreiselelectric.com",
       "filebox-dev.kreiselelectric.com",
       "filebox.kreiselelectric.com",
@@ -45895,6 +46145,7 @@
       "starfirenetwork.com",
       "static.bearflagrobotics.com",
       "status.agrisync.com",
+      "status.brtws.com",
       "status.deere.com",
       "steckbrief-api-hammag.applications.wirtgen-group.com",
       "steckbrief-cons.services.wirtgen-group.com",
@@ -48124,8 +48375,7 @@
       "Marketplace Apps",
       "com.freshdesk.freshsales.mobile",
       "freshworks.atlassian.net",
-      "http://yourdomain.myfreshworks.com/crm/marketer",
-      "http://yourdomain.myfreshworks.com/crm/sales",
+      "http://yourdomain.myfreshworks.com/crm/*",
       "wchat.freshchat.com",
       "www.freshworks.com",
       "yourdomain.freshping.io",
@@ -48134,7 +48384,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-04"
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Judge.me ",
@@ -65184,96 +65434,48 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Mobile Vikings",
-    "program_url": "https://www.intigriti.com/programs/mv/mobilevikings/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
+    "name": "Sogexia",
+    "program_url": "https://yeswehack.com/programs/sogexia",
+    "logo": "https://yeswehack.com/assets/images/favicon.ico",
+    "platform": "YesWeHack",
+    "reward": "$2000",
     "inscope_domains": [
-      "mobilevikings.be",
-      "api.unleashed.be",
-      "uwa.mobilevikings.be",
-      "jimmobile.be",
-      "vpn.mobilevikings.be",
-      "*.mas.mobilevikings.be",
-      "*.mobilevikings.be",
-      "*.prd-pub.mobilevikings.be",
-      "*.prd.mobilevikings.be",
-      "mgm.mobilevikings.be",
-      "vikingco.be",
-      "vikingdeals.be",
-      "*.acc-pub.mobilevikings.be",
-      "*.acc.mobilevikings.be",
-      "*.dev-pub.mobilevikings.be",
-      "*.dev.mobilevikings.be",
-      "vikinglab.be",
-      "forms.mobilevikings.be"
+      "https://my.sogexia.com",
+      "https://play.google.com/store/apps/details?id=io.gonative.android.xjndrq&hl=fr",
+      "itmss://apps.apple.com/us/app/id1510360750?ign-mscache=1"
     ],
-    "outofscope_domains": [],
+    "outofscope_domains": [
+      "all domains not listed in scopes, noteworthy:",
+      "www.sogexia.com",
+      "support.sogexia.com",
+      "www.sogexiaclub.com",
+      "Social media accounts"
+    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
   },
   {
-    "name": "TrueLayer",
-    "program_url": "https://www.intigriti.com/programs/truelayer/truelayer/detail",
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "€6000",
+    "reward": "€4000",
     "inscope_domains": [
-      "api.truelayer[-sandbox].com",
-      "api.mtls.truelayer[-sandbox].com",
-      "auth.truelayer[-sandbox].com",
-      "auth.mtls.truelayer[-sandbox].com",
-      "app.truelayer[-sandbox].com",
-      "login-api.truelayer[-sandbox].com",
-      "login.truelayer[-sandbox].com",
-      "onboarding-api.truelayer.com",
-      "pay-api.truelayer[-sandbox].com",
-      "pay.truelayer[-sandbox].com",
-      "paydirect.truelayer[-sandbox].com",
-      "payment.truelayer[-sandbox].com",
-      "payments-experience-api.truelayer[-sandbox].com",
-      "user-authentication-api.truelayer[-sandbox].com",
-      "users-api.truelayer.com",
-      "C# SDK",
-      "console-backend.truelayer[-sandbox].com",
-      "console.truelayer[-sandbox].com",
-      "sftp.reports.truelayer.com",
-      "Java SDK",
-      "PHP SDK",
-      "TrueLayer for Magento (Magento plugin)",
-      "shopify-admin.truelayer.com",
-      "shop-pay-app-api.truelayer.com",
-      "truelayer-signing",
-      "webhooks.truelayer[-sandbox].com",
-      "*.truelayer.cloud",
-      "*.truelayer.com",
-      "*.truelayer.io",
-      "mcp.truelayer.com",
-      "iOS SDK",
-      "React Native SDK",
-      "Web SDK",
-      "Rust SDK"
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
     ],
     "outofscope_domains": [
-      "trust.truelayer.com",
-      "TrueLayer for WooCommerce (WordPress plugin)",
-      "banks.truelayer.com",
-      "careers.truelayer.com",
-      "docs.truelayer.com",
-      "docs.houston.truelayer.com",
-      "https://truelayer.com/contact/",
-      "index.truelayer.com",
-      "info.truelayer.com",
-      "signin.truelayer.com",
-      "support.truelayer.com",
-      "status.truelayer.com",
-      "truelayer.zendesk.com"
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-10-08"
   },
   {
     "name": "MariaDB",
@@ -65310,47 +65512,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-03"
-  },
-  {
-    "name": "Fing Bug Bounty Program",
-    "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€3500",
-    "inscope_domains": [
-      "service.fing.com",
-      "app.fing.com",
-      "Fing desktop",
-      "www.fing.com*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Ninja Kiwi Games Bug Bounty program",
@@ -65577,111 +65738,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Uphold",
-    "program_url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€6000",
-    "inscope_domains": [
-      "portal.enterprise.uphold.com",
-      "api.portal.enterprise.uphold.com ",
-      "Uphold: Buy BTC, ETH and 360+",
-      "Uphold: Buy BTC, ETH and 300+",
-      "wallet-sandbox.uphold.com",
-      "api-sandbox.uphold.com",
-      "docs.uphold.com",
-      "api-sandbox.uphold.com/graphql",
-      "app.sandbox.topperpay.com",
-      "api.sandbox.topperpay.com",
-      "graphql.sandbox.topperpay.com/graphql",
-      "docs.topperpay.com",
-      "www.topperpay.com",
-      "*.topperpay.com",
-      "https://api.enterprise.sandbox.uphold.com/widgets",
-      "https://api.enterprise.sandbox.uphold.com/trading",
-      "https://api.enterprise.sandbox.uphold.com/market-pulse",
-      "https://api.enterprise.sandbox.uphold.com/kyc-connector",
-      "https://api.enterprise.sandbox.uphold.com/core",
-      "https://api.enterprise.sandbox.uphold.com/topper",
-      "uatcms.optimuscards.com",
-      "docs.optimuscards.com",
-      "*.optimuscards.com",
-      "www.optimuscards.com",
-      "github.com/uphold/*",
-      "*.uphold.com",
-      "www.uphold.com"
-    ],
-    "outofscope_domains": [
-      "api.uphold.com",
-      "api.uphold.com/graphql",
-      "wallet.uphold.com",
-      "api.topperpay.com",
-      "app.topperpay.com",
-      "graphql.topperpay.com/graphql",
-      "https://api.enterprise.uphold.com/widgets",
-      "https://api.enterprise.uphold.com/trading",
-      "https://api.enterprise.uphold.com/market-pulse",
-      "https://api.enterprise.uphold.com/kyc-connector",
-      "https://api.enterprise.uphold.com/core",
-      "https://api.enterprise.uphold.com/topper",
-      "cms.optimuscards.com",
-      "status.uphold.com",
-      "www.uphodl.com",
-      "*.uphodl.com",
-      "UpHODL",
-      "UpHODL",
-      "support.topperpay.com",
-      "support-staging.topperpay.com",
-      "support.uphold.com",
-      "support-sandbox.uphold.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-22"
-  },
-  {
-    "name": "DataCamp",
-    "program_url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€1500",
-    "inscope_domains": [
-      "profiles-api.datacamp.com",
-      "app.datacamp.com/certification",
-      "app.datacamp.com/groups",
-      "app.datacamp.com/learn",
-      "assessment-api.datacamp.com",
-      "assessment-v2.datacamp.com ",
-      "assessment.datacamp.com",
-      "campus.datacamp.com",
-      "com.datacamp",
-      "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
-      "practice.datacamp.com",
-      "projects.datacamp.com",
-      "www.datacamp.com",
-      "www.datacamp.com/datalab",
-      "*.datacamp.com"
-    ],
-    "outofscope_domains": [
-      "*.it.datacamp.com",
-      "app.datacamp.com/recruit",
-      "ast-viewer.datacamp.com",
-      "confluence.datacamp.com",
-      "dccertified.datacamp.com",
-      "intranet.datacamp.com",
-      "jira.datacamp.com",
-      "links.datacamp.com",
-      "rdocumentation.datacamp.com",
-      "signature.datacamp.com",
-      "status.datacamp.com",
-      "support.datacamp.com",
-      "talent-jobs-api.datacamp.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-09"
   },
   {
     "name": "Kinepolis Group",
@@ -67509,60 +67565,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "WP Engine Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2500",
-    "inscope_domains": [
-      "https://app.getflywheel.com",
-      "https://getflywheel.com",
-      "https://my.wpengine.com",
-      "https://payments.wpengine.com",
-      "https://wpengine.com",
-      "*. advancedcustomfields.com",
-      "*. bettersearchreplace.com",
-      "*.deliciousbrains.com",
-      "*.localwp.com",
-      "*.nitropack.io",
-      "*.studiopress.com",
-      "*.wpengine.io",
-      "*.wpesvc.net",
-      "WP Engine-developed WordPress Plugins and Themes",
-      "https://makeshift.film",
-      "https://studiopress.blog",
-      "https://torquemag.io",
-      "https://velocitize.com"
-    ],
-    "outofscope_domains": [
-      "marketing.nitropack.io"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-15"
-  },
-  {
-    "name": "Sqills",
-    "program_url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2500",
-    "inscope_domains": [
-      "*.sqills.com",
-      "*.sqills.team"
-    ],
-    "outofscope_domains": [
-      "*.red.sqills.team",
-      "booking.*.cloud.sqills.com",
-      "booking.*.sqills.com",
-      "careers.sqills.com",
-      "welcome.sqills.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-10"
   },
   {
     "name": "GOJEK - Public Bounty Program",

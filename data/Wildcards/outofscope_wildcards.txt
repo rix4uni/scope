@@ -375,9 +375,11 @@ cst2-*-*.cust.vodafone.cz
 *.fetchcore-cloud.com
 *.mobicontrolcloud.com
 *.profitect.com
+*.rws.reflexisinc.com
 *.rwsofficedepot.reflexisinc.com
 *.zebracard.com
 *medialibrary.zebra.com
+rws*.reflexisinc.com
 *.clover.com
 *.firstdata.com
 *.fiserv.com
@@ -660,7 +662,6 @@ e.g.*.slackhq.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
-*.it.datacamp.com
 *.snapshooter.com
 *.db.ondigitalocean.com
 *.db1.ondigitalocean.com
@@ -707,9 +708,6 @@ e.g.*.slackhq.com
 *.randstad.in
 *.newyorkredbulls.com
 *.event.sbb.ch
-*.red.sqills.team
-booking.*.cloud.sqills.com
-booking.*.sqills.com
 *.ccnag.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
