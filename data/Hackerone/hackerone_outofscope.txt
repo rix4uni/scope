@@ -747,6 +747,7 @@ help.arc.io
 *.hamptonhotels.com.cn
 *.hiltonhotels.jp
 a1.hilton.com
+api.groupsync.com
 eis.hilton.com
 guestfeedback.hilton.com
 hgv.com
@@ -822,6 +823,8 @@ compass.com
 *test*.onlineaccount.net
 bitmitigate.epik.com
 tp-nl.epik.com
+apigw-uat-v1.wellsfargo.com
+apigw-v1.wellsfargo.com
 staebapp01.allegion.com
 stczpisupplier.allegion.com
 stisupplier.allegion.com
