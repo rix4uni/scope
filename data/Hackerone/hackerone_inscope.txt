@@ -1619,7 +1619,6 @@ zooplus.net
 secure.newegg.com
 pmtcards.newegg.com
 secure.newegg.ca
-sellingpilot.com
 *.krisp.ai
 account.krisp.ai
 analytics.krisp.ai
@@ -2366,6 +2365,7 @@ editionhotels.com
 eidhelp.marriott.com
 esupplier.marriott.com
 gateway*.marriott.com
+glpp.marriott.com
 help.marriott.com
 homes-and-villas.marriott.com
 hotshoppeservices.com

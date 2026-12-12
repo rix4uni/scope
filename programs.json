@@ -1843,20 +1843,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "BMC",
-    "program_url": "https://www.intigriti.com/programs/randstad/bmc/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€0",
-    "inscope_domains": [
-      "*.bmc.nl"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "BMW Group",
     "program_url": "https://www.intigriti.com/programs/bmw/bmwgroup/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2381,48 +2367,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "DataCamp",
-    "program_url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€1500",
-    "inscope_domains": [
-      "profiles-api.datacamp.com",
-      "app.datacamp.com/certification",
-      "app.datacamp.com/groups",
-      "app.datacamp.com/learn",
-      "assessment-api.datacamp.com",
-      "assessment-v2.datacamp.com ",
-      "assessment.datacamp.com",
-      "campus.datacamp.com",
-      "com.datacamp",
-      "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
-      "practice.datacamp.com",
-      "projects.datacamp.com",
-      "www.datacamp.com",
-      "www.datacamp.com/datalab",
-      "*.datacamp.com"
-    ],
-    "outofscope_domains": [
-      "*.it.datacamp.com",
-      "app.datacamp.com/recruit",
-      "ast-viewer.datacamp.com",
-      "confluence.datacamp.com",
-      "dccertified.datacamp.com",
-      "intranet.datacamp.com",
-      "jira.datacamp.com",
-      "links.datacamp.com",
-      "rdocumentation.datacamp.com",
-      "signature.datacamp.com",
-      "status.datacamp.com",
-      "support.datacamp.com",
-      "talent-jobs-api.datacamp.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-09"
   },
   {
     "name": "De Morgen",
@@ -2953,26 +2897,6 @@
     "last_updated": "2026-11-09"
   },
   {
-    "name": "GULP",
-    "program_url": "https://www.intigriti.com/programs/randstad/gulp/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€0",
-    "inscope_domains": [
-      "*.gulp.ch",
-      "*.gulp.de",
-      "demo.tendertracker.de",
-      "www.gulp-shop.de"
-    ],
-    "outofscope_domains": [
-      "www.gulp.ch/forum/*",
-      "www.gulp.de/forum/*"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Grafana Labs - Vulnerability Disclosure Program (VDP)",
     "program_url": "https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3013,6 +2937,44 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Here Technologies",
+    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "HERE WeGo iOS",
+      "HERE WeGo Android",
+      "registry.service.api.platform.here.com",
+      "*.data.api.platform.here.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "mobilitygraph.hereapi.com",
+      "*.router.hereapi.com",
+      "*.subp-router.hereapi.com",
+      "*.hereapi.com",
+      "account.api.here.com",
+      "account.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "*.scbe.api.here.com",
+      "*.here.com",
+      "xyz.api.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "Leaked/Compromised Employee Credentials",
+      "Leaked Service Credentials",
+      "All other related services owned by HERE"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-24"
   },
   {
     "name": "Het Laatste Nieuws",
@@ -4385,29 +4347,6 @@
     "last_updated": "2026-10-12"
   },
   {
-    "name": "Randstad",
-    "program_url": "https://www.intigriti.com/programs/randstad/randstad/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€0",
-    "inscope_domains": [
-      "*.randstad.*",
-      "*.randstadrisesmart.*",
-      "*.risesmart.*",
-      "Any related Randstad domain"
-    ],
-    "outofscope_domains": [
-      "grizzlyforce.com",
-      "*.randstad.in",
-      "apps.randstad.in",
-      "cz.randstad.com",
-      "workplace.randstad.in"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Red Bull",
     "program_url": "https://www.intigriti.com/programs/redbull/redbull/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4530,28 +4469,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-10"
-  },
-  {
-    "name": "Salto Home Solutions",
-    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "staging.api.danalock.com",
-      "Danalock Android",
-      "Danalock IOS",
-      "https://danalock.com/",
-      "https://staging.airbnb.danalock.com/login",
-      "https://api.danalock.com/swagger/index.html"
-    ],
-    "outofscope_domains": [
-      "https://api.danalock.com",
-      "https://dev.api.danalock.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-02"
   },
   {
     "name": "Salto Vulnerability Disclosure ",
@@ -4849,24 +4766,6 @@
       "*.tekioncloud.xyz",
       "*.tekion.cloud",
       "*.tekioncloud.com"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Tempo-Team ",
-    "program_url": "https://www.intigriti.com/programs/randstad/tempo-team/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€0",
-    "inscope_domains": [
-      "*.tempo-team.*",
-      "Any related Tempo-Team domain",
-      "www.tempo-team.be",
-      "www.tempo-team.com",
-      "www.tempo-team.nl"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
@@ -5726,20 +5625,6 @@
     "inscope_domains": [
       "*.wartsila.com",
       "Any Wartsila related domain "
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Yacht",
-    "program_url": "https://www.intigriti.com/programs/randstad/yacht/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€0",
-    "inscope_domains": [
-      "*.yacht.nl"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
@@ -7891,24 +7776,24 @@
     "platform": "Bugcrowd",
     "reward": "$3000",
     "inscope_domains": [
-      "Cvent CSN Suppliers -> https://app.cvent.com/Subscribers/RFP/*",
-      "Cvent CSN Destination Guide -> https://www.cvent.com/meeting-event-planning/*",
-      "Cvent Core-Survey -> https://app.cvent.com/Subscribers/Inquisium/* ",
-      "Cvent Core-Appointments -> https://app.cvent.com/Subscribers/Appointments/*",
-      "Cvent Core-Admin -> https://app.cvent.com/Subscribers/Admin/*",
-      "Cvent Core-Planner -> https://app.cvent.com/Subscribers/Events2/*  & https://events.app.cvent.com/events/*",
-      "Cvent Core-Flex -> https://web.cvent.com/event/* ",
-      "https://accounts.app.cvent.com/paygo/signup",
-      "Cvent Core-Attendee Hub Web -> https://web.cvent.com/hub/events/*",
-      "Cvent Core-Attendee Hub Mobile Android -> https://play.google.com/store/apps/details?id=com.cvent.mobile.eventapp",
-      "Cvent  Core-Attendee Hub Mobile iOS -> https://apps.apple.com/us/app/cvent-events/id1491335576",
-      "Cvent OSS-OnArrival Mobile Android -> https://play.google.com/store/apps/details?id=com.cvent.onarrival",
-      "Cvent OSS-OnArrival Mobile iOS -> https://apps.apple.com/us/app/onarrival/id680778967"
+      "██████████████████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████████████████████████████████",
+      "███████████████████████████████████████████████████████████████████",
+      "███████████████████████████████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████████████████",
+      "██████████████████████████████████████████████████████████████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████████████████████████████████████████████████████████████████████",
+      "██████████████████████████████████████████████████████████████████████████████████████████████",
+      "███████████████████████████████████████████████████████████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████████████████████████████████████████"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-03"
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Decadis AG",
@@ -16332,6 +16217,7 @@
       "*.henkelhomecare.co.kr",
       "*.henkelna.com",
       "*.highland-international.com",
+      "*.icpindustrial.com",
       "*.indola.*",
       "*.indola.com",
       "*.insectia.es",
@@ -16419,6 +16305,7 @@
       "*.perwoll.*",
       "*.perwoll.de",
       "*.phenion.com",
+      "*.pielcolor.com",
       "*.ponal.sk",
       "*.portalehenkel.it",
       "*.powercrete.com",
@@ -16453,6 +16340,7 @@
       "*.snuggle.com",
       "*.somat.*",
       "*.sonderhoff.com",
+      "*.stahl.com",
       "*.stmntgrooming.*",
       "*.stmntgrooming.de",
       "*.stopaq.*",
@@ -16486,6 +16374,7 @@
       "*.vernel.com",
       "*.wc-frisch.{de,ch}",
       "*.wechat-henkel-adhesives.cn",
+      "*.weilburgergraphics.com",
       "*.wippexpress.es",
       "*.zotos.com",
       "*.zotosprofessional.com",
@@ -16562,7 +16451,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Robinhood Markets",
@@ -32903,13 +32792,15 @@
       "http://*.newegg.com",
       "https://secure.newegg.com",
       "pmtcards.newegg.com",
-      "secure.newegg.ca",
+      "secure.newegg.ca"
+    ],
+    "outofscope_domains": [
+      "sellingpilot.com",
       "www.sellingpilot.com"
     ],
-    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-20"
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Octopus Energy Group",
@@ -61200,6 +61091,7 @@
       "eidhelp.marriott.com",
       "esupplier.marriott.com",
       "gateway*.marriott.com",
+      "glpp.marriott.com",
       "help.marriott.com",
       "homes-and-villas.marriott.com",
       "hotshoppeservices.com",
@@ -61278,7 +61170,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-18"
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Hyatt Hotels",
@@ -63279,24 +63171,6 @@
       "com.quora.android",
       "com.quora.app.mobile",
       "http://poe.com"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "Brave Browser Desktop",
-      "Brave websites",
-      "com.brave.browser",
-      "com.brave.ios.browser",
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
@@ -65384,6 +65258,177 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "BMC",
+    "program_url": "https://www.intigriti.com/programs/randstad/bmc/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.bmc.nl"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "DataCamp",
+    "program_url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€1500",
+    "inscope_domains": [
+      "profiles-api.datacamp.com",
+      "app.datacamp.com/certification",
+      "app.datacamp.com/groups",
+      "app.datacamp.com/learn",
+      "assessment-api.datacamp.com",
+      "assessment-v2.datacamp.com ",
+      "assessment.datacamp.com",
+      "campus.datacamp.com",
+      "com.datacamp",
+      "https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087",
+      "practice.datacamp.com",
+      "projects.datacamp.com",
+      "www.datacamp.com",
+      "www.datacamp.com/datalab",
+      "*.datacamp.com"
+    ],
+    "outofscope_domains": [
+      "*.it.datacamp.com",
+      "app.datacamp.com/recruit",
+      "ast-viewer.datacamp.com",
+      "confluence.datacamp.com",
+      "dccertified.datacamp.com",
+      "intranet.datacamp.com",
+      "jira.datacamp.com",
+      "links.datacamp.com",
+      "rdocumentation.datacamp.com",
+      "signature.datacamp.com",
+      "status.datacamp.com",
+      "support.datacamp.com",
+      "talent-jobs-api.datacamp.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-09"
+  },
+  {
+    "name": "GULP",
+    "program_url": "https://www.intigriti.com/programs/randstad/gulp/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.gulp.ch",
+      "*.gulp.de",
+      "demo.tendertracker.de",
+      "www.gulp-shop.de"
+    ],
+    "outofscope_domains": [
+      "www.gulp.ch/forum/*",
+      "www.gulp.de/forum/*"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Randstad",
+    "program_url": "https://www.intigriti.com/programs/randstad/randstad/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.randstad.*",
+      "*.randstadrisesmart.*",
+      "*.risesmart.*",
+      "Any related Randstad domain"
+    ],
+    "outofscope_domains": [
+      "grizzlyforce.com",
+      "*.randstad.in",
+      "apps.randstad.in",
+      "cz.randstad.com",
+      "workplace.randstad.in"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Salto Home Solutions",
+    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "staging.api.danalock.com",
+      "Danalock Android",
+      "Danalock IOS",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "https://api.danalock.com/swagger/index.html"
+    ],
+    "outofscope_domains": [
+      "https://api.danalock.com",
+      "https://dev.api.danalock.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-02"
+  },
+  {
+    "name": "Tempo-Team ",
+    "program_url": "https://www.intigriti.com/programs/randstad/tempo-team/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.tempo-team.*",
+      "Any related Tempo-Team domain",
+      "www.tempo-team.be",
+      "www.tempo-team.com",
+      "www.tempo-team.nl"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Yacht",
+    "program_url": "https://www.intigriti.com/programs/randstad/yacht/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€0",
+    "inscope_domains": [
+      "*.yacht.nl"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "Brave Browser Desktop",
+      "Brave websites",
+      "com.brave.browser",
+      "com.brave.ios.browser",
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Kinepolis Group",
     "program_url": "https://www.intigriti.com/programs/kinepolis/website/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -66064,44 +66109,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-01"
-  },
-  {
-    "name": "Here Technologies",
-    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "HERE WeGo iOS",
-      "HERE WeGo Android",
-      "registry.service.api.platform.here.com",
-      "*.data.api.platform.here.com",
-      "*.metrics.platform.here.com",
-      "*.platform.here.com",
-      "search.hereapi.com",
-      "transit.hereapi.com",
-      "vector.hereapi.com",
-      "mobilitygraph.hereapi.com",
-      "*.router.hereapi.com",
-      "*.subp-router.hereapi.com",
-      "*.hereapi.com",
-      "account.api.here.com",
-      "account.here.com",
-      "listing.here.com",
-      "mapcreator.here.com",
-      "*.scbe.api.here.com",
-      "*.here.com",
-      "xyz.api.here.com",
-      "api.naksha.here.com",
-      "interactive.data.api.platform.here.com",
-      "Leaked/Compromised Employee Credentials",
-      "Leaked Service Credentials",
-      "All other related services owned by HERE"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-24"
   },
   {
     "name": "Yahoo Bug Bounty",

@@ -666,7 +666,6 @@ e.g.*.slackhq.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
-*.it.datacamp.com
 *.snapshooter.com
 *.db.ondigitalocean.com
 *.db1.ondigitalocean.com
@@ -706,7 +705,6 @@ e.g.*.slackhq.com
 *aso.ripe.net
 *nro.ripe.net
 *.ripe.net
-*.randstad.in
 *.newyorkredbulls.com
 *.event.sbb.ch
 *.red.sqills.team
@@ -2173,6 +2171,7 @@ static.tenable.com
 suggestions.tenable.com
 university.tenable.com
 tenable.com
+sellingpilot.com
 community.fastly.com
 connect.fastly.com
 collateral.krisp.ai
@@ -3617,18 +3616,6 @@ api.digi-belgium.be
 digicampus.digimobil.es
 visitors.dpgmedia.be
 cadeau.videoland.com
-app.datacamp.com
-ast-viewer.datacamp.com
-confluence.datacamp.com
-dccertified.datacamp.com
-intranet.datacamp.com
-jira.datacamp.com
-links.datacamp.com
-rdocumentation.datacamp.com
-signature.datacamp.com
-status.datacamp.com
-support.datacamp.com
-talent-jobs-api.datacamp.com
 actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
@@ -3665,8 +3652,6 @@ changelog.exoscale.com
 exoscalestatus.com
 academy.exoscale.com
 jobs.exoscale.com
-gulp.ch
-gulp.de
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
@@ -3740,10 +3725,6 @@ pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net
 ripe.net
-grizzlyforce.com
-apps.randstad.in
-cz.randstad.com
-workplace.randstad.in
 assets.rivian.com
 careers.rivian.com
 cloud.e.rivian.com
@@ -3753,8 +3734,6 @@ internalshop.rivian.com
 media.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 careers.sqills.com
 welcome.sqills.com

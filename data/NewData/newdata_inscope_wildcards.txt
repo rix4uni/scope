@@ -1,5 +1,8 @@
-*.datacamp.com
-*.ninjakiwi.me
-*.nkstatic.com
-*.sqills.com
-*.sqills.team
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com

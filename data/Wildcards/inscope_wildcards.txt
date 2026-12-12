@@ -994,7 +994,6 @@ devdegree*.shopifycloud.com
 *.techbook.de
 *.travelbook.de
 *.wissen-sie-mehr.de
-*.bmc.nl
 *.ticketing.cm.com
 *.backend-capital.com
 *.capital.com
@@ -1003,7 +1002,6 @@ devdegree*.shopifycloud.com
 *.dpgmedia.be
 *.dpgmedia.nl
 *.dashlane.com
-*.datacamp.com
 *.demorgen.be
 *.volkskrant.nl
 *.digitalocean.com
@@ -1033,8 +1031,14 @@ api-*exoscale.com
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
-*.gulp.ch
-*.gulp.de
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com
 *.hln.be
 *.parool.nl
 *.humo.be
@@ -1085,9 +1089,6 @@ sks-*.exo.io
 *.personio.de
 *.personiowhistleblowing.com
 *.ripe.net
-*.randstad.*
-*.randstadrisesmart.*
-*.risesmart.*
 *.rivian.com
 *.swisspass.ch
 *.sbb.ch
@@ -1129,7 +1130,6 @@ sks-*.exo.io
 *.sqills.team
 *.superdrug.com
 *.savers.co.uk
-*.tempo-team.*
 *.theperfumeshop.com
 *.telegraph.co.uk
 *.toasttab.com
@@ -1181,7 +1181,6 @@ sks-*.exo.io
 *.drogas.lt
 *.drogas.lv
 *.moneyback.com.hk
-*.yacht.nl
 *.pwn.intigriti.rocks
 *.intigriti.me
 *.atg.se
