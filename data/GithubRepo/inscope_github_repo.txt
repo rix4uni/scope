@@ -102,7 +102,6 @@ https://github.com/circlefin/arc-remote-signer
 https://github.com/circlefin/malachite
 https://github.com/moonpay
 https://github.com/stripe/munkisrv
-https://github.com/stripe/smokescreen
 https://github.com/DopplerHQ/cli
 https://github.com/ExodusOSS/bytes
 https://github.com/ExodusOSS/crypto
