@@ -1436,6 +1436,7 @@ worldscan.org
 sandbox-b2b.ripio.com
 trade.ripio.com
 *.deribit.com
+drb-projects.com
 insights.deribit.com
 pb.deribit.com
 test.deribit.com
@@ -1971,19 +1972,6 @@ gcr.io
 kubernetes.io
 prow.k8s.io
 coinspot.com.au
-api-sandbox.gocardless.com
-manage.gocardless
-connect-sandbox.gocardless.com
-docs.gocardless.com
-gc4x-api-sandbox.gocardless.com
-manage-sandbox.gocardless.com
-oauth-sandbox.gocardless.com
-ob.gocardless.com
-pay-sandbox.gocardless.com
-payer-details-sandbox.gocardless.com
-gocardless.com
-xero-sandbox.gocardless.com
-manage-sandbox.gocardless
 ab2b0c50cdc7b445391f99d4957850c5-cd4ccfdb37dfafad.elb.us-east-1.amazonaws.com
 aebddc74953f248bc8455665b0f7d47b-78af959a11e5d0c1.elb.us-east-1.amazonaws.com
 cloud.forescout.com
@@ -2983,9 +2971,6 @@ tequila.kiwi.com
 **tequila-api.kiwi.com
 **api.tequila.kiwi.com
 try.discourse.org
-nft.io
-canary.nft.io
-platform.enjin.io
 cdn.plaid.com
 dashboard.plaid.com
 demo.plaid.com

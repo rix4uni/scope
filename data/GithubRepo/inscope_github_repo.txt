@@ -153,7 +153,6 @@ https://github.com/kubernetes/sig-release
 https://github.com/kubernetes/test-infra
 https://github.com/kubernetes/utils
 https://github.com/kubernetes/website
-https://github.com/gocardless
 https://github.com/innocraft
 https://github.com/matomo-org
 https://github.com/matomo-org/developer-documentation
@@ -174,6 +173,7 @@ https://github.com/plaid/plaid-link-ios
 https://github.com/plaid/plaid-ruby
 https://github.com/plaid/react-native-plaid-link-sdk
 https://github.com/plaid/react-plaid-link
+https://github.com/brave/*,
 https://github.com/Shopify
 https://github.com/cdnjs/cdnjs
 https://github.com/cloudflare

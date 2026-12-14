@@ -22,7 +22,6 @@ https://github.com/maticnetwork/heimdall
 https://github.com/maticnetwork/matic-cli
 https://github.com/kubernetes/ingress-gce
 https://github.com/kubernetes/ingress-nginx
-https://github.com/gocardless/woocommerce-gateway-gocardless
 https://github.com/smartcontractkit/chainlink
 https://github.com/smartcontractkit/chainlink-evm
 https://github.com/smartcontractkit/chainlink-solana
@@ -76,10 +75,5 @@ https://github.com/cloudflare/vibesdk
 https://github.com/cloudflare/vinext-private
 https://github.com/coinbase/x402
 https://github.com/x402-foundation
-https://github.com/digitalocean/action-doctl
-https://github.com/digitalocean/godo
-https://github.com/digitalocean/pydo
-https://github.com/digitalocean/go-nbd
-https://github.com/digitalocean/do-markdownit
 https://github.com/RIPE-NCC/rpki-publication-server
 https://github.com/RIPE-NCC/rsyncit
