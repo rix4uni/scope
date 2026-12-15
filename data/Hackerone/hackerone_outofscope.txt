@@ -62,6 +62,8 @@ familiainstitucional.com.ec
 tena.com.my
 tena.com.sg
 tena.ph
+torkcr.com
+torkcn.com
 *.cdssandbox.xyz
 ai-answers.alpha.canada.ca
 ai-answers.cdssandbox.xyz
@@ -1143,16 +1145,6 @@ support.hypr.com
 *.who.int
 covid19app.who.int
 *.getbouncer.com
-freshworks.com
-marketplace-*.freshworks.com
-marketplace.freshworks.com
-yourdomain.myfreshworks.com
-*.appgallery-*.freshworks.com
-freshworks.atlassian.net
-wchat.freshchat.com
-yourdomain.freshping.io
-yourdomain.freshstatus.io
-yourdomain.freshsurvey.io
 corda.net
 r3.com
 community.doppler.com

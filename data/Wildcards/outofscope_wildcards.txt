@@ -385,8 +385,6 @@ rws*.reflexisinc.com
 *.fiserv.com
 *.who.int
 *.getbouncer.com
-marketplace-*.freshworks.com
-*.appgallery-*.freshworks.com
 *.grindrads.com
 *.intomore.com
 *.browser.cloud.com
@@ -665,13 +663,13 @@ e.g.*.slackhq.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
-*.it.datacamp.com
 *.tigrisdata.com
 *.tigrisdata.io
 *.yadifa.eu
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
+*.cineramabios.nl
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
