@@ -2308,11 +2308,6 @@ online.s-pankki.fi
 flickr.com
 modefestival.com
 whatismode.com
-developer.matomo.org
-plugins.matomo.org
-matomo.cloud
-username.matomo.cloud
-matomo.org
 *.streamlabs.com
 *vc.logitech.com
 logitech.com
@@ -2542,6 +2537,7 @@ travel.crypto.com
 web.crypto.com
 goodrx.com
 m.goodrx.com
+scriptdrop.co
 api.ort-one-pingone.com
 apps.ort-one-pingone.com
 auth.ort-one-pingone.com

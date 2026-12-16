@@ -528,8 +528,6 @@ lululemon.co.kr
 lululemon.co.nz
 lululemon.co.uk
 crateandbarrel.me
-api-prod.thatconceptstore.com
-thatconceptstore.com
 cb2.ae
 allsaints.me
 lululemon.me
