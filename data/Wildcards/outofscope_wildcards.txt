@@ -145,9 +145,6 @@ project-*.mortgagechoice.com.au
 *.mobile.uscc.com
 *.moengage.com
 *.engage.tesla.com
-*.myfourchette.com
-*.lafourchette.rest
-*.eltenedor.*
 argocd.*.uidapi.com
 *.skilljarapp.com
 *.smartling.com
@@ -477,7 +474,6 @@ rws*.reflexisinc.com
 *.wlnp.att.com
 *.workdayinfortraining.att.com
 *tworks-att.com
-*solidus.io
 *.citymapper.com
 *.drivewithvia.com
 *.criticalstack.com
@@ -673,6 +669,10 @@ e.g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 *.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
@@ -694,10 +694,14 @@ e.g.*.slackhq.com
 *.ripe.net
 *.newyorkredbulls.com
 *.event.sbb.ch
+*.red.sqills.team
+booking.*.cloud.sqills.com
+booking.*.sqills.com
 *.ccnag.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
+*.uphodl.com
 shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io

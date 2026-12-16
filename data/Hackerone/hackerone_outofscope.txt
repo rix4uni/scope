@@ -1562,7 +1562,6 @@ clec.att.com
 prod-taxexempt.att.com
 rcloud.social
 thedirectvmarketingzone.com
-*solidus.io
 *.citymapper.com
 *.drivewithvia.com
 citymapper.com
