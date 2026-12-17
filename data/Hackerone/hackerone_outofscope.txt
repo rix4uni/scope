@@ -501,7 +501,6 @@ audiblehub.com
 newsletters.audible.com
 omtrdc.net
 audiblecareers.com
-partners.vectra.ai
 *.dev.travix.com
 staging.travix.com
 stg.travix.com

@@ -16,8 +16,6 @@ jira*.integrations.asana.plus
 *.test.taxify.eu
 bugcrowd*.freshdesk.com
 *.bullish.com
-*.cisco.com
-*.workflows.meraki.com
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com

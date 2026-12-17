@@ -152,15 +152,6 @@ simnext.bullish-test.com
 cwingsfe.mafrservices.com
 chime.financial
 chimescholars.org
-merakipartners.com
-developers.meraki.com
-smhelp.meraki.com
-community.meraki.com
-community-staging.meraki.com
-*.cisco.com
-meraki.cisco.com
-documentation.meraki.com
-*.workflows.meraki.com
 data.wien.gv.at
 geschichtewiki.wien.gv.at
 bi.bildung-wien.gv.at

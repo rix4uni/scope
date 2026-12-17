@@ -154,9 +154,6 @@ chipotle.com
 chipotle.co.uk
 catering.chipotle.com
 services.chipotle.com
-*.meraki.com
-*.ikarem.io
-*.network-auth.com
 wien.gv.at
 *.wien.gv.at
 *.magwien.gv.at
