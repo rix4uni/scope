@@ -95,16 +95,6 @@ mail.gamma.nl
 mail.karwei.nl
 *.zoofy.nl
 trismegistos.org
-*.cineramabios.nl
-dev.kinepolis.com
-helpdesk.landmarkcinemas.com
-jobs.kinepolis.com
-l.kinepolis.com
-openx.kinepolis.com
-shop.kinepolis.be
-shop.kinepolis.es
-shop.kinepolis.fr
-shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
@@ -179,11 +169,10 @@ demovehicles.rivian.com
 feedback.rivian.com
 internalshop.rivian.com
 media.rivian.com
+offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
 *.event.sbb.ch
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 *.red.sqills.team
 booking.*.cloud.sqills.com
@@ -232,7 +221,6 @@ repository.vlerick.com
 spoc.myshopify.com
 vlerick.myshopify.com
 webform.vlerick.com
-marketing.nitropack.io
 getflywheel.com
 wpengine.com
 *.zabka-snrs.zabka.pl
