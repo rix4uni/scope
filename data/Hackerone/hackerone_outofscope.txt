@@ -1499,6 +1499,7 @@ mgmtpod-10.development.forescoutcloud.net
 *.bussalesret.att.com
 *.ccltraining.att.com
 *.cctrng.att.com
+*.centurylink.com
 *.comtrain.directv.com
 *.consumercares.att.com
 *.coretechtraining.att.com
@@ -1514,6 +1515,7 @@ mgmtpod-10.development.forescoutcloud.net
 *.leadershiphub.att.com
 *.learning.directv.com
 *.learningconnection.att.com
+*.lumen.com
 *.mdp.att.com
 *.mobilityranfo.att.com
 *.oml.att.com
@@ -1555,9 +1557,11 @@ attdashboard.wireless.att.com
 attpurchasing.com
 attsuppliers.com
 authkeysmx01.att.com.mx
+centurylink.com
 accesspro.att.com
 dna-uat.az.cloud.att.com
 clec.att.com
+lumen.com
 prod-taxexempt.att.com
 rcloud.social
 thedirectvmarketingzone.com
@@ -1582,8 +1586,6 @@ thinkmoney-idcheck.capitalone.co.uk
 travel-qa.capitalone.com
 travel.capitalone.com
 very-idcheck.capitalone.co.uk
-memorable.io
-reddit.secure.force.com
 *.clearxchange.com
 *bc.earlywarning.com
 api.zmsp.*.earlywarning.io
@@ -1846,7 +1848,10 @@ track.email.elastic.co
 *.communicatie.vennhypotheken.nl
 *.events.gs.com
 gs.com
+*.gspublishing.com
+*.gspublishing.gs.com
 *.overrules.vennhypotheken.nl
+*.publishing.gs.com
 *.rocaton.com
 secure.rocaton.com
 *.scripts.vennhypotheken.nl

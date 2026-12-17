@@ -1938,9 +1938,11 @@ attdashboard.wireless.att.com
 attpurchasing.com
 attsuppliers.com
 authkeysmx01.att.com.mx
+centurylink.com
 accesspro.att.com
 dna-uat.az.cloud.att.com
 clec.att.com
+lumen.com
 prod-taxexempt.att.com
 rcloud.social
 thedirectvmarketingzone.com
@@ -1960,8 +1962,6 @@ thinkmoney-idcheck.capitalone.co.uk
 travel-qa.capitalone.com
 travel.capitalone.com
 very-idcheck.capitalone.co.uk
-memorable.io
-reddit.secure.force.com
 ccpa.zellepay.com
 demo.earlywarning.com
 docs.earlywarning.com
@@ -2867,11 +2867,6 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-rancher.ninjakiwi.com
-rancher.ninjakiwi.me
-store.ninjakiwi.com
-support.ninjakiwi.com
-icarusadmin.ninjakiwi.com
 a.simplemdm.com
 personio.de
 personio.slack.com

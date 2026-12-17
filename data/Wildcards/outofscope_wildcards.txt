@@ -425,6 +425,7 @@ rws*.reflexisinc.com
 *.bussalesret.att.com
 *.ccltraining.att.com
 *.cctrng.att.com
+*.centurylink.com
 *.comtrain.directv.com
 *.consumercares.att.com
 *.coretechtraining.att.com
@@ -440,6 +441,7 @@ rws*.reflexisinc.com
 *.leadershiphub.att.com
 *.learning.directv.com
 *.learningconnection.att.com
+*.lumen.com
 *.mdp.att.com
 *.mobilityranfo.att.com
 *.oml.att.com
@@ -549,7 +551,10 @@ online.*.skybingo.com
 *.swiftype.com
 *.communicatie.vennhypotheken.nl
 *.events.gs.com
+*.gspublishing.com
+*.gspublishing.gs.com
 *.overrules.vennhypotheken.nl
+*.publishing.gs.com
 *.rocaton.com
 *.scripts.vennhypotheken.nl
 *.vennhypotheken.nl

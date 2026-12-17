@@ -586,13 +586,6 @@ vcc-*.8x8.com
 *.xunkids.com
 *.youpin.cn
 *.zmifi.com
-*.reddit.com
-*.redditblog.com
-*.reddithelp.com
-*.redditinc.com
-*.redditmedia.com
-*.snooguts.net
-*.spiketrap.io
 *.earlywarning.com
 *.zelle.com
 *.zellepay.com
@@ -767,7 +760,6 @@ paypal-*.com
 *.gsmarkets.at
 *.gsmarkets.be
 *.gsam.com
-*.gspublishing.com
 *.gsselect.com
 *.honestdollar.com
 *.marcus.co.uk
@@ -1072,8 +1064,6 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.ninjakiwi.me
-*.nkstatic.com
 *.minggo.io
 *.brightstaffing.be
 *.infino.be
