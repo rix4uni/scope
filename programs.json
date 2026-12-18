@@ -1809,62 +1809,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Axel Springer National Media & Tech",
-    "program_url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2500",
-    "inscope_domains": [
-      "newsos.com",
-      "politico.eu",
-      "adtechnology.axelspringer.com",
-      "*.asadcdn.com",
-      "bild.de",
-      "welt.de",
-      "epaper.welt.de",
-      "cancellation.prod.ps.welt.de",
-      "digital.welt.de",
-      "signin.auth.welt.de",
-      "m.bild.de",
-      "*.hey.bild.de",
-      "go.welt.de",
-      "*.auth.bild.de",
-      "*.sportbild.de",
-      "meinkonto.bild.de",
-      "*.bild.tv",
-      "*.computerbild.de",
-      "18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39",
-      "dealer.prod.ps.axelspringer.de/purchases/*",
-      "*.germany.politico.eu",
-      "*.welt.de",
-      "*.bild.de",
-      "*.bild.design",
-      "*.autobild.de",
-      "*.bz-berlin.de",
-      "*.spring-media.de",
-      "*.springtools.de",
-      "editorial.one",
-      "*.as-nmt.de",
-      "*.ein-herz-fuer-kinder.de",
-      "*.fitbook.de",
-      "*.myhomebook.de",
-      "*.petbook-magazine.com/",
-      "*.petbook.de",
-      "*.stylebook.de",
-      "*.techbook.de",
-      "*.travelbook.de",
-      "*.wissen-sie-mehr.de",
-      "technik.autobild.de",
-      "technik.beta.autobild.de"
-    ],
-    "outofscope_domains": [
-      "*.axelspringer.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-09"
-  },
-  {
     "name": "Axel Springer SE Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3659,31 +3603,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-10"
-  },
-  {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      "Host GPU visibility or state from containers granted GPU access",
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
   },
   {
     "name": "NVIDIA Vulnerability Disclosure Program",
@@ -7077,34 +6996,6 @@
     "last_updated": "2026-12-16"
   },
   {
-    "name": "Capable for Confluence Managed Bug Bounty Engagement",
-    "program_url": "https://bugcrowd.com/engagements/capableforconfluence-market",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$1500",
-    "inscope_domains": [
-      "https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1235439?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1235440?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1235438?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/2029014394?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1192022879?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1238214?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1216514/google-analytics-for-confluence-page-view-tracker-reports",
-      "https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-documents?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1224602/smartsheet-for-confluence-tables-gantt-sheets-roadmap?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1224156/miro-whiteboard-for-confluence-draw-miro-boards?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1224606/microsoft-power-bi-embed-for-confluence-reporting?hosting=cloud&tab=overview"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
-  },
-  {
     "name": "Cappsule Sarl - Marketplace Bug Bounty Program",
     "program_url": "https://bugcrowd.com/engagements/cappsule-sarl",
     "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
@@ -8266,6 +8157,20 @@
       "https://sb-console-api.fireblocks.io",
       "https://sb-mobile-api.fireblocks.io",
       "https://sandbox-api.fireblocks.io"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Fireblocks MPC Managed Bug Bounty Engagement",
+    "program_url": "https://bugcrowd.com/engagements/fireblocks-mbb-og2",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$150000",
+    "inscope_domains": [
+      "https://github.com/fireblocks/mpc-lib"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
@@ -10354,11 +10259,12 @@
       "shop.octopus.com",
       "portal.octopus.com",
       "learning.octopus.com",
-      "*.dev.octopus.com"
+      "*.dev.octopus.com",
+      "roadmap.octopus.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-18"
   },
   {
     "name": "oDesk ",
@@ -64884,6 +64790,87 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Axel Springer National Media & Tech",
+    "program_url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2500",
+    "inscope_domains": [
+      "newsos.com",
+      "politico.eu",
+      "adtechnology.axelspringer.com",
+      "*.asadcdn.com",
+      "bild.de",
+      "welt.de",
+      "epaper.welt.de",
+      "cancellation.prod.ps.welt.de",
+      "digital.welt.de",
+      "signin.auth.welt.de",
+      "m.bild.de",
+      "*.hey.bild.de",
+      "go.welt.de",
+      "*.auth.bild.de",
+      "*.sportbild.de",
+      "meinkonto.bild.de",
+      "*.bild.tv",
+      "*.computerbild.de",
+      "18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39",
+      "dealer.prod.ps.axelspringer.de/purchases/*",
+      "*.germany.politico.eu",
+      "*.welt.de",
+      "*.bild.de",
+      "*.bild.design",
+      "*.autobild.de",
+      "*.bz-berlin.de",
+      "*.spring-media.de",
+      "*.springtools.de",
+      "editorial.one",
+      "*.as-nmt.de",
+      "*.ein-herz-fuer-kinder.de",
+      "*.fitbook.de",
+      "*.myhomebook.de",
+      "*.petbook-magazine.com/",
+      "*.petbook.de",
+      "*.stylebook.de",
+      "*.techbook.de",
+      "*.travelbook.de",
+      "*.wissen-sie-mehr.de",
+      "technik.autobild.de",
+      "technik.beta.autobild.de"
+    ],
+    "outofscope_domains": [
+      "*.axelspringer.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-09"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      "Host GPU visibility or state from containers granted GPU access",
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
+  },
+  {
     "name": "Ninja Kiwi Games Bug Bounty program",
     "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64913,20 +64900,6 @@
       "support.ninjakiwi.com",
       "icarusadmin.ninjakiwi.com"
     ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Fireblocks MPC Managed Bug Bounty Engagement",
-    "program_url": "https://bugcrowd.com/engagements/fireblocks-mbb-og2",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$150000",
-    "inscope_domains": [
-      "https://github.com/fireblocks/mpc-lib"
-    ],
-    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
