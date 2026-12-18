@@ -591,10 +591,10 @@ mobileapp-gaming.mgm.mo
 mobileapp-non-gaming.mgm.mo
 identity.monash.edu
 mix.monash.edu
+apps.connect.monash.edu
 connect.monash.edu
 monash.edu
 staff.monash
-apps.connect.monash.edu
 eassessment.monash.edu
 fileshare.ze.monash.edu
 cms.mobile.monash
