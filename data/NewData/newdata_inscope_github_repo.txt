@@ -1,1 +1,1 @@
-https://github.com/mattermost/mattermost
+https://github.com/ProjectOpenSea/seaport
