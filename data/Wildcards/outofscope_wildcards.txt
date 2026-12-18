@@ -380,6 +380,7 @@ rws*.reflexisinc.com
 *.fiserv.com
 *.who.int
 *.getbouncer.com
+*.link.co
 *.grindrads.com
 *.intomore.com
 *.browser.cloud.com
@@ -644,6 +645,7 @@ e.g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com

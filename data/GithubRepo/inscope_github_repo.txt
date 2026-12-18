@@ -16,6 +16,7 @@ https://github.com/freedomofpress/securedrop-client
 https://github.com/immutable/ts-immutable-sdk
 https://github.com/justeattakeaway
 https://github.com/electroneum/electroneum
+https://github.com/mattermost/mattermost
 https://github.com/mattermost/mattermost-plugin-jira
 https://github.com/mattermost/mattermost-plugin-zoom
 https://github.com/mattermost/mattermost-plugin-github
@@ -30,7 +31,6 @@ https://github.com/mattermost/mattermost-plugin-confluence
 https://github.com/mattermost/mattermost-plugin-metrics
 https://github.com/mattermost/mattermost-plugin-channel-export
 https://github.com/OctopusDeploy
-https://github.com/ProjectOpenSea/seaport
 https://github.com/pinterest
 https://github.com/electroneum/electroneum-sc
 https://github.com/tempus-ex

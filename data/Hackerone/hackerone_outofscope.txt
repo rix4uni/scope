@@ -1141,6 +1141,9 @@ support.hypr.com
 *.who.int
 covid19app.who.int
 *.getbouncer.com
+*.link.co
+app.link.com
+app.onelink.com
 corda.net
 r3.com
 community.doppler.com
