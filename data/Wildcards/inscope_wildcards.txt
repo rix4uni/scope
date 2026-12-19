@@ -172,6 +172,7 @@ prod-*.nu.com.co
 *.nu.com.co
 *nubank.world
 *.nuinvest.com.br
+*.octopus.com
 *.openai.org
 *.openai.com
 *.opera.software
