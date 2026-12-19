@@ -4357,6 +4357,28 @@
     "last_updated": "2026-11-10"
   },
   {
+    "name": "Salto Home Solutions",
+    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "staging.api.danalock.com",
+      "Danalock Android",
+      "Danalock IOS",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "https://api.danalock.com/swagger/index.html"
+    ],
+    "outofscope_domains": [
+      "https://api.danalock.com",
+      "https://dev.api.danalock.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-02"
+  },
+  {
     "name": "Salto Vulnerability Disclosure ",
     "program_url": "https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -32821,23 +32843,8 @@
     "platform": "HackerOne",
     "reward": "$$$",
     "inscope_domains": [
-      "*.atlantichealthvirtualcare.org",
-      "*.csconnect.org",
-      "*.hhc247.org",
-      "*.hmh247.org",
       "*.khealth-test.com",
-      "*.mgbcareconnect.org",
-      "*.northwellprimarycarenow.com",
-      "*.novanthealthvirtualprimarycare.org",
-      "*.pennmedicine.connect-visit.com",
-      "*.primarycareondemand.mayoclinic.org",
-      "*.uvahealthpcod.org",
-      "6741442288",
-      "https://*.khealth.com",
-      "https://apps.apple.com/us/app/hhc-24-7/id6741442288",
-      "org.hartfordhealthcare.hhc247",
-      "patientgpt.pennmedicine.k-test.connect-visit.com",
-      "pennmedicine.k-test.connect-visit.com"
+      "https://*.khealth.com"
     ],
     "outofscope_domains": [
       "1180400838",
@@ -32848,7 +32855,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-12-19"
   },
   {
     "name": "SMTP2GO BBP",
@@ -63401,24 +63408,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "Brave Browser Desktop",
-      "Brave websites",
-      "com.brave.browser",
-      "com.brave.ios.browser",
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "PortSwigger Web Security",
     "program_url": "https://hackerone.com/portswigger",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -65487,6 +65476,24 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "Brave Browser Desktop",
+      "Brave websites",
+      "com.brave.browser",
+      "com.brave.ios.browser",
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Kinepolis Group",
     "program_url": "https://www.intigriti.com/programs/kinepolis/website/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -65648,28 +65655,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-22"
-  },
-  {
-    "name": "Salto Home Solutions",
-    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "staging.api.danalock.com",
-      "Danalock Android",
-      "Danalock IOS",
-      "https://danalock.com/",
-      "https://staging.airbnb.danalock.com/login",
-      "https://api.danalock.com/swagger/index.html"
-    ],
-    "outofscope_domains": [
-      "https://api.danalock.com",
-      "https://dev.api.danalock.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-02"
   },
   {
     "name": "UZ Leuven",

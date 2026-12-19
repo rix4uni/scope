@@ -3634,6 +3634,8 @@ media.rivian.com
 offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
+api.danalock.com
+dev.api.danalock.com
 simscale.com
 careers.sqills.com
 welcome.sqills.com

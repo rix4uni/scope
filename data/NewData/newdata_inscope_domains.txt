@@ -1,4 +1,4 @@
-opensea.io
-wallet.opensea.io
-io.opensea
-mcp.opensea.io
+staging.api.danalock.com
+danalock.com
+staging.airbnb.danalock.com
+api.danalock.com

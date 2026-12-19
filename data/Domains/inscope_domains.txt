@@ -2557,9 +2557,6 @@ api.whatnot.com
 auction-service.whatnot.com
 live-service.whatnot.com
 whatnot.com
-org.hartfordhealthcare.hhc
-patientgpt.pennmedicine.k-test.connect-visit.com
-pennmedicine.k-test.connect-visit.com
 api.smtp2go.com
 apidoc.smtp2go.com
 app.smtp2go.com
@@ -4415,6 +4412,10 @@ sbb.ch
 elvetino.ch
 sbbcargo.com
 transsicura.ch
+staging.api.danalock.com
+danalock.com
+staging.airbnb.danalock.com
+api.danalock.com
 socialdeal.nl
 partner.socialdeal.nl
 partner.socialdeal.de

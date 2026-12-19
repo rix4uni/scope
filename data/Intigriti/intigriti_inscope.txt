@@ -665,6 +665,10 @@ sbbcargo.com
 *sbbcargo.com
 transsicura.ch
 *transsicura.ch
+staging.api.danalock.com
+danalock.com
+staging.airbnb.danalock.com
+api.danalock.com
 *.cognitec-systems.de
 *.cognitec.com
 *.danalock.com
