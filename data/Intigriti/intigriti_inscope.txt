@@ -239,13 +239,6 @@ parool.nl
 app.hex.tech
 hex.tech
 bugbounty.hex.tech
-hpanel.hostinger.com
-builder.hostinger.com
-ecommerce.hostinger.com
-payments.hostinger.com
-reach.hostinger.com
-ai-builder.hostinger.com
-mail.hostinger.com
 kuleuven.be
 humo.be
 myaccount.humo.be
