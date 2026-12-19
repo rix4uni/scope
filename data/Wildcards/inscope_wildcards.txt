@@ -152,6 +152,7 @@ casino.*.betmgm.com
 *.mlife.mo
 *.mgmmacau.com
 *.tickets.mgm.mo
+*.gp.monash.edu
 *.myfitnesspal.com
 *.nr-data.net
 *.nr-ops.net
@@ -171,7 +172,6 @@ prod-*.nu.com.co
 *.nu.com.co
 *nubank.world
 *.nuinvest.com.br
-*.octopus.com
 *.openai.org
 *.openai.com
 *.opera.software

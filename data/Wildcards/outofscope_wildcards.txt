@@ -57,8 +57,6 @@ wfh*.kohls.com
 links*.nordvpn.com
 *.nuinternational.com
 *.nat-a.nubank.com.br
-*.octopus.app
-*.dev.octopus.com
 *.okta.com
 *.trexcloud.com
 *.onetrust.com
