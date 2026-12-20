@@ -4349,6 +4349,7 @@
     "inscope_domains": [
       "SimScale API",
       "SimScale Platform",
+      "SimScale MCP and OAuth",
       "SimScale Forum",
       "SimScale Website"
     ],
@@ -4358,7 +4359,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-20"
   },
   {
     "name": "Social Deal",

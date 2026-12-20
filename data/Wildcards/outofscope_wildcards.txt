@@ -583,6 +583,7 @@ email*skypicker.com
 *.wordpress.com
 **wordpress.com
 munin-*.wordpress.org
+*.gocd.org
 *.ruby-lang.org
 *.github.io
 *.ali.zomans.com

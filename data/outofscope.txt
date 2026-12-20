@@ -583,6 +583,7 @@ email*skypicker.com
 *.wordpress.com
 **wordpress.com
 munin-*.wordpress.org
+*.gocd.org
 *.ruby-lang.org
 *.github.io
 *.ali.zomans.com
@@ -1000,17 +1001,6 @@ sandbox.launchdarkly.com
 slack.launchdarkly.com
 status.launchdarkly.com
 launchdarkly.atlassian.net
-lightspeedhq.com
-pos-admin.trial.lsk.lightspeed.app
-x-series-support.lightspeedhq.com
-vendhq.force.com
-vendimageuploadcdn.global.ssl.fastly.net
-partners.vendhq.com
-track.api.vendhq.com
-your-store.vendecommerce.com
-partnerportal.vendhq.com
-support.ecwid.com
-ecwid.com
 community.li.me
 help.li.me
 li.me
@@ -3195,6 +3185,8 @@ lists.wordpress.org
 status.wordpress.org
 glotpress.blog
 wordpress.tv
+docs.gocd.org
+gocd.org
 cloud.nextcloud.com
 conf.nextcloud.com
 eventyay.com
