@@ -9092,17 +9092,17 @@
     "platform": "Bugcrowd",
     "reward": "$7500",
     "inscope_domains": [
-      "https://manager.trial.lsk.lightspeed.app/",
-      "https://mylightspeed.app",
-      "https://hq.breadcrumb.com/hq/restaurants/bounty-cafe-2/"
+      "█████████████████████████████████████████",
+      "█████████████████",
+      "███████████████████████████████████████████████████████"
     ],
     "outofscope_domains": [
-      "https://lightspeedhq.com/trial ",
-      "https://pos-admin.trial.lsk.lightspeed.app"
+      "███████████████████████",
+      "██████████████████████████████████"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-20"
   },
   {
     "name": "Lightspeed Retail",
@@ -9111,27 +9111,27 @@
     "platform": "Bugcrowd",
     "reward": "$7500",
     "inscope_domains": [
-      "https://developers.retail.lightspeed.app",
-      "https://payment-connectors.vendhq.com/",
-      "https://store.retail.lightspeed.app",
-      "https://apps.apple.com/us/app/ecwid-ecommerce/id626731456",
-      "https://play.google.com/store/apps/details?id=com.ecwid.android&pli=1",
-      "https://app.ecwid.com/api/v3/"
+      "█████████████████████████████████",
+      "█████████████████████████████",
+      "███████████████████████████",
+      "█████████████████████████████████████████████████████████",
+      "█████████████████████████████████████████████████████████████████████",
+      "██████████████████████████████"
     ],
     "outofscope_domains": [
-      "x-series-support.lightspeedhq.com",
-      "vendhq.force.com",
-      "vendimageuploadcdn.global.ssl.fastly.net",
-      "partners.vendhq.com",
-      "track.api.vendhq.com",
-      "your-store.vendecommerce.com",
-      "partnerportal.vendhq.com",
-      "https://support.ecwid.com/hc/en-us",
-      "https://www.ecwid.com/"
+      "█████████████████████████████████",
+      "████████████████",
+      "████████████████████████████████████████",
+      "███████████████████",
+      "████████████████████",
+      "████████████████████████████",
+      "████████████████████████",
+      "██████████████████████████████████",
+      "██████████████████████"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-20"
   },
   {
     "name": "Lime",
@@ -63524,6 +63524,22 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-23"
+  },
+  {
+    "name": "GoCD",
+    "program_url": "https://hackerone.com/gocd",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "GoCD (https://www.gocd.org/download)"
+    ],
+    "outofscope_domains": [
+      "*.gocd.org"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-20"
   },
   {
     "name": "Nextcloud",
