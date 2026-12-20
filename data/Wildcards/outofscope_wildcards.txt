@@ -3,6 +3,7 @@
 *streaming*.arlo.com
 cvrstreaming*.arlo.com
 jira*.integrations.asana.plus
+*.bitbucket.io
 *.trustwallet.com
 *.trustwalletapp.com
 *.binance.org
