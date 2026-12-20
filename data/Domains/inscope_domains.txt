@@ -18,19 +18,6 @@ partnerapi.arlo.com
 app.asana.com
 asana.com
 form.asana.com
-admin.atlassian.com
-id.atlassian.com
-start.atlassian.com
-bitbucket.org
-atlassian.com
-atlassian.net
-support.atlassian.com
-mcp.atlassian.com
-loom.com
-chromewebstore.google.com
-confluence.atlassian.com
-sourcetreeapp.com
-npmjs.com
 trello.com
 app.aurory.io
 store.epicgames.com
@@ -251,6 +238,7 @@ indeed.com
 apis.indeed.com
 resume.com
 wowjobs.ca
+chromewebstore.google.com
 developers.intercom.com
 api.intercom.com
 api.intercom.io
@@ -1863,6 +1851,7 @@ api.privy.io
 auth.privy.io
 dashboard.privy.io
 home.privy.io
+npmjs.com
 recovery.privy.io
 netflix.com
 beacon.netflix.com
@@ -3604,6 +3593,7 @@ xtramile.grabpay.com
 coinmate.io
 authentication.clearme.com
 clearme.atlassian.net
+atlassian.com
 clearme.com
 clear.app.link
 concierge.clearme.com

@@ -46,16 +46,6 @@ asana.com
 jira*.integrations.asana.plus
 asana.okta.com
 assets.asana.biz
-bugcrowd.com
-shop.atlassian.com
-bytebucket.org
-*.bitbucket.io
-blog.bitbucket.org
-support.atlassian.com
-atlassian.net
-jira.com
-support.loom.com
-info.loom.com
 trello.com
 blog.aurory.io
 sentry.io
@@ -138,6 +128,7 @@ support.bitso.com
 *.test.taxify.eu
 business-old.bolt.eu
 bugcrowd*.freshdesk.com
+bugcrowd.com
 blog.bugcrowd.com
 researcherdocs.bugcrowd.com
 pages.bugcrowd.com
