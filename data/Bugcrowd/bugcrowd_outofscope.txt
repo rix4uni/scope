@@ -223,6 +223,7 @@ academy.hostgator.com
 hostgator.com.br
 *.hostgator.com.br
 *.hostgator.mx
+myprotein.com.tr
 backend.ibotta.com
 ir.ibotta.com
 trust.ibotta.com

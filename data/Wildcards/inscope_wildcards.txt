@@ -78,6 +78,12 @@ casino.*.betmgm.com
 *.xyzbmojn.net
 *.kiln.it
 *.staging.gearset.com
+*.cultbeauty.co.uk
+*.lookfantastic.com
+*.myprotein.com
+*.myvitamins.com
+*.arrowfilms.com
+*.mankind.co.uk
 *.movilepay.com
 *.movilepay.com.br
 *.zoop.com.br

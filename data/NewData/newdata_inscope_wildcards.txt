@@ -1,5 +1,6 @@
-*.atlassian.com
-*.atl-paas.net
-*.atlassian.net
-*.atlastunnel.com
-*.loom.com
+*.cultbeauty.co.uk
+*.lookfantastic.com
+*.myprotein.com
+*.myvitamins.com
+*.arrowfilms.com
+*.mankind.co.uk

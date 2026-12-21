@@ -203,6 +203,13 @@ app.glean.com
 bug-bounty-be.glean.com
 hostgator.com.br
 financeiro.hostgator.com.br
+cultbeauty.co.uk
+lookfantastic.com
+myprotein.com
+myvitamins.com
+arrowfilms.com
+mankind.co.uk
+matalan.co.uk
 accounts.hytale.com
 store.hytale.com
 hytale.com
