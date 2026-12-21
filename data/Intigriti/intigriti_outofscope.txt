@@ -110,11 +110,6 @@ media.nexuzhealth.be
 idp-contact.nexuzhealth.be
 *.nexuzhealth.pro
 *.vectus.in
-a.simplemdm.com
-*.pdq.com
-*.pdq.tools
-*.simplemdm.com
-*.smartdeploy.com
 *.circula.com
 personio.de
 personio.slack.com
@@ -168,8 +163,6 @@ offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
 *.event.sbb.ch
-api.danalock.com
-dev.api.danalock.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
 viavika.no

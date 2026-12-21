@@ -489,7 +489,6 @@ api.zmsp.*.earlywarning.io
 ccpa*.zellepay.com
 *.email.instacart.com
 *.unatalabs.com
-*.fndl.dev
 *.gokangu.cl
 *.gokangu.co
 *.gokangu.mx
@@ -612,12 +611,6 @@ dev*.playcanvas.com
 *.roomvaluesteam.com
 *.testaroom.cloud
 *.testaroom.com
-*.ubercarshare.com
-*.uberscoot.us
-*.ubertransit.io
-*scaledsolutions.uber.com
-scaledsolutions*.uber.com
-*.uber.com.cn
 *.yelp-support.com
 *.boost.livestream.com
 *.cdn.magisto.com
@@ -678,10 +671,6 @@ e.g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
-*.pdq.com
-*.pdq.tools
-*.simplemdm.com
-*.smartdeploy.com
 *.circula.com
 *.cpa.iqoption.com
 *.brightplus.be

@@ -1598,14 +1598,6 @@ lineemup-dev.wnba.com
 lineemup.wnba.com
 lockervision.nba.com
 lockervisionteam.nba.com
-login-dev.nba.com
-login-dev.wnba.com
-login-qa.nba.com
-login-qa.wnba.com
-login-uat.nba.com
-login-uat.wnba.com
-login.nba.com
-login.wnba.com
 longisland-dev.gleague.nba.com
 longisland-qa.gleague.nba.com
 longisland.gleague.nba.com
@@ -1935,6 +1927,7 @@ capability.prod.innovexperiments.com
 cis.visa.com
 codeofconduct.visa.com
 console.tink.com
+console.production.br.tink.com
 developer.authorize.net
 developer.currencycloud.com
 developer.cybersource.com
@@ -2877,12 +2870,6 @@ front.com
 api2.frontapp.com
 dev.frontapp.com
 app.frontapp.com
-support.fanduel.com
-support.tvg.com
-4njbets.com
-4njbets.us.betfair.com
-login-4ngbets.us.betfair.com
-login-4njbets.us.betfair.com
 accounts.creditkarma.com
 api.creditkarma.com
 blog.creditkarma.com
@@ -3760,8 +3747,6 @@ ir.bookingholdings.com
 press.priceline.com
 bookingholdings.com
 getaroom.com
-appsec-analysis.uber.com
-uber.com
 yelptop100.com
 community.vhx.tv
 vimeo.com
@@ -4300,10 +4285,6 @@ idp-contact.nexuzhealth.be
 media.nexuzhealth.be
 associatie.kuleuven.be
 webwsp.aps.kuleuven.be
-auth2.pdq.com
-library.pdq.com
-portal.pdq.com
-app.pdq.com
 hstconboarding.peoplecert.org
 atv.peoplecert.org
 selt.languagecert.org
@@ -4417,10 +4398,6 @@ sbb.ch
 elvetino.ch
 sbbcargo.com
 transsicura.ch
-staging.api.danalock.com
-danalock.com
-staging.airbnb.danalock.com
-api.danalock.com
 socialdeal.nl
 partner.socialdeal.nl
 partner.socialdeal.de
