@@ -6699,6 +6699,23 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
+    "program_url": "https://bugcrowd.com/engagements/browserstack-market",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$1500",
+    "inscope_domains": [
+      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud&tab=overview"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Bugcrowd",
     "program_url": "https://bugcrowd.com/engagements/bugcrowd",
     "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
@@ -8132,22 +8149,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "SecureDrop",
-    "program_url": "https://bugcrowd.com/engagements/freedomofpress",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$2500",
-    "inscope_domains": [
-      "https://github.com/freedomofpress/securedrop",
-      "https://github.com/freedomofpress/securedrop-workstation",
-      "https://github.com/freedomofpress/securedrop-client"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Gearset: Managed Bug Bounty",
     "program_url": "https://bugcrowd.com/engagements/gearset-mbb",
     "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
@@ -8279,6 +8280,28 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "The Hut Group: Public Managed Bug Bounty Engagement",
+    "program_url": "https://bugcrowd.com/engagements/hutgroup-public",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$2500",
+    "inscope_domains": [
+      "https://www.cultbeauty.co.uk/",
+      "https://www.lookfantastic.com/",
+      "https://www.myprotein.com/",
+      "https://www.myvitamins.com/",
+      "https://www.arrowfilms.com",
+      "https://www.mankind.co.uk/",
+      "https://www.matalan.co.uk"
+    ],
+    "outofscope_domains": [
+      "https://www.myprotein.com.tr/"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-15"
   },
   {
     "name": "Hypixel Studios Managed Bug Bounty Engagement",
@@ -8610,25 +8633,6 @@
       "https://marketplace.atlassian.com/apps/31399/jql-tricks-plugin?hosting=cloud&tab=overview"
     ],
     "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Jora",
-    "program_url": "https://bugcrowd.com/engagements/jora",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$2500",
-    "inscope_domains": [
-      "*.jora.com",
-      "*.jora.xyz",
-      "https://apps.apple.com/au/app/jora-jobs-job-search-work/id917565665",
-      "https://play.google.com/store/apps/details?id=com.jora.android&hl=en_US\t"
-    ],
-    "outofscope_domains": [
-      "*.joralocal.com.au\t"
-    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -65389,45 +65393,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "BrowserStack Inc. Marketplace Managed Bug Bounty Engagement",
-    "program_url": "https://bugcrowd.com/engagements/browserstack-market",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$1500",
-    "inscope_domains": [
-      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud&tab=overview"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "The Hut Group: Public Managed Bug Bounty Engagement",
-    "program_url": "https://bugcrowd.com/engagements/hutgroup-public",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$2500",
-    "inscope_domains": [
-      "https://www.cultbeauty.co.uk/",
-      "https://www.lookfantastic.com/",
-      "https://www.myprotein.com/",
-      "https://www.myvitamins.com/",
-      "https://www.arrowfilms.com",
-      "https://www.mankind.co.uk/",
-      "https://www.matalan.co.uk"
-    ],
-    "outofscope_domains": [
-      "https://www.myprotein.com.tr/"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-15"
   },
   {
     "name": "Salto Home Solutions",
