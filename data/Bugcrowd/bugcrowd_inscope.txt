@@ -193,6 +193,17 @@ api.cloudinary.com
 res.cloudinary.com
 mediaflows.cloudinary.com
 dimensions.cloudinary.com
+eua.cms.gov
+*.eua.cms.gov
+idm.cms.gov
+cmsnationaltrainingprogram.cms.gov
+*nsa-idr.cms.gov
+qpp.cms.gov
+csscoperations.com
+*.cms.gov
+*.medicaid.gov
+insurekidsnow.gov
+*.bluebutton.cms.gov
 adhoc-bugcrowd.cdn-code.org
 adhoc-bugcrowd-studio.cdn-code.org
 coindesk.com
