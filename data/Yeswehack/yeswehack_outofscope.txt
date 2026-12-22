@@ -98,8 +98,6 @@ projeqtor.infomaniak.com
 *.louisvuitton.com
 paymaya.com
 api.moneyboxapp.com
-otto.de
-keycloak.apps.otto.de
 *.osp.ovh.com
 checkout-service.paddle.com
 buy.paddle.com

@@ -1,4 +1,4 @@
-*.truelayer.cloud
-*.truelayer.io
-*.topperpay.com
-*.uphold.com
+*.sc-auth.net
+*.skin.club
+*.cs2.club
+*.usc-auth.net

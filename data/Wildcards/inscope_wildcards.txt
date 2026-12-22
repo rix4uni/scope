@@ -243,6 +243,10 @@ prod-*.nu.com.co
 *.prd.services.simplisafe.com
 *.prd.aser.simplisafe.com
 *.prd.webapps.simplisafe.com
+*.sc-auth.net
+*.skin.club
+*.cs2.club
+*.usc-auth.net
 *.skyscanner.net
 *.sophos.com
 *.soundcloud.org
@@ -1111,9 +1115,7 @@ sks-*.exo.io
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
-*.truelayer.cloud
 *.truelayer.com
-*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
@@ -1121,8 +1123,6 @@ sks-*.exo.io
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.topperpay.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk

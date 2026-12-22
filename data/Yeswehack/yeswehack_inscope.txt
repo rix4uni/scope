@@ -442,13 +442,6 @@ api.moneyboxapp.com
 admin.moneyboxapp.org
 admin-roundups.moneyboxapp.org
 sycamore.moneyboxapp.org
-otto.de
-lascana.de
-teleoptiprd.otto.de
-mmp.otto.de
-orbidder.otto.de
-supplier-connect.otto.de
-retail-api.otto.de
 api.ovh.com
 ovh.com
 *.soyoustart.com

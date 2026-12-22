@@ -1799,8 +1799,6 @@ public.bitmex.com
 research.bitmex.com
 status.bitmex.com
 support.bitmex.com
-onum-labs.com
-onum.com
 *.azuredatabricks.net
 *.cloud.databricks.com
 *.gcp.databricks.com
@@ -2097,7 +2095,6 @@ svn.dyson.com
 test.oepay.dyson.cn
 view.dyson.com
 dyson.ovh
-hg.weblate.org
 help.lyst.com
 domainkey.kiwi.com
 *.coupons.kiwi.com

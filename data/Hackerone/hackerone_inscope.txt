@@ -2550,6 +2550,8 @@ bitmex.com
 apps.apple.com
 falcon-sandbox.com
 hybrid-analysis.com
+onum-labs.com
+onum.com
 play.google.com
 sgnl.ai
 sgnl.cloud
