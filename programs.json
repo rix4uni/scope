@@ -1641,28 +1641,6 @@
     "last_updated": "2026-11-26"
   },
   {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Arbonia VDP program",
     "program_url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2973,6 +2951,26 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-14"
+  },
+  {
+    "name": "Hostinger Sprint Program (POV)",
+    "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$25000",
+    "inscope_domains": [
+      "hpanel.hostinger.com",
+      "builder.hostinger.com",
+      "ecommerce.hostinger.com",
+      "payments.hostinger.com",
+      "reach.hostinger.com",
+      "ai-builder.hostinger.com",
+      "mail.hostinger.com"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "House of HR Vulnerability Disclosure Program",
@@ -64512,6 +64510,28 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4000",
+    "inscope_domains": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "outofscope_domains": [
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "PDQ bug bounty program",
     "program_url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -66194,26 +66214,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Hostinger Sprint Program (POV)",
-    "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$25000",
-    "inscope_domains": [
-      "hpanel.hostinger.com",
-      "builder.hostinger.com",
-      "ecommerce.hostinger.com",
-      "payments.hostinger.com",
-      "reach.hostinger.com",
-      "ai-builder.hostinger.com",
-      "mail.hostinger.com"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
   },
   {
     "name": "Kinepolis Group",
