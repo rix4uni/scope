@@ -956,12 +956,13 @@ valuations-sit.uat.proptrack.com
 proptrack.com
 proptrack.com.au
 recordedfuture.com
-tria.ge
-id.recordedfuture.com
-hatching.io
-geminiadvisory.io
 app.recordedfuture.com
 api.recordedfuture.com
+id.recordedfuture.com
+mcp.recordedfuture.com
+hatching.io
+tria.ge
+geminiadvisory.io
 securitytrails.com
 riskrecon.com
 vendor.riskrecon.com
@@ -972,7 +973,6 @@ auth.riskrecon.com
 auth.riskrecon.eu
 portal.riskrecon.com
 portal.riskrecon.eu
-mcp.recordedfuture.com
 refined.site
 refinedsites.refinedwiki.com
 app.requirementyogi.com

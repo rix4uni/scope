@@ -1,5 +1,4 @@
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
-*.sqills.com
-*.sqills.team
+*.truelayer.cloud
+*.truelayer.io
+*.topperpay.com
+*.uphold.com
