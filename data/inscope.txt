@@ -278,8 +278,6 @@ api-*.soundcloud.com
 *.bokuntest.com
 *.api.ua.com
 *.underarmour.cn
-*.unisys.com
-*.unifysquare.com
 *.gtld-servers.net
 *.youcouldbe.com
 *.namestudioforsocial.com
@@ -935,6 +933,9 @@ devdegree*.shopifycloud.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -1044,12 +1045,6 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.minggo.io
-*.brightstaffing.be
-*.infino.be
-*.parentia.be
-*.easypay-group.com
-*.partena-professional.be
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
@@ -1094,6 +1089,8 @@ sks-*.exo.io
 *.vintia.com
 *.wecosystem.com
 *.app.spacelift.dev
+*.sqills.com
+*.sqills.team
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
@@ -2156,8 +2153,6 @@ vtxapp9p.underarmour.com
 vtxapp9q.underarmour.com
 vtxapp9d.underarmour.com
 vtxappd.underarmour.com
-unisys.com
-unifysquare.com
 id.unity.com
 api.unity.com
 cloud.unity.com

@@ -3,6 +3,10 @@
 support.1password.com
 *.aikido.dev
 actie.ad.nl
+*.allegro.cz
+*.allegro.pl
+*.allegro.sk
+*.allegrogroup.com
 *.axelspringer.com
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
@@ -159,6 +163,11 @@ offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
 *.event.sbb.ch
+*.red.sqills.team
+booking.*.cloud.sqills.com
+booking.*.sqills.com
+careers.sqills.com
+welcome.sqills.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
 viavika.no
