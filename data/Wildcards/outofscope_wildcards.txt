@@ -623,10 +623,6 @@ status.*.coinbase.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.allegro.cz
-*.allegro.pl
-*.allegro.sk
-*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -648,7 +644,6 @@ status.*.coinbase.com
 *.configuratoren.nl
 *.zoofy.nl
 *.lxc.liferay.com
-*.monzo.me
 *.nexuzhealth.pro
 *.vectus.in
 *.circula.com
@@ -676,7 +671,6 @@ status.*.coinbase.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
-*.uphodl.com
 shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io
