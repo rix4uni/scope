@@ -16,9 +16,6 @@ jira*.integrations.asana.plus
 *.test.taxify.eu
 bugcrowd*.freshdesk.com
 *.bullish.com
-*.data.cms.gov
-*.healthcare.gov
-*.cuidadodesalud.gov
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com
@@ -660,6 +657,7 @@ e.g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
+*.cineramabios.nl
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
@@ -868,8 +866,6 @@ shop.classdojo.com
 learn.clickhouse.com
 support.cloudinary.com
 wiki.cloudinary.com
-portal.cms.gov
-medicare.gov
 hourofcode.com
 advocacy.code.org
 consensus2023.coindesk.com
@@ -3542,6 +3538,15 @@ mail.gamma.be
 mail.gamma.nl
 mail.karwei.nl
 trismegistos.org
+dev.kinepolis.com
+helpdesk.landmarkcinemas.com
+jobs.kinepolis.com
+l.kinepolis.com
+openx.kinepolis.com
+shop.kinepolis.be
+shop.kinepolis.es
+shop.kinepolis.fr
+shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
@@ -3588,8 +3593,6 @@ media.rivian.com
 offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
 viavika.no

@@ -16,9 +16,6 @@ jira*.integrations.asana.plus
 *.test.taxify.eu
 bugcrowd*.freshdesk.com
 *.bullish.com
-*.data.cms.gov
-*.healthcare.gov
-*.cuidadodesalud.gov
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com
@@ -660,6 +657,7 @@ e.g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
+*.cineramabios.nl
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
