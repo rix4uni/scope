@@ -82,15 +82,6 @@ links*.nordvpn.com
 *.privacypedia.com
 *.esgiq.com
 *.trustweek2021.com
-*.optus.com.au
-*.nsw.optusnet.com.au
-*.vic.optusnet.com.au
-*.wa.optusnet.com.au
-*.sa.optusnet.com.au
-*.qld.optusnet.com.au
-*.nt.optusnet.com.au
-*.act.optusnet.com.au
-*.tas.optusnet.com.au
 *.neatcommerce.com
 *.neattest.com
 *.neat.com.hk
@@ -633,10 +624,6 @@ e.g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.allegro.cz
-*.allegro.pl
-*.allegro.sk
-*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -661,6 +648,10 @@ e.g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 *.circula.com
 *.cpa.iqoption.com
 *.brightplus.be

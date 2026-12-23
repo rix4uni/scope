@@ -3,10 +3,6 @@
 support.1password.com
 *.aikido.dev
 actie.ad.nl
-*.allegro.cz
-*.allegro.pl
-*.allegro.sk
-*.allegrogroup.com
 *.axelspringer.com
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
@@ -123,6 +119,11 @@ media.nexuzhealth.be
 idp-contact.nexuzhealth.be
 *.nexuzhealth.pro
 *.vectus.in
+a.simplemdm.com
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 *.circula.com
 personio.de
 personio.slack.com
@@ -204,6 +205,7 @@ repository.vlerick.com
 spoc.myshopify.com
 vlerick.myshopify.com
 webform.vlerick.com
+marketing.nitropack.io
 getflywheel.com
 wpengine.com
 *.zabka-snrs.zabka.pl
