@@ -1,6 +1,9 @@
-*.deliciousbrains.com
-*.localwp.com
-*.nitropack.io
-*.studiopress.com
-*.wpengine.io
-*.wpesvc.net
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
+*.monzo.com
+*.prod-ffs.io
+*.truelayer.cloud
+*.truelayer.io
+*.topperpay.com
+*.uphold.com

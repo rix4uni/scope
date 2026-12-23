@@ -157,6 +157,7 @@ chimescholars.org
 data.wien.gv.at
 geschichtewiki.wien.gv.at
 bi.bildung-wien.gv.at
+*.wgm.wien.at
 shop.classdojo.com
 learn.clickhouse.com
 support.cloudinary.com

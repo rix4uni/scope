@@ -2518,10 +2518,6 @@ concrete5.org
 concretecms.com
 *.concretecms.org
 concretecms.org
-*.glitchthegame.com
-slackhq.com
-e.g.*.slackhq.com
-status.slack.com
 *.rubyonrails.org
 go.hacker.one
 h1.community
