@@ -969,10 +969,9 @@ mfa.simplisafe.com
 *.prd.aser.simplisafe.com
 *.prd.webapps.simplisafe.com
 media.simplisafe.com
-*.sc-auth.net
 *.skin.club
 *.cs2.club
-skin.club
+*.sc-auth.net
 *.usc-auth.net
 skroutz.gr
 gateway.skyscanner.net

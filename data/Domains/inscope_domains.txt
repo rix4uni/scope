@@ -730,7 +730,6 @@ webapp.simplisafe.com
 webapp.simplisafe.co.uk
 mfa.simplisafe.com
 media.simplisafe.com
-skin.club
 skroutz.gr
 gateway.skyscanner.net
 skyscanner.net
@@ -3893,6 +3892,7 @@ sign.dropbox.com
 app.reclaim.ai
 docsend.com
 hellofax.com
+docs.google.com
 staatsloterij.nederlandseloterij.nl
 krasloten.nederlandseloterij.nl
 eurojackpot.nederlandseloterij.nl

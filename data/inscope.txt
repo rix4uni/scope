@@ -237,9 +237,9 @@ prod-*.nu.com.co
 *.prd.services.simplisafe.com
 *.prd.aser.simplisafe.com
 *.prd.webapps.simplisafe.com
-*.sc-auth.net
 *.skin.club
 *.cs2.club
+*.sc-auth.net
 *.usc-auth.net
 *.skyscanner.net
 *.sophos.com
@@ -1931,7 +1931,6 @@ webapp.simplisafe.com
 webapp.simplisafe.co.uk
 mfa.simplisafe.com
 media.simplisafe.com
-skin.club
 skroutz.gr
 gateway.skyscanner.net
 skyscanner.net
@@ -5094,6 +5093,7 @@ sign.dropbox.com
 app.reclaim.ai
 docsend.com
 hellofax.com
+docs.google.com
 staatsloterij.nederlandseloterij.nl
 krasloten.nederlandseloterij.nl
 eurojackpot.nederlandseloterij.nl

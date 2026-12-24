@@ -183,10 +183,6 @@ argocd.*.uidapi.com
 *.rukkaz.com
 *.superawesome.com
 *.superawesome.tv
-*.gogoair.*.com
-*gogo*.com
-*gogo.com
-gogo*.com
 *.cdssandbox.xyz
 *.cas.l3harris.com
 *.cts.l3harris.com
