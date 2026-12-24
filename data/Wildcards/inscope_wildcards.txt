@@ -15,8 +15,6 @@
 *.atlastunnel.com
 *.loom.com
 *.cic-bug-bounty.auth0app.com
-*.backblazeb2.com
-*.backblaze.com
 *.binance.com
 *.binance.us
 *.bitdefender.net
@@ -1039,12 +1037,6 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.app.personio-dev.com
-*.app.personio.com
-*.personio-internal.de
-*.personio.tools
-*.personio.de
-*.personiowhistleblowing.com
 *.ripe.net
 *.rivian.com
 *.swisspass.ch

@@ -2489,6 +2489,25 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Dstny",
+    "program_url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€540",
+    "inscope_domains": [
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238"
+    ],
+    "outofscope_domains": [
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1370437389#gid=1370437389"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-24"
+  },
+  {
     "name": "Dutch Lottery VDP",
     "program_url": "https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3555,31 +3574,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-10"
-  },
-  {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      "Host GPU visibility or state from containers granted GPU access",
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
   },
   {
     "name": "NVIDIA Vulnerability Disclosure Program",
@@ -11882,22 +11876,22 @@
     "last_updated": "2026-11-16"
   },
   {
-    "name": "Skin.Club Managed Public Bug Bounty Engagement",
+    "name": "SKIN.CLUB",
     "program_url": "https://bugcrowd.com/engagements/skinclub-public",
     "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
     "platform": "Bugcrowd",
     "reward": "$3000",
     "inscope_domains": [
-      "*.sc-auth.net",
-      "*.skin.club",
-      "*.cs2.club",
-      "SKIN.CLUB Steam Integration",
-      "*.usc-auth.net"
+      "*.skin.club (all subdomains, API endpoints, wiki and community sites)",
+      "*.cs2.club (product mirror, all subdomains)",
+      "*.sc-auth.net (all subdomains, authentication services)",
+      "*.usc-auth.net (all subdomains, authentication services)",
+      "Steam Integration (our trade bot accounts and the services that run them, how we store and use our Steam API keys, and how we create, verify and credit trade offers)"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-22"
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Skroutz Public Managed Bug Bounty",
@@ -14454,50 +14448,6 @@
       "*.discoverfinancial.com"
     ],
     "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Gogo VDP",
-    "program_url": "https://hackerone.com/gogo_vdp",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "gogogenius.stage.gogoair.cloud"
-    ],
-    "outofscope_domains": [
-      "gogo-cards.com",
-      "gogo-tours.fr",
-      "gogo.mw",
-      "gogo705.com",
-      "gogo750.com",
-      "gogomuseumcafe.com",
-      "gogosqueez.com",
-      "gogotelugo.com",
-      "gogotours.ca",
-      "http://gpden.gogoair.com",
-      "http://gpmlb.gogoair.com",
-      "https://gogo.aero",
-      "https://gogo.to",
-      "https://gosatcom.net",
-      "https://satcomdirect.com.br",
-      "https://satcomsimple.com",
-      "https://satcomtest.com",
-      "https://www.sdgov.gogoair.com",
-      "legacy.gogoair.com",
-      "www.*.gogoair.*.com",
-      "www.*gogo*.com",
-      "www.*gogo.com",
-      "www.aeroxr.com",
-      "www.gogo*.*",
-      "www.gogo*.com",
-      "www.gogo574.com",
-      "www.gogoair.com",
-      "www.gogocloud.net",
-      "www.gogocommercialaviation.com"
-    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -57197,7 +57147,6 @@
       "com.amazon.ihm.candycane",
       "com.amazon.imdb.tv.mobile.app",
       "com.amazon.kindle",
-      "com.amazon.kisan.app",
       "com.amazon.mShop.android.business.shopping",
       "com.amazon.mShop.android.shopping",
       "com.amazon.minitv.android.app",
@@ -57242,7 +57191,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-09"
+    "last_updated": "2026-12-24"
   },
   {
     "name": "CS Money",
@@ -64477,6 +64426,93 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      "Host GPU visibility or state from containers granted GPU access",
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Skin.Club Managed Public Bug Bounty Engagement",
+    "program_url": "https://bugcrowd.com/engagements/skinclub-public",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$3000",
+    "inscope_domains": [
+      "*.sc-auth.net",
+      "*.skin.club",
+      "*.cs2.club",
+      "SKIN.CLUB Steam Integration",
+      "*.usc-auth.net"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-22"
+  },
+  {
+    "name": "Gogo VDP",
+    "program_url": "https://hackerone.com/gogo_vdp",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "gogogenius.stage.gogoair.cloud"
+    ],
+    "outofscope_domains": [
+      "gogo-cards.com",
+      "gogo-tours.fr",
+      "gogo.mw",
+      "gogo705.com",
+      "gogo750.com",
+      "gogomuseumcafe.com",
+      "gogosqueez.com",
+      "gogotelugo.com",
+      "gogotours.ca",
+      "http://gpden.gogoair.com",
+      "http://gpmlb.gogoair.com",
+      "https://gogo.aero",
+      "https://gogo.to",
+      "https://gosatcom.net",
+      "https://satcomdirect.com.br",
+      "https://satcomsimple.com",
+      "https://satcomtest.com",
+      "https://www.sdgov.gogoair.com",
+      "legacy.gogoair.com",
+      "www.*.gogoair.*.com",
+      "www.*gogo*.com",
+      "www.*gogo.com",
+      "www.aeroxr.com",
+      "www.gogo*.*",
+      "www.gogo*.com",
+      "www.gogo574.com",
+      "www.gogoair.com",
+      "www.gogocloud.net",
+      "www.gogocommercialaviation.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Allegro",
     "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64497,25 +64533,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Dstny",
-    "program_url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€770",
-    "inscope_domains": [
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238"
-    ],
-    "outofscope_domains": [
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1370437389#gid=1370437389"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-04"
   },
   {
     "name": "Lansweeper Bug Bounty Program",

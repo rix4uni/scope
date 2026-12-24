@@ -49,7 +49,6 @@ samltool.io
 webauthn.me
 openidconnect.net
 jwt.io
-backblaze.com
 barracuda.com
 api.coinmarketcap.com
 pro-api.coinmarketcap.com
@@ -2648,7 +2647,6 @@ figma.com
 weavy.ai
 appsource.microsoft.com
 api.figma.com
-amazon.speech.sim
 amazonpayinsurance.in
 amazonpay.in
 in.amazon.mshop.android.business.shopping
@@ -4240,12 +4238,6 @@ idp-contact.nexuzhealth.be
 media.nexuzhealth.be
 associatie.kuleuven.be
 webwsp.aps.kuleuven.be
-api.personio-dev.com
-api.personio.com
-hug.personio.com
-personio.de
-personio.com
-community.personio.com
 login-test.portofantwerpbruges.com
 api-accpt.portofantwerp.com
 api-accpt.portofantwerpbruges.com
@@ -5004,6 +4996,7 @@ uketa.vfsglobal.com
 vfsglobalcustomerexperience.com
 visaforkorea-sl.com
 expocitydubaivfs.com
+qatarvisacenter.com
 vinci.com
 leonard.vinci.com
 castor.vinci.com

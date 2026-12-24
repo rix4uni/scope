@@ -642,7 +642,6 @@ status.*.coinbase.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
-*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
@@ -3479,12 +3478,6 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-personio.de
-personio.slack.com
-statuspage.personio.de
-support.personio.de
-personio.com
-personio.es
 future.portofantwerp.com
 future.portofantwerpbruges.com
 jobs.portofantwerp.com

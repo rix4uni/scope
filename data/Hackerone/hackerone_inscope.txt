@@ -1847,7 +1847,6 @@ api.figma.com
 *.amazon.sg
 *.amazon.*
 *.amazon
-amazon.speech.sim
 amazonpayinsurance.in
 amazonpay.in
 in.amazon.mshop.android.business.shopping
