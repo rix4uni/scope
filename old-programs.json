@@ -1577,6 +1577,28 @@
     "last_updated": "2026-11-26"
   },
   {
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4000",
+    "inscope_domains": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "outofscope_domains": [
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Arbonia VDP program",
     "program_url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3172,6 +3194,81 @@
     "last_updated": "2026-12-04"
   },
   {
+    "name": "Kinepolis Group",
+    "program_url": "https://www.intigriti.com/programs/kinepolis/website/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "*.klubcinema.fr",
+      "*.megatix.be  ",
+      "booking.mjrtheatres.com",
+      "extras.landmarkcinemas.com",
+      "identityserver.landmarkcinemas.com",
+      "kinepolis.megatix.be",
+      "luxfilmfestfilms.megatix.be",
+      "luxfilmfestproducts.megatix.be",
+      "luxfilmfesttickets.megatix.be",
+      "movieapi.kinepolis.megatix.be",
+      "tickets.kinepolis.be",
+      "tickets.kinepolis.ch",
+      "tickets.kinepolis.es",
+      "tickets.kinepolis.fr",
+      "tickets.kinepolis.lu",
+      "tickets.kinepolis.nl",
+      "userprofile-ui.landmarkcinemas.com",
+      "www.kinepolis.be ",
+      "www.kinepolis.ch ",
+      "www.kinepolis.com ",
+      "www.kinepolis.es ",
+      "www.kinepolis.fr ",
+      "www.kinepolis.lu ",
+      "www.kinepolis.nl ",
+      "www.landmarkcinemas.com",
+      "www.mjrtheatres.com",
+      "business.kinepolis.be",
+      "business.kinepolis.lu",
+      "business.kinepolis.nl",
+      "com.inthepocket.kinepolis",
+      "extras-acc.landmarkcinemas.com",
+      "https://movieclub-int.kinepolis.com",
+      "https://movienow-int.kinepolis.be/admin",
+      "https://shop-acc.kinepolis.be/",
+      "identityserver-acc.landmarkcinemas.com",
+      "kinepolis-studio.be",
+      "kinepolis/id368204284",
+      "nz.co.vista.android.movie.mjrtheatres",
+      "stage.landmarkcinemas.com",
+      "userprofile-acc.landmarkcinemas.com",
+      "www.kinepolis.biz",
+      "*.kinepolis.be",
+      "*.kinepolis.ch",
+      "*.kinepolis.com",
+      "*.kinepolis.fr",
+      "*.kinepolis.lu",
+      "*.kinepolis.nl",
+      "*.landmarkcinemas.com",
+      "*.mjrtheatres.com",
+      "522089287",
+      "egaming.kinepolis.es"
+    ],
+    "outofscope_domains": [
+      "*.cineramabios.nl",
+      "dev.kinepolis.com",
+      "helpdesk.landmarkcinemas.com",
+      "jobs.kinepolis.com",
+      "l.kinepolis.com",
+      "openx.kinepolis.com",
+      "shop.kinepolis.be ",
+      "shop.kinepolis.es",
+      "shop.kinepolis.fr ",
+      "shop.kinepolis.lu"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Kiwa Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/kiwa/kiwavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3577,6 +3674,58 @@
     "last_updated": "2026-12-10"
   },
   {
+    "name": "Monzo Public Bug Bounty Program",
+    "program_url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "GBP12500",
+    "inscope_domains": [
+      "*.monzo.com",
+      "*.prod-ffs.io",
+      "1052238659",
+      "co.uk.getmondo",
+      "www.monzo.com",
+      "monzo.com"
+    ],
+    "outofscope_domains": [
+      "*/p2p/*",
+      "*/contact-discovery/*",
+      "*/inbound-p2p/*",
+      "*.monzo.me",
+      "community.monzo.com",
+      "login.internal.monzo.com",
+      "monzo.me"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      "Host GPU visibility or state from containers granted GPU access",
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
+  },
+  {
     "name": "NVIDIA Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3797,6 +3946,41 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Personio",
+    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/",
+      "https://community.personio.com",
+      "Other assets owned by Personio"
+    ],
+    "outofscope_domains": [
+      "*.circula.com",
+      " www.personio.de",
+      "personio.slack.com",
+      "statuspage.personio.de",
+      "support.personio.de",
+      "www.personio.com",
+      "www.personio.es"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Port of Antwerp-Bruges",
@@ -4264,6 +4448,21 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-03"
+  },
+  {
+    "name": "Skoda Auto Bug Bounty Program",
+    "program_url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810",
+      "cz.skodaauto.myskoda"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-16"
   },
   {
     "name": "Social Deal",
@@ -5742,59 +5941,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Arlo Cash Rewards",
-    "program_url": "https://bugcrowd.com/engagements/arlo",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$4500",
-    "inscope_domains": [
-      "Arlo Safe Android App",
-      "Arlo Safe iOS App",
-      "Arlo Secure Android App",
-      "Arlo Secure iOS App",
-      "Arlo All-In-One Sensor (Home Security System)",
-      "Arlo Base Station",
-      "Arlo Cellular & Battery Backup (Home Security System)",
-      "Arlo Chime 2",
-      "Arlo Essential 2 & 3 (indoor & outdoor camera, doorbell)",
-      "Arlo Wired Floodlight",
-      "Arlo Go v2",
-      "Arlo Home Security System",
-      "Arlo Pro 3 Floodlight",
-      "Arlo Pro SmartHub",
-      "Arlo Pro 5S",
-      "Arlo Pro 6",
-      "Arlo Safe Button",
-      "Arlo Ultra 2",
-      "Arlo Wireless Video Doorbell",
-      "Arlo Wire-Free Outdoor Siren (Home Security System)",
-      "*.arlo.com (subdomains impacting production customer-facing services)",
-      "*.arloxcld.com",
-      "https://*-prod.arlo.com",
-      "https://beta.arlo.com",
-      "https://mcs.arlo.com",
-      "https://my.arlo.com",
-      "https://myapi.arlo.com",
-      "https://www.arlo.com",
-      "https://updates.arlo.com",
-      "https://partnerapi.arlo.com",
-      "*.arlocloud.com",
-      "https://*dev*.arlo.com",
-      "https://*qa*.arlo.com"
-    ],
-    "outofscope_domains": [
-      "https://*streaming*.arlo.com",
-      "cvrstreaming*.arlo.com",
-      "http://community.arlo.com/",
-      "https://investor.arlo.com",
-      "http://research.arlo.com/",
-      "http://survey.arlo.com/"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Asana",
     "program_url": "https://bugcrowd.com/engagements/asana",
     "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
@@ -6166,6 +6312,28 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-20"
+  },
+  {
+    "name": "Backblaze",
+    "program_url": "https://bugcrowd.com/engagements/backblaze",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$6500",
+    "inscope_domains": [
+      "https://play.google.com/store/apps/details?id=com.backblaze.android&hl=en_US&gl=US",
+      "https://apps.apple.com/us/app/backblaze/id628638330",
+      "Mac Personal Backup Clients",
+      "Windows Personal Backup Clients",
+      "Mac Restore Downloaders",
+      "Windows Restore Downloaders",
+      "Git Repositories (b2-sdk-java & B2 Command Line Tool)",
+      "https://*.backblazeb2.com",
+      "https://backblaze.com"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
   },
   {
     "name": "Balsamiq for Atlassian Products",
@@ -8595,11 +8763,13 @@
       "https://github.com/justeattakeaway"
     ],
     "outofscope_domains": [
-      "*.business.just-eat.co.uk"
+      "*.business.just-eat.co.uk",
+      "https://cloud.connect.*",
+      "https://cloud.update.*"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-24"
   },
   {
     "name": "K15t",
@@ -29993,6 +30163,7 @@
     ],
     "outofscope_domains": [
       "*.at.corporatetools.com",
+      "*.at.two.corporatetools.com",
       "*.at.two.one.corporatetools.com",
       "*api-v3*.corporatetools.com",
       "*api-v3*.onlineaccount.*",
@@ -30010,7 +30181,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Wells Fargo Bounty",
@@ -61947,26 +62118,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Omise",
-    "program_url": "https://hackerone.com/omise",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "api.omise.co",
-      "dashboard.omise.co",
-      "github.com",
-      "offsite.omise.co",
-      "vault.omise.co",
-      "www.omise.co",
-      "www.opn.ooo"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-08"
-  },
-  {
     "name": "Spotify",
     "program_url": "https://hackerone.com/spotify",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -64407,86 +64558,24 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Personio",
-    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
+    "name": "Omise",
+    "program_url": "https://hackerone.com/omise",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
     "inscope_domains": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/",
-      "https://community.personio.com",
-      "Other assets owned by Personio"
-    ],
-    "outofscope_domains": [
-      "*.circula.com",
-      " www.personio.de",
-      "personio.slack.com",
-      "statuspage.personio.de",
-      "support.personio.de",
-      "www.personio.com",
-      "www.personio.es"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-09"
-  },
-  {
-    "name": "Backblaze",
-    "program_url": "https://bugcrowd.com/engagements/backblaze",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$6500",
-    "inscope_domains": [
-      "https://play.google.com/store/apps/details?id=com.backblaze.android&hl=en_US&gl=US",
-      "https://apps.apple.com/us/app/backblaze/id628638330",
-      "Mac Personal Backup Clients",
-      "Windows Personal Backup Clients",
-      "Mac Restore Downloaders",
-      "Windows Restore Downloaders",
-      "Git Repositories (b2-sdk-java & B2 Command Line Tool)",
-      "https://*.backblazeb2.com",
-      "https://backblaze.com"
+      "api.omise.co",
+      "dashboard.omise.co",
+      "github.com",
+      "offsite.omise.co",
+      "vault.omise.co",
+      "www.omise.co",
+      "www.opn.ooo"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      "Host GPU visibility or state from containers granted GPU access",
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Skin.Club Managed Public Bug Bounty Engagement",
@@ -64551,28 +64640,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Lansweeper Bug Bounty Program",
     "program_url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64598,33 +64665,6 @@
       " lsrunase2.0 and lsencrypt2.0 ",
       "careers.lansweeper.com",
       "www.lansweeper.com/forum"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Monzo Public Bug Bounty Program",
-    "program_url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "GBP12500",
-    "inscope_domains": [
-      "*.monzo.com",
-      "*.prod-ffs.io",
-      "1052238659",
-      "co.uk.getmondo",
-      "www.monzo.com",
-      "monzo.com"
-    ],
-    "outofscope_domains": [
-      "*/p2p/*",
-      "*/contact-discovery/*",
-      "*/inbound-p2p/*",
-      "*.monzo.me",
-      "community.monzo.com",
-      "login.internal.monzo.com",
-      "monzo.me"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -64790,81 +64830,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-16"
-  },
-  {
-    "name": "Kinepolis Group",
-    "program_url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "*.klubcinema.fr",
-      "*.megatix.be  ",
-      "booking.mjrtheatres.com",
-      "extras.landmarkcinemas.com",
-      "identityserver.landmarkcinemas.com",
-      "kinepolis.megatix.be",
-      "luxfilmfestfilms.megatix.be",
-      "luxfilmfestproducts.megatix.be",
-      "luxfilmfesttickets.megatix.be",
-      "movieapi.kinepolis.megatix.be",
-      "tickets.kinepolis.be",
-      "tickets.kinepolis.ch",
-      "tickets.kinepolis.es",
-      "tickets.kinepolis.fr",
-      "tickets.kinepolis.lu",
-      "tickets.kinepolis.nl",
-      "userprofile-ui.landmarkcinemas.com",
-      "www.kinepolis.be ",
-      "www.kinepolis.ch ",
-      "www.kinepolis.com ",
-      "www.kinepolis.es ",
-      "www.kinepolis.fr ",
-      "www.kinepolis.lu ",
-      "www.kinepolis.nl ",
-      "www.landmarkcinemas.com",
-      "www.mjrtheatres.com",
-      "business.kinepolis.be",
-      "business.kinepolis.lu",
-      "business.kinepolis.nl",
-      "com.inthepocket.kinepolis",
-      "extras-acc.landmarkcinemas.com",
-      "https://movieclub-int.kinepolis.com",
-      "https://movienow-int.kinepolis.be/admin",
-      "https://shop-acc.kinepolis.be/",
-      "identityserver-acc.landmarkcinemas.com",
-      "kinepolis-studio.be",
-      "kinepolis/id368204284",
-      "nz.co.vista.android.movie.mjrtheatres",
-      "stage.landmarkcinemas.com",
-      "userprofile-acc.landmarkcinemas.com",
-      "www.kinepolis.biz",
-      "*.kinepolis.be",
-      "*.kinepolis.ch",
-      "*.kinepolis.com",
-      "*.kinepolis.fr",
-      "*.kinepolis.lu",
-      "*.kinepolis.nl",
-      "*.landmarkcinemas.com",
-      "*.mjrtheatres.com",
-      "522089287",
-      "egaming.kinepolis.es"
-    ],
-    "outofscope_domains": [
-      "*.cineramabios.nl",
-      "dev.kinepolis.com",
-      "helpdesk.landmarkcinemas.com",
-      "jobs.kinepolis.com",
-      "l.kinepolis.com",
-      "openx.kinepolis.com",
-      "shop.kinepolis.be ",
-      "shop.kinepolis.es",
-      "shop.kinepolis.fr ",
-      "shop.kinepolis.lu"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "PDQ bug bounty program",
@@ -67654,21 +67619,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Skoda Auto Bug Bounty Program",
-    "program_url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810",
-      "cz.skodaauto.myskoda"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-16"
   },
   {
     "name": "Itaú Unibanco",
