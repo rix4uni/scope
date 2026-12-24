@@ -271,6 +271,8 @@ investor.irobot.com
 answers.irobot.com
 *.joralocal.com.au
 *.business.just-eat.co.uk
+cloud.connect
+cloud.update
 k15t.com
 k15t.de
 help.k15t.com

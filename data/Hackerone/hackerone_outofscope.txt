@@ -778,6 +778,7 @@ century21.hk
 glide.com
 compass.com
 *.at.corporatetools.com
+*.at.two.corporatetools.com
 *.at.two.one.corporatetools.com
 *api-v3*.corporatetools.com
 *api-v3*.onlineaccount
