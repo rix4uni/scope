@@ -763,6 +763,7 @@ arbiscan.io
 ws.aurorynet.dev.aurory.io
 solscan.io
 rpc.aurorynet.dev.aurory.io
+faucet-public-api.dev.aurory.io
 auth0.auth0.com
 manage.auth0.com
 accounts.auth0.com
