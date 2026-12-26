@@ -2357,8 +2357,6 @@ lists.wordpress.org
 status.wordpress.org
 glotpress.blog
 wordpress.tv
-docs.gocd.org
-gocd.org
 cloud.nextcloud.com
 conf.nextcloud.com
 eventyay.com
@@ -2787,6 +2785,8 @@ elect.tweakers.net
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
+cds.vrt.radio
+innovatie.vrt.be
 vtmgo.be
 shop.vtm.be
 customerservice.vtm.be

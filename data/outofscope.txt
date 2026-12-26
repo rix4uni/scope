@@ -562,7 +562,6 @@ email*skypicker.com
 *.wordpress.com
 **wordpress.com
 munin-*.wordpress.org
-*.gocd.org
 *.ruby-lang.org
 *.github.io
 *.ali.zomans.com
@@ -663,6 +662,7 @@ status.*.coinbase.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
+shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net
@@ -3056,8 +3056,6 @@ lists.wordpress.org
 status.wordpress.org
 glotpress.blog
 wordpress.tv
-docs.gocd.org
-gocd.org
 cloud.nextcloud.com
 conf.nextcloud.com
 eventyay.com
@@ -3486,6 +3484,8 @@ elect.tweakers.net
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
+cds.vrt.radio
+innovatie.vrt.be
 vtmgo.be
 shop.vtm.be
 customerservice.vtm.be

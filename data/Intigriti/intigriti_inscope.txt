@@ -746,6 +746,10 @@ zimpler-merchant.zimpler.com
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
+player.vrt.be
+profiel.vrt.be
+sporza.be
+vrt.be
 myaccount.vtm.be
 vtm.be
 vtmgo.be

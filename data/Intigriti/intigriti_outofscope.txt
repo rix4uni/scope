@@ -167,6 +167,9 @@ elect.tweakers.net
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
+cds.vrt.radio
+innovatie.vrt.be
+shop.*.be
 vtmgo.be
 shop.vtm.be
 customerservice.vtm.be

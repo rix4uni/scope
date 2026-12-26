@@ -3612,35 +3612,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Nexuzhealth",
-    "program_url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2500",
-    "inscope_domains": [
-      "be.nexuzhealth.mobile.cpv",
-      "be.nexuzhealth.mobile.kws",
-      "be.nexuzhealth.mobile.mynexuz",
-      "kws-companion/id1342124012",
-      "mynexuz.be",
-      "mynexuzhealth/id1459856321",
-      "liquidfiles.nexuzhealth.com",
-      "*.nexuzhealth.*"
-    ],
-    "outofscope_domains": [
-      "static.nexuzhealth.com",
-      "pro.nexuzhealth.hn",
-      "nexuzhealth.atlassian.net",
-      "nexuzhealth-pro/id1623165353",
-      "media.nexuzhealth.be",
-      "idp-contact.nexuzhealth.be",
-      "*.nexuzhealth.pro"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Nexuzhealth VDP",
     "program_url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3771,6 +3742,41 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Personio",
+    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/",
+      "https://community.personio.com",
+      "Other assets owned by Personio"
+    ],
+    "outofscope_domains": [
+      "*.circula.com",
+      " www.personio.de",
+      "personio.slack.com",
+      "statuspage.personio.de",
+      "support.personio.de",
+      "www.personio.com",
+      "www.personio.es"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Port of Antwerp-Bruges",
@@ -4817,33 +4823,6 @@
       "www.showpad.com"
     ],
     "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "VRT",
-    "program_url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "API's",
-      "Sockets",
-      "Mobile Applications",
-      "player.vrt.be",
-      "profiel.vrt.be",
-      "sporza.be",
-      "vrt.be/interactie/121-chat/",
-      "vrt.be/vrtmax",
-      "vrt.be/vrtnws",
-      "Brand Sites"
-    ],
-    "outofscope_domains": [
-      "cds.vrt.radio",
-      "innovatie.vrt.be",
-      "shop.*.be"
-    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -64169,6 +64148,62 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Nexuzhealth",
+    "program_url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2500",
+    "inscope_domains": [
+      "be.nexuzhealth.mobile.cpv",
+      "be.nexuzhealth.mobile.kws",
+      "be.nexuzhealth.mobile.mynexuz",
+      "kws-companion/id1342124012",
+      "mynexuz.be",
+      "mynexuzhealth/id1459856321",
+      "liquidfiles.nexuzhealth.com",
+      "*.nexuzhealth.*"
+    ],
+    "outofscope_domains": [
+      "static.nexuzhealth.com",
+      "pro.nexuzhealth.hn",
+      "nexuzhealth.atlassian.net",
+      "nexuzhealth-pro/id1623165353",
+      "media.nexuzhealth.be",
+      "idp-contact.nexuzhealth.be",
+      "*.nexuzhealth.pro"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "VRT",
+    "program_url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "API's",
+      "Sockets",
+      "Mobile Applications",
+      "player.vrt.be",
+      "profiel.vrt.be",
+      "sporza.be",
+      "vrt.be/interactie/121-chat/",
+      "vrt.be/vrtmax",
+      "vrt.be/vrtnws",
+      "Brand Sites"
+    ],
+    "outofscope_domains": [
+      "cds.vrt.radio",
+      "innovatie.vrt.be",
+      "shop.*.be"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Dropbox Bug Bounty",
     "program_url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64377,41 +64412,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-16"
-  },
-  {
-    "name": "Personio",
-    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/",
-      "https://community.personio.com",
-      "Other assets owned by Personio"
-    ],
-    "outofscope_domains": [
-      "*.circula.com",
-      " www.personio.de",
-      "personio.slack.com",
-      "statuspage.personio.de",
-      "support.personio.de",
-      "www.personio.com",
-      "www.personio.es"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-09"
   },
   {
     "name": "Skoda Auto Bug Bounty Program",
