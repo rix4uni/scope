@@ -4163,12 +4163,6 @@ idp-contact.nexuzhealth.be
 media.nexuzhealth.be
 associatie.kuleuven.be
 webwsp.aps.kuleuven.be
-api.personio-dev.com
-api.personio.com
-hug.personio.com
-personio.de
-personio.com
-community.personio.com
 login-test.portofantwerpbruges.com
 api-accpt.portofantwerp.com
 api-accpt.portofantwerpbruges.com
@@ -4326,10 +4320,6 @@ identify.zimpler.com
 okta-oauth2.zimpler.com
 swish-playground.zimpler.com
 zimpler-merchant.zimpler.com
-player.vrt.be
-profiel.vrt.be
-sporza.be
-vrt.be
 myaccount.vtm.be
 vtm.be
 vtmgo.be
