@@ -2421,59 +2421,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Dropbox Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$10000",
-    "inscope_domains": [
-      "api.dropbox.com",
-      "Dropbox.com",
-      "HelloSign.com",
-      "sign.dropbox.com",
-      "1080074001",
-      "327630330",
-      "app.Reclaim.ai",
-      "com.dropbox.android",
-      "docsend.com",
-      "Dropbox Desktop Application",
-      "dropbox.com/paper",
-      "HelloFax.com",
-      "*.docsend.com",
-      "*.dropbox.com",
-      "*.dropboxer.net",
-      "*.dropboxforum.com",
-      "*.dropboxpartners.com",
-      "*.hellofax.com",
-      "*.hellosign.com",
-      "*.helloworks.com",
-      "*.reclaim.ai",
-      "*.dash.ai",
-      "6450553960",
-      "com.dropbox.dash",
-      "dash.ai",
-      "dash.dropbox.com"
-    ],
-    "outofscope_domains": [
-      "*.tigrisdata.com",
-      "*.tigrisdata.io",
-      "1126623662",
-      "Boxcryptor",
-      "com.dropbox.paper",
-      "community-dev.dropbox.com",
-      "community-stage.dropbox.com",
-      "community.dropbox.com",
-      "Dropbox Capture macOS Desktop App",
-      "Dropbox Capture Windows Desktop App",
-      "Dropbox Passwords",
-      "Formswift",
-      "replay.dropbox.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-13"
-  },
-  {
     "name": "Dropbox Vulnerability Disclosure Program ",
     "program_url": "https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2488,6 +2435,25 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Dstny",
+    "program_url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€270",
+    "inscope_domains": [
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194",
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238"
+    ],
+    "outofscope_domains": [
+      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1370437389#gid=1370437389"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Dutch Lottery VDP",
@@ -64203,6 +64169,59 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Dropbox Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$10000",
+    "inscope_domains": [
+      "api.dropbox.com",
+      "Dropbox.com",
+      "HelloSign.com",
+      "sign.dropbox.com",
+      "1080074001",
+      "327630330",
+      "app.Reclaim.ai",
+      "com.dropbox.android",
+      "docsend.com",
+      "Dropbox Desktop Application",
+      "dropbox.com/paper",
+      "HelloFax.com",
+      "*.docsend.com",
+      "*.dropbox.com",
+      "*.dropboxer.net",
+      "*.dropboxforum.com",
+      "*.dropboxpartners.com",
+      "*.hellofax.com",
+      "*.hellosign.com",
+      "*.helloworks.com",
+      "*.reclaim.ai",
+      "*.dash.ai",
+      "6450553960",
+      "com.dropbox.dash",
+      "dash.ai",
+      "dash.dropbox.com"
+    ],
+    "outofscope_domains": [
+      "*.tigrisdata.com",
+      "*.tigrisdata.io",
+      "1126623662",
+      "Boxcryptor",
+      "com.dropbox.paper",
+      "community-dev.dropbox.com",
+      "community-stage.dropbox.com",
+      "community.dropbox.com",
+      "Dropbox Capture macOS Desktop App",
+      "Dropbox Capture Windows Desktop App",
+      "Dropbox Passwords",
+      "Formswift",
+      "replay.dropbox.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-13"
+  },
+  {
     "name": "Allegro",
     "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64258,25 +64277,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Dstny",
-    "program_url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€540",
-    "inscope_domains": [
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194",
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238"
-    ],
-    "outofscope_domains": [
-      "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1370437389#gid=1370437389"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-24"
   },
   {
     "name": "Kinepolis Group",

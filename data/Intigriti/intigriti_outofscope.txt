@@ -40,12 +40,7 @@ demorgen.be
 abonnement.demorgen.be
 actie.volkskrant.nl
 driessen.nl
-*.tigrisdata.com
-*.tigrisdata.io
-community-dev.dropbox.com
-community-stage.dropbox.com
-community.dropbox.com
-replay.dropbox.com
+docs.google.com
 20years.eurid.eu
 *.yadifa.eu
 changelog.exoscale.com
