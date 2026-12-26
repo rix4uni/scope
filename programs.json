@@ -1577,28 +1577,6 @@
     "last_updated": "2026-11-26"
   },
   {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Arbonia VDP program",
     "program_url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64219,6 +64197,28 @@
       "support.hackerone.com",
       "www.h1.community",
       "www.hackeronestatus.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4000",
+    "inscope_domains": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "outofscope_domains": [
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
     ],
     "issues_reported": [],
     "scamhit": "",
