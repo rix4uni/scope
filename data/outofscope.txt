@@ -637,8 +637,8 @@ status.*.coinbase.com
 *.zoofy.nl
 *.lxc.liferay.com
 *.monzo.me
-*.nexuzhealth.pro
 *.vectus.in
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
@@ -663,7 +663,6 @@ status.*.coinbase.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
-shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net
@@ -3445,10 +3444,12 @@ community.monzo.com
 login.internal.monzo.com
 monzo.me
 static.nexuzhealth.com
-pro.nexuzhealth.hn
-nexuzhealth.atlassian.net
-media.nexuzhealth.be
-idp-contact.nexuzhealth.be
+personio.de
+personio.slack.com
+statuspage.personio.de
+support.personio.de
+personio.com
+personio.es
 future.portofantwerp.com
 future.portofantwerpbruges.com
 jobs.portofantwerp.com
@@ -3485,8 +3486,6 @@ elect.tweakers.net
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
-cds.vrt.radio
-innovatie.vrt.be
 vtmgo.be
 shop.vtm.be
 customerservice.vtm.be

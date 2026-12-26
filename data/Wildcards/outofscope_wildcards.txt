@@ -637,8 +637,8 @@ status.*.coinbase.com
 *.zoofy.nl
 *.lxc.liferay.com
 *.monzo.me
-*.nexuzhealth.pro
 *.vectus.in
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
@@ -663,7 +663,6 @@ status.*.coinbase.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
-shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net
