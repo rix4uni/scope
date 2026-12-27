@@ -50,8 +50,6 @@ jobs.exoscale.com
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
-actie.hln.be
-hln.be
 actie.parool.nl
 parool.nl
 abonnement.parool.nl

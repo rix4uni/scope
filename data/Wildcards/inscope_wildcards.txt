@@ -980,7 +980,14 @@ api-*exoscale.com
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
-*.hln.be
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com
 *.parool.nl
 *.humo.be
 *.iciparisxl.lu
