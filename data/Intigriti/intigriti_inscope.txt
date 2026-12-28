@@ -73,8 +73,6 @@ capital.com
 open-api.capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.dashlane.com
 myaccount.demorgen.be
 demorgen.be
@@ -606,9 +604,9 @@ api.qualified.com
 access.ripe.net
 lirportal.ripe.net
 *.ripe.net
-business.rivian.com
-rivian.com
 *.rivian.com
+rivian.com
+business.rivian.com
 basecamp.rivian.com
 *.swisspass.ch
 sbb.ch

@@ -4256,8 +4256,8 @@ qualified.com
 api.qualified.com
 access.ripe.net
 lirportal.ripe.net
-business.rivian.com
 rivian.com
+business.rivian.com
 basecamp.rivian.com
 sbb.ch
 elvetino.ch
