@@ -1,1 +1,1 @@
-https://github.com/freedomofpress/dangerzone
+https://github.com/brave/*,

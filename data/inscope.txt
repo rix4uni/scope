@@ -445,7 +445,6 @@ test*.redoxengine.com
 *.capitaloneshopping.com
 *.newegg.ca
 *.newegg.com
-*.krisp.ai
 *.whatnot.com
 *.khealth-test.com
 *.khealth.com
@@ -682,7 +681,6 @@ paypal-*.com
 *.skypoker.com
 *.skyvegas.com
 *.sportinglife.com
-*.bitmex.com
 *.adaptive-shield.com
 *.bionic.ai
 *.crowdstrike.com
@@ -850,7 +848,6 @@ paypal-*.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
-*.fetlife.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -957,6 +954,8 @@ devdegree*.shopifycloud.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
+*.dpgmedia.be
+*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
@@ -1009,7 +1008,6 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.libelle.nl
 *.marionnaud.fr
 *.marionnaud.es
 *.marionnaud.paris
@@ -1026,8 +1024,12 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.monzo.com
-*.prod-ffs.io
+*.app.personio-dev.com
+*.app.personio.com
+*.personio-internal.de
+*.personio.tools
+*.personio.de
+*.personiowhistleblowing.com
 *.ripe.net
 *.rivian.com
 *.swisspass.ch
@@ -1083,6 +1085,10 @@ sks-*.exo.io
 *.rallyforrestaurant.com
 *.ibizdna.com
 *.rallyforestaurants.com
+*.weareone.world
+*.stag.tomorrowland.com
+*.stag.weareone.world
+*.tomorrowland.com
 *.trouw.nl
 *.truelayer.com
 *.zimpler.net
@@ -1092,8 +1098,6 @@ sks-*.exo.io
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.vtm.be
-*.vtmgo.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
@@ -1211,6 +1215,7 @@ chromewebstore.google.com
 confluence.atlassian.com
 sourcetreeapp.com
 npmjs.com
+trello.com
 app.aurory.io
 store.epicgames.com
 store.steampowered.com
@@ -2032,7 +2037,6 @@ edgeacademy.thetradedesk.com
 api.thousandeyes.com
 app.thousandeyes.com
 thousandeyes.com
-trello.com
 api.trello.com
 butlerfortrello.com
 api.production.cde.tamg.cloud
@@ -3682,12 +3686,6 @@ zooplus.net
 secure.newegg.com
 pmtcards.newegg.com
 secure.newegg.ca
-account.krisp.ai
-analytics.krisp.ai
-api.krisp.ai
-app.krisp.ai
-download.krisp.ai
-krisp.ai
 api.whatnot.com
 auction-service.whatnot.com
 live-service.whatnot.com
@@ -4352,8 +4350,6 @@ itv7.itv.com
 metrocompetitions.com
 rafflee.co.uk
 super6.skysports.com
-testnet.bitmex.com
-bitmex.com
 apps.apple.com
 falcon-sandbox.com
 hybrid-analysis.com
@@ -4432,9 +4428,6 @@ horizonchase.com
 horizonchase.com.br
 horizonchaseturbo.com
 nexus.live.ucs.on.epicgames.com
-urc-auth-uefn.live.ucs.on.epicgames.com
-urc-uefn.live.ucs.on.epicgames.com
-urc-uefn.livetesting.ucs.on.epicgames.com
 communities.epicgames.com
 fn-commerce-live.eeef.live.use1a.on.epicgames.com
 fngw-svc-ds-livefn.ol.epicgames.net
@@ -4652,8 +4645,6 @@ api-core.deriv.com
 oauth.deriv.com
 secure-dfadmin.deriv.com
 smarttrader.deriv.com
-fetlife.com
-fetlifemail.com
 appgallery.huawei.com
 api.grabpay.com
 gamma.grab.co
@@ -5175,7 +5166,6 @@ ecom-data.trekpleister.nl
 service.trekpleister.nl
 folder.trekpleister.nl
 prijsmepper.nl
-libelle.nl
 app.uma.money
 link.uma.me
 api.lightspark.com
@@ -5326,8 +5316,6 @@ vpn.mobilevikings.be
 mgm.mobilevikings.be
 vikingco.be
 vikingdeals.be
-co.uk.getmondo
-monzo.com
 nvidia.com
 platform.nexo.com
 nexo.com
@@ -5336,6 +5324,12 @@ idp-contact.nexuzhealth.be
 media.nexuzhealth.be
 associatie.kuleuven.be
 webwsp.aps.kuleuven.be
+api.personio-dev.com
+api.personio.com
+hug.personio.com
+personio.de
+personio.com
+community.personio.com
 login-test.portofantwerpbruges.com
 api-accpt.portofantwerp.com
 api-accpt.portofantwerpbruges.com
@@ -5431,8 +5425,8 @@ qualified.com
 api.qualified.com
 access.ripe.net
 lirportal.ripe.net
-rivian.com
 business.rivian.com
+rivian.com
 basecamp.rivian.com
 sbb.ch
 elvetino.ch
@@ -5479,6 +5473,22 @@ campaigns.theperfumeshop.com
 ecom-data.theperfumeshop.com
 telegraphmediagroup.com
 secure.telegraph.co.uk
+cas.tomorrowland.com
+belgium.tomorrowland.com
+brasil.tomorrowland.com
+globaljourney.tomorrowland.com
+my.tomorrowland.com
+sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com
+tlbe.prod.tomorrowland.com
+tlbr.prod.tomorrowland.com
+tlfr.prod.tomorrowland.com
+winter.tomorrowland.com
+winterpackages.tomorrowland.com
+tomorrowland.com
+store.tomorrowland.com
+brasil-store.tomorrowland.com
+components.stag.tomorrowland.com
+components.tomorrowland.com
 winkels.torfs.be
 schoenentorfs.be
 schoenentorfs.nl
@@ -5493,9 +5503,6 @@ identify.zimpler.com
 okta-oauth2.zimpler.com
 swish-playground.zimpler.com
 zimpler-merchant.zimpler.com
-myaccount.vtm.be
-vtm.be
-vtmgo.be
 watsons.com.hk
 0.watsons.com.hk
 api.watsons.com.hk
@@ -6025,11 +6032,6 @@ api.pluralonline.com
 api.pluralpay.in
 pinepg.in
 pluralcheckout.pinepg.in
-one.pinelabs.com
-oneapi.pinelabs.com
-springboard-growthx.prod.pinelabs.com
-springboard.pinelabs.com
-springboardmdp.pinelabs.com
 api.privateinternetaccess.com
 privateinternetaccess.com
 auth-ywh.it.authentification.si.gouv.qc.ca

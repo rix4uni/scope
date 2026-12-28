@@ -485,11 +485,6 @@ api.pluralonline.com
 api.pluralpay.in
 pinepg.in
 pluralcheckout.pinepg.in
-one.pinelabs.com
-oneapi.pinelabs.com
-springboard-growthx.prod.pinelabs.com
-springboard.pinelabs.com
-springboardmdp.pinelabs.com
 *.privateinternetaccess.com
 *.piaservers.com
 *.piaservers.net

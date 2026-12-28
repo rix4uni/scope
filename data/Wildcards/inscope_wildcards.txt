@@ -445,7 +445,6 @@ test*.redoxengine.com
 *.capitaloneshopping.com
 *.newegg.ca
 *.newegg.com
-*.krisp.ai
 *.whatnot.com
 *.khealth-test.com
 *.khealth.com
@@ -682,7 +681,6 @@ paypal-*.com
 *.skypoker.com
 *.skyvegas.com
 *.sportinglife.com
-*.bitmex.com
 *.adaptive-shield.com
 *.bionic.ai
 *.crowdstrike.com
@@ -850,7 +848,6 @@ paypal-*.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
-*.fetlife.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -957,6 +954,8 @@ devdegree*.shopifycloud.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
+*.dpgmedia.be
+*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
@@ -1009,7 +1008,6 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.libelle.nl
 *.marionnaud.fr
 *.marionnaud.es
 *.marionnaud.paris
@@ -1026,8 +1024,12 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.monzo.com
-*.prod-ffs.io
+*.app.personio-dev.com
+*.app.personio.com
+*.personio-internal.de
+*.personio.tools
+*.personio.de
+*.personiowhistleblowing.com
 *.ripe.net
 *.rivian.com
 *.swisspass.ch
@@ -1083,6 +1085,10 @@ sks-*.exo.io
 *.rallyforrestaurant.com
 *.ibizdna.com
 *.rallyforestaurants.com
+*.weareone.world
+*.stag.tomorrowland.com
+*.stag.weareone.world
+*.tomorrowland.com
 *.trouw.nl
 *.truelayer.com
 *.zimpler.net
@@ -1092,8 +1098,6 @@ sks-*.exo.io
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.vtm.be
-*.vtmgo.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw

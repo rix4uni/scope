@@ -355,7 +355,6 @@ cst2-*-*.cust.vodafone.cz
 *.koho.ca
 *.line-of-credit.koho.ca
 *.fastly.net
-*dev*.krisp.ai
 *.clover.com
 *.firstdata.com
 *.fiserv.com
@@ -570,7 +569,6 @@ munin-*.wordpress.org
 *.zomatoportugal.com
 *.blinkit.support
 staging*.runnr.in
-*.bitlove.co
 *.qms.grab.com
 *.kayakairplanemode.com
 *.basecamphq.com
@@ -638,8 +636,8 @@ status.*.coinbase.com
 *.configuratoren.nl
 *.zoofy.nl
 *.lxc.liferay.com
-*.monzo.me
 *.vectus.in
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
