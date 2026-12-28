@@ -50,7 +50,6 @@ atlassian.net
 jira.com
 support.loom.com
 info.loom.com
-trello.com
 blog.aurory.io
 sentry.io
 arbiscan.io
@@ -2691,6 +2690,10 @@ demorgen.be
 abonnement.demorgen.be
 actie.volkskrant.nl
 driessen.nl
+community-dev.dropbox.com
+community-stage.dropbox.com
+community.dropbox.com
+replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 changelog.exoscale.com

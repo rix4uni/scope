@@ -2863,7 +2863,6 @@ plaid.com
 *.plaid.com
 production.plaid.com
 secure.plaid.com
-*.prowly.com
 *.semrush.com
 *.semrush.net
 semrush.com

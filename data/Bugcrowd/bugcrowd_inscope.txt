@@ -47,7 +47,6 @@ chromewebstore.google.com
 confluence.atlassian.com
 sourcetreeapp.com
 npmjs.com
-trello.com
 app.aurory.io
 store.epicgames.com
 store.steampowered.com
@@ -1121,6 +1120,7 @@ edgeacademy.thetradedesk.com
 api.thousandeyes.com
 app.thousandeyes.com
 thousandeyes.com
+trello.com
 api.trello.com
 *.trello.services
 butlerfortrello.com
