@@ -1,9 +1,6 @@
 1password.com
 events.1password.com
 app.aikido.dev
-myaccount.ad.nl
-ad.nl
-*.ad.nl
 *.attentia.be
 newsos.com
 politico.eu
@@ -73,8 +70,6 @@ capital.com
 open-api.capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.dashlane.com
 myaccount.demorgen.be
 demorgen.be

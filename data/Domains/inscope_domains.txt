@@ -3742,8 +3742,6 @@ reviewer.pullrequest.com
 1password.com
 events.1password.com
 app.aikido.dev
-myaccount.ad.nl
-ad.nl
 newsos.com
 politico.eu
 adtechnology.axelspringer.com

@@ -2647,7 +2647,6 @@ support.hackerone.com
 hackeronestatus.com
 1password.com
 support.1password.com
-actie.ad.nl
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
 puml.devops.buhlergroup.com
@@ -2664,8 +2663,6 @@ texis.itcapital.io
 digi-belgium.be
 api.digi-belgium.be
 digicampus.digimobil.es
-visitors.dpgmedia.be
-cadeau.videoland.com
 actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be

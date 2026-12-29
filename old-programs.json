@@ -1044,12 +1044,7 @@
       "https://api.pluralonline.com",
       "https://api.pluralpay.in",
       "https://pinepg.in",
-      "https://pluralcheckout.pinepg.in",
-      "https://one.pinelabs.com",
-      "https://oneapi.pinelabs.com",
-      "https://springboard-growthx.prod.pinelabs.com",
-      "https://springboard.pinelabs.com",
-      "https://springboardmdp.pinelabs.com"
+      "https://pluralcheckout.pinepg.in"
     ],
     "outofscope_domains": [
       "All other Pine Labs assets that are not listed above are to be treated as out of scope"
@@ -1580,6 +1575,24 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
+  },
+  {
+    "name": "Altera",
+    "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$4000",
+    "inscope_domains": [
+      "Firmware",
+      "Hardware",
+      "FPGA Solution Development Tools and Utilities",
+      "Software",
+      "Non Altera Products"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-14"
   },
   {
     "name": "Arbonia VDP program",
@@ -2255,6 +2268,28 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "DPG Media",
+    "program_url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€500",
+    "inscope_domains": [
+      "*.dpgmedia.be",
+      "*.dpgmedia.nl",
+      "Any related DPG media domain"
+    ],
+    "outofscope_domains": [
+      "visitors.dpgmedia.be",
+      "Qualifio Subdomains",
+      "actie.*.*",
+      "cadeau.videoland.com",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
     "name": "Dashlane Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2795,26 +2830,6 @@
     "last_updated": "2026-12-14"
   },
   {
-    "name": "Hostinger Sprint Program (POV)",
-    "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$25000",
-    "inscope_domains": [
-      "hpanel.hostinger.com",
-      "builder.hostinger.com",
-      "ecommerce.hostinger.com",
-      "payments.hostinger.com",
-      "reach.hostinger.com",
-      "ai-builder.hostinger.com",
-      "mail.hostinger.com"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
-  },
-  {
     "name": "House of HR Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3184,28 +3199,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Libelle",
-    "program_url": "https://www.intigriti.com/programs/dpgm/libelle/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "www.libelle.nl",
-      "*.libelle.nl"
-    ],
-    "outofscope_domains": [
-      "libelle.nl/inloggen",
-      "libelle.nl/login",
-      "libelle.nl/registreren",
-      "libelle.nl/service",
-      "actie.libelle.nl",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
-  },
-  {
     "name": "Liferay VDP",
     "program_url": "https://www.intigriti.com/programs/liferay/liferay-vdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3503,33 +3496,6 @@
     "last_updated": "2026-12-10"
   },
   {
-    "name": "Monzo Public Bug Bounty Program",
-    "program_url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "GBP12500",
-    "inscope_domains": [
-      "*.monzo.com",
-      "*.prod-ffs.io",
-      "1052238659",
-      "co.uk.getmondo",
-      "www.monzo.com",
-      "monzo.com"
-    ],
-    "outofscope_domains": [
-      "*/p2p/*",
-      "*/contact-discovery/*",
-      "*/inbound-p2p/*",
-      "*.monzo.me",
-      "community.monzo.com",
-      "login.internal.monzo.com",
-      "monzo.me"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "NVIDIA Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3721,6 +3687,41 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Personio",
+    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/",
+      "https://community.personio.com",
+      "Other assets owned by Personio"
+    ],
+    "outofscope_domains": [
+      "*.circula.com",
+      " www.personio.de",
+      "personio.slack.com",
+      "statuspage.personio.de",
+      "support.personio.de",
+      "www.personio.com",
+      "www.personio.es"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Port of Antwerp-Bruges",
@@ -4033,6 +4034,39 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Rivian Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$5000",
+    "inscope_domains": [
+      "https://business.rivian.com/api",
+      "https://rivian.com/api/gql/content/graphql",
+      "https://rivian.com/api/gql/gateway/graphql",
+      "https://rivian.com/api/gql/orders/graphql",
+      " *.rivian.com",
+      "Rivian iOS Application",
+      "basecamp.rivian.com",
+      "Rivian Android Application",
+      "rivian.com"
+    ],
+    "outofscope_domains": [
+      "assets.rivian.com",
+      "careers.rivian.com",
+      "cloud.e.rivian.com",
+      "demovehicles.rivian.com",
+      "feedback.rivian.com",
+      "internalshop.rivian.com",
+      "media.rivian.com",
+      "offlease.rivian.com",
+      "stories.rivian.com",
+      "view.e.rivian.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-17"
   },
   {
     "name": "Rivian Vulnerability Disclosure Program",
@@ -4600,6 +4634,41 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Tomorrowland",
+    "program_url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2500",
+    "inscope_domains": [
+      "cas.tomorrowland.com",
+      "*.weareone.world",
+      "belgium.tomorrowland.com",
+      "brasil.tomorrowland.com",
+      "com.tomorrowland.oneworldradio",
+      "globaljourney.tomorrowland.com",
+      "my.tomorrowland.com",
+      "one-world-radio-tomorrowland/id1485778856",
+      "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
+      "tlbe.prod.tomorrowland.com",
+      "tlbr.prod.tomorrowland.com",
+      "tlfr.prod.tomorrowland.com",
+      "winter.tomorrowland.com",
+      "winterpackages.tomorrowland.com",
+      "www.tomorrowland.com",
+      "store.tomorrowland.com",
+      "brasil-store.tomorrowland.com",
+      "*.stag.tomorrowland.com",
+      "*.stag.weareone.world",
+      "*.tomorrowland.com",
+      "components.stag.tomorrowland.com",
+      "components.tomorrowland.com"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Torfs",
     "program_url": "https://www.intigriti.com/programs/torfs/torfs/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4737,32 +4806,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "VTM GO",
-    "program_url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "myaccount.vtm.be",
-      "vtm.be/vtmgo",
-      "vtmgo.be",
-      "*.vtm.be",
-      "*.vtmgo.be"
-    ],
-    "outofscope_domains": [
-      "vtmgo.be/inloggen",
-      "vtmgo.be/login",
-      "vtmgo.be/registreren",
-      "vtmgo.be/service",
-      "shop.vtm.be",
-      "customerservice.vtm.be",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
   },
   {
     "name": "Visma Responsible Disclosure",
@@ -5113,6 +5156,29 @@
       "trust.intigriti.com",
       "posthog.intigriti.com",
       "our hubspot pages (/hs-fs/, /hubfs/, /hs/, /_hcms/, landing/, report/, webinar/, /datasheet, /customer/, /video/...)"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "CoinDesk Data - Data API ",
+    "program_url": "https://bugcrowd.com/engagements/CCData-mbb-og",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$7500",
+    "inscope_domains": [
+      "http://data-api.coindesk.com/",
+      "https://tools-api.cryptocompare.com/"
+    ],
+    "outofscope_domains": [
+      "https://www.coindesk.com/",
+      "https://uat.coindesk.com/",
+      "https://events.coindesk.com",
+      "https://consensus2025.coindesk.com/",
+      "https://consensus-hongkong2025.coindesk.com/",
+      "https://data.coindesk.com/",
+      "https://developers.coindesk.com"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -5672,6 +5738,145 @@
       "Any repository that you are not an owner of - do not impact Atlassian customers in any way.",
       "https://support.loom.com",
       "https://info.loom.com/"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Atlassian-Built Apps",
+    "program_url": "https://bugcrowd.com/engagements/atlassianapps",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$4000",
+    "inscope_domains": [
+      "https://marketplace.atlassian.com/apps/1222147/opsgenie?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1215795/analytics-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1215460/automation-for-jira-server?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1221251/opsgenie-incident-timeline?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1221312/opsgenie-incident-timeline-eu?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1220666/jira-cloud-for-outlook-official?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1216074/insight-macro-for-confluence?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1219094/insight-sccm-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1219298/insight-snow-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1217750/insight-jira-bitbucket-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1218250/mobile-plugin-for-confluence-data-center-and-server?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1222010/jira-cloud-migration-assistant?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1214912/better-code-macro-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1214351/disable-referer-for-bitbucket-server?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1212632/look-and-feel-for-bitbucket-server?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1214668/insight-discovery?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1215833/proforma-forms-checklist-for-jira?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1225664/form-macro-builder-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1219592/github-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1226127/confluence-cloud-for-microsoft-teams?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1211203/bitbucket-server-protect-unmerged-hook?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1226478/jira-cloud-for-microsoft-teams?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1226380/decisions-helper-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1217745/troubleshooting-and-support-bamboo?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1226610/bitbucket-cloud-migration-assistant?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1227949/hackathon-workflow-alan?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1227949/hackathon-workflow-alan?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1227901/application-tunnels?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1218117/ipython-notebook-viewer?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1228937/atlas-for-jira-cloud?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1229446/developer-assistant-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1229343/developer-assistant-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/72307/team-calendars-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1215460/automation-for-jira-data-center-and-server?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/72307/team-calendars-for-confluence?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1212136/advanced-roadmaps-formerly-portfolio?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/23915/atlassian-universal-plugin-manager?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1211644/questions-for-confluence?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1211644/questions-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1217696/troubleshooting-and-support-jira?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1217697/troubleshooting-and-support-confluence?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1219672/confluence-cloud-migration-assistant?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1216096/sso-for-atlassian-server-and-data-center?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1220099/jira-server-for-slack-official?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1211449/auto-unapprove-for-bitbucket-server?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1220186/confluence-server-for-slack-official?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1216079/statuspage-for-jira-service-management?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1216079/statuspage-for-jira-service-management?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1220729/bitbucket-server-for-slack-official?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1221237/advanced-roadmaps-for-jira-in-confluence?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1220745/centralized-license-visibility?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1217941/permission-lockdown-for-bitbucket-server?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1216863/jira-cloud-for-slack-official?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1219518/confluence-cloud-for-slack-official?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1220382/jira-cloud-for-google-sheets-official?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1218781/bitbucket-cloud-for-slack-official?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1210992/atlassian-plugin-sdk-deb?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1221301/jira-cloud-for-excel-official?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1227791/jenkins-for-jira-official?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1220820/bitbucket-pipelines-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1220151/mobile-plugin-for-jira-data-center-and-server?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1217751/insight-tempo-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1219908/insight-jamf-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1219632/insight-device42-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1212137/insight-asset-management?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1218757/insight-aws-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1219212/insight-google-cloud-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1220353/insight-nvd-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1217836/microsoft-teams-for-jira?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1214668/insight-discovery?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1214527/javascript-charts-for-jira-cloud?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1214509/entity-property-tool-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1212778/my-reminders-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1219561/insight-servicenow-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1214632/rich-text-gadget-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1223382/previous-next-navigation?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1214757/hackathon-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1211596/whos-looking-for-jira-cloud?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1218974/insight-azure-integration?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1232506/jsm-assets-microsoft-entra-id-azure-ad-beta-integration?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1232887/mermaid-diagrams-viewer?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1230672/extension-point-finder-for-jira?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1230671/extension-point-finder-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1231916/issue-status-helper?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1230032/databricks-visualization?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1233346/audio-recorder-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1231985/localised-date-macro-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1232254/bump-build-number?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1235122/event-sign-up-for-confluence?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1234690/data-manager-clients-for-jsm-assets?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1232793/azure-devops-for-jira-official?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1234673/jsm-incident-timeline?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1233977/sentry-for-compass?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1234027/github-for-compass?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1233993/gitlab-for-compass?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1234004/bitbucket-for-compass?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1233931/snyk-for-compass?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1233986/slack-for-compass?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1233942/pagerduty-for-compass?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1232285/jira-confluence-smart-chips-for-google-docs-slides-sheets?tab=overview&hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1211246/autolink-plugin-for-jira?hosting=datacenter",
+      "https://marketplace.atlassian.com/apps/1235488/confluence-widget-for-figma-beta?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/1235496/jira-board-buddy?hosting=cloud",
+      "https://marketplace.atlassian.com/apps/5142/toolkit-plugin-for-jira?hosting=datacenter",
+      "https://trello.com/power-ups/55a5d915446f517774210001/box",
+      "https://trello.com/power-ups/57b47fb862d25a30298459b1/card-repeater",
+      "https://trello.com/power-ups/58dd18bdccfca7af8311792e/card-snooze",
+      "https://trello.com/power-ups/55a5d915446f517774210003/evernote",
+      "https://trello.com/power-ups/55a5d916446f517774210004/github",
+      "https://trello.com/power-ups/55a5d916446f517774210006/google-drive",
+      "https://trello.com/power-ups/55a5d917446f51777421000c/mailchimp",
+      "https://trello.com/power-ups/5940440775fbe327abd3329f/onedrive",
+      "https://trello.com/power-ups/55a5d917446f51777421000d/package-tracker",
+      "https://trello.com/power-ups/5a2de0c41ae4a1537bb0055d/read-me",
+      "https://trello.com/power-ups/55a5d917446f517774210009/salesforce",
+      "https://trello.com/power-ups/55a5d917446f51777421000a/slack",
+      "https://trello.com/power-ups/56940ede94fd60cf95f7ce6a/zendesk",
+      "https://trello.com/power-ups/6048e897c73d032a983e2a7c/dashcards",
+      "Third Party Marketplace Apps"
+    ],
+    "outofscope_domains": [
+      "https://trello.com/power-ups/55a5d917446f517774210011/calendar-power-up",
+      "https://trello.com/power-ups/5c2462c384ab8949b1724a20/list-limits",
+      "https://trello.com/power-ups/55a5d917446f517774210012/card-aging",
+      "https://trello.com/power-ups/55a5d917446f517774210013/voting",
+      "https://marketplace.atlassian.com (Website)",
+      "https://trello.com/power-ups/*"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -8795,16 +9000,18 @@
     "platform": "Bugcrowd",
     "reward": "$1500",
     "inscope_domains": [
-      "https://marketplace.atlassian.com/apps/1224662/usage-statistics-for-confluence?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1224660/link-management-for-confluence?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1213057/lively-blogs-vibrant-news-for-confluence?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1214272/task-reminder-for-confluence?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1211199/pocketquery-sql-rest-for-confluence?hosting=cloud&tab=overview"
+      "https://marketplace.atlassian.com/apps/1224662/usage-statistics-analyze-activity-data-for-confluence?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1224660/link-management-broken-link-detection-bulk-editing?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1213057/lively-blogs-dynamic-news-and-feeds-for-confluence?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1214272/task-reminder-slack-mail-notifications-for-confluence?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1211199/pocketquery-connect-sql-databases-rest-in-confluence?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1217917/page-branching-agile-editing-merging-for-confluence?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1218275/diary-team-journal-for-confluence?hosting=cloud&tab=overview"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-15"
+    "last_updated": "2026-12-28"
   },
   {
     "name": "lululemon",
@@ -9426,21 +9633,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Nemetschek Bulgaria",
-    "program_url": "https://bugcrowd.com/engagements/nemetschek",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$1500",
-    "inscope_domains": [
-      "https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-17"
   },
   {
     "name": "NEOGOV Public Assets",
@@ -11855,22 +12047,6 @@
       "███████████████████████████████████",
       "█████████████████████████████████████████████████"
     ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "STAGIL Marketplace Bug Bounty",
-    "program_url": "https://bugcrowd.com/engagements/stagil",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$1500",
-    "inscope_domains": [
-      "https://marketplace.atlassian.com/apps/1215311/stagil-assets-advanced-links-data-model-matrix-structure?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1219099/stagil-tables-todo-checklists-reports-statistics?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1211243/timetracker-time-tracking-timesheet-reporting-for-jira?hosting=cloud&tab=overview"
-    ],
-    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -30717,39 +30893,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-27"
-  },
-  {
-    "name": "Krisp",
-    "program_url": "https://hackerone.com/krisp",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "*.krisp.ai",
-      "Other",
-      "account.krisp.ai",
-      "analytics.krisp.ai",
-      "api.krisp.ai",
-      "app.krisp.ai",
-      "help-jp.krisp.ai",
-      "help.krisp.ai",
-      "https://download.krisp.ai/mac",
-      "https://download.krisp.ai/win",
-      "krisp.ai",
-      "resources.krisp.ai"
-    ],
-    "outofscope_domains": [
-      "*dev*.krisp.ai",
-      "collateral.krisp.ai",
-      "metabase.krisp.ai",
-      "sdk-docs.krisp.ai",
-      "url5145.krisp.ai",
-      "voice-ai-newsletter.krisp.ai",
-      "whatsnew.krisp.ai"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-30"
   },
   {
     "name": "Whatnot",
@@ -60714,34 +60857,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "BitMEX",
-    "program_url": "https://hackerone.com/bitmex",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "*.bitmex.com",
-      "All Other BitMEX Assets",
-      "testnet.bitmex.com",
-      "www.bitmex.com"
-    ],
-    "outofscope_domains": [
-      "academy.bitmex.com",
-      "affiliates.bitmex.com",
-      "bitmex-org.freshworks.com",
-      "bitmex.freshdesk.com",
-      "blog.bitmex.com",
-      "public-testnet.bitmex.com",
-      "public.bitmex.com",
-      "research.bitmex.com",
-      "status.bitmex.com",
-      "support.bitmex.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-11"
-  },
-  {
     "name": "Crowdstrike",
     "program_url": "https://hackerone.com/crowdstrike",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -61128,8 +61243,6 @@
       "horizonchase.com.br",
       "horizonchaseturbo.com",
       "http://nexus.live.ucs.on.epicgames.com/",
-      "http://urc-auth-uefn.live.ucs.on.epicgames.com/",
-      "http://urc-uefn.live.ucs.on.epicgames.com",
       "https://communities.epicgames.com",
       "https://fn-commerce-live.eeef.live.use1a.on.epicgames.com/api/fn-commerce/",
       "https://fngw-svc-ds-livefn.ol.epicgames.net/api/magpie",
@@ -61256,7 +61369,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-16"
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Sony",
@@ -61927,6 +62040,24 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "Brave Browser Desktop",
+      "Brave websites",
+      "com.brave.browser",
+      "com.brave.ios.browser",
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "PortSwigger Web Security",
     "program_url": "https://hackerone.com/portswigger",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -62584,32 +62715,6 @@
       "go.tinder.com",
       "gotinder.imgix.net",
       "www.help.tinder.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "FetLife",
-    "program_url": "https://hackerone.com/fetlife",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "*.fetlife.com",
-      "fetlife.com",
-      "fetlifemail.com"
-    ],
-    "outofscope_domains": [
-      "*.bitlove.co",
-      "Requests to our ad endpoints (on any server): `/ads/serve`, `/ads/application_serve*`, and `/ads/click/*`",
-      "bitlove.co",
-      "co.bitlove.opensource.FetLife",
-      "com.bitlove.fetlife",
-      "fetlifestatus.com",
-      "mail.fetlife.com",
-      "n2.fetlife.com",
-      "status.fetlife.com"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -63936,6 +64041,203 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Hostinger Sprint Program (POV)",
+    "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$25000",
+    "inscope_domains": [
+      "hpanel.hostinger.com",
+      "builder.hostinger.com",
+      "ecommerce.hostinger.com",
+      "payments.hostinger.com",
+      "reach.hostinger.com",
+      "ai-builder.hostinger.com",
+      "mail.hostinger.com"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Libelle",
+    "program_url": "https://www.intigriti.com/programs/dpgm/libelle/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "www.libelle.nl",
+      "*.libelle.nl"
+    ],
+    "outofscope_domains": [
+      "libelle.nl/inloggen",
+      "libelle.nl/login",
+      "libelle.nl/registreren",
+      "libelle.nl/service",
+      "actie.libelle.nl",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
+    "name": "Monzo Public Bug Bounty Program",
+    "program_url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "GBP12500",
+    "inscope_domains": [
+      "*.monzo.com",
+      "*.prod-ffs.io",
+      "1052238659",
+      "co.uk.getmondo",
+      "www.monzo.com",
+      "monzo.com"
+    ],
+    "outofscope_domains": [
+      "*/p2p/*",
+      "*/contact-discovery/*",
+      "*/inbound-p2p/*",
+      "*.monzo.me",
+      "community.monzo.com",
+      "login.internal.monzo.com",
+      "monzo.me"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "VTM GO",
+    "program_url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "myaccount.vtm.be",
+      "vtm.be/vtmgo",
+      "vtmgo.be",
+      "*.vtm.be",
+      "*.vtmgo.be"
+    ],
+    "outofscope_domains": [
+      "vtmgo.be/inloggen",
+      "vtmgo.be/login",
+      "vtmgo.be/registreren",
+      "vtmgo.be/service",
+      "shop.vtm.be",
+      "customerservice.vtm.be",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
+    "name": "Nemetschek Bulgaria",
+    "program_url": "https://bugcrowd.com/engagements/nemetschek",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$1500",
+    "inscope_domains": [
+      "https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-17"
+  },
+  {
+    "name": "Krisp",
+    "program_url": "https://hackerone.com/krisp",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.krisp.ai",
+      "Other",
+      "account.krisp.ai",
+      "analytics.krisp.ai",
+      "api.krisp.ai",
+      "app.krisp.ai",
+      "help-jp.krisp.ai",
+      "help.krisp.ai",
+      "https://download.krisp.ai/mac",
+      "https://download.krisp.ai/win",
+      "krisp.ai",
+      "resources.krisp.ai"
+    ],
+    "outofscope_domains": [
+      "*dev*.krisp.ai",
+      "collateral.krisp.ai",
+      "metabase.krisp.ai",
+      "sdk-docs.krisp.ai",
+      "url5145.krisp.ai",
+      "voice-ai-newsletter.krisp.ai",
+      "whatsnew.krisp.ai"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-30"
+  },
+  {
+    "name": "BitMEX",
+    "program_url": "https://hackerone.com/bitmex",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.bitmex.com",
+      "All Other BitMEX Assets",
+      "testnet.bitmex.com",
+      "www.bitmex.com"
+    ],
+    "outofscope_domains": [
+      "academy.bitmex.com",
+      "affiliates.bitmex.com",
+      "bitmex-org.freshworks.com",
+      "bitmex.freshdesk.com",
+      "blog.bitmex.com",
+      "public-testnet.bitmex.com",
+      "public.bitmex.com",
+      "research.bitmex.com",
+      "status.bitmex.com",
+      "support.bitmex.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-11"
+  },
+  {
+    "name": "FetLife",
+    "program_url": "https://hackerone.com/fetlife",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.fetlife.com",
+      "fetlife.com",
+      "fetlifemail.com"
+    ],
+    "outofscope_domains": [
+      "*.bitlove.co",
+      "Requests to our ad endpoints (on any server): `/ads/serve`, `/ads/application_serve*`, and `/ads/click/*`",
+      "bitlove.co",
+      "co.bitlove.opensource.FetLife",
+      "com.bitlove.fetlife",
+      "fetlifestatus.com",
+      "mail.fetlife.com",
+      "n2.fetlife.com",
+      "status.fetlife.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Arm",
     "program_url": "https://www.intigriti.com/programs/arm/arm/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -63989,200 +64291,6 @@
     "last_updated": "2026-11-24"
   },
   {
-    "name": "Atlassian-Built Apps",
-    "program_url": "https://bugcrowd.com/engagements/atlassianapps",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$4000",
-    "inscope_domains": [
-      "https://marketplace.atlassian.com/apps/1222147/opsgenie?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1215795/analytics-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1215460/automation-for-jira-server?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1221251/opsgenie-incident-timeline?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1221312/opsgenie-incident-timeline-eu?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1220666/jira-cloud-for-outlook-official?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1216074/insight-macro-for-confluence?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1219094/insight-sccm-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1219298/insight-snow-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1217750/insight-jira-bitbucket-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1218250/mobile-plugin-for-confluence-data-center-and-server?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1222010/jira-cloud-migration-assistant?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1214912/better-code-macro-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1214351/disable-referer-for-bitbucket-server?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1212632/look-and-feel-for-bitbucket-server?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1214668/insight-discovery?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1215833/proforma-forms-checklist-for-jira?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1225664/form-macro-builder-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1219592/github-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1226127/confluence-cloud-for-microsoft-teams?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1211203/bitbucket-server-protect-unmerged-hook?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1226478/jira-cloud-for-microsoft-teams?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1226380/decisions-helper-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1217745/troubleshooting-and-support-bamboo?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1226610/bitbucket-cloud-migration-assistant?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1227949/hackathon-workflow-alan?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1227949/hackathon-workflow-alan?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1227901/application-tunnels?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1218117/ipython-notebook-viewer?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1228937/atlas-for-jira-cloud?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1229446/developer-assistant-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1229343/developer-assistant-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/72307/team-calendars-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1215460/automation-for-jira-data-center-and-server?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/72307/team-calendars-for-confluence?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1212136/advanced-roadmaps-formerly-portfolio?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/23915/atlassian-universal-plugin-manager?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1211644/questions-for-confluence?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1211644/questions-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1217696/troubleshooting-and-support-jira?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1217697/troubleshooting-and-support-confluence?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1219672/confluence-cloud-migration-assistant?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1216096/sso-for-atlassian-server-and-data-center?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1220099/jira-server-for-slack-official?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1211449/auto-unapprove-for-bitbucket-server?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1220186/confluence-server-for-slack-official?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1216079/statuspage-for-jira-service-management?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1216079/statuspage-for-jira-service-management?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1220729/bitbucket-server-for-slack-official?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1221237/advanced-roadmaps-for-jira-in-confluence?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1220745/centralized-license-visibility?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1217941/permission-lockdown-for-bitbucket-server?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1216863/jira-cloud-for-slack-official?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1219518/confluence-cloud-for-slack-official?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1220382/jira-cloud-for-google-sheets-official?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1218781/bitbucket-cloud-for-slack-official?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1210992/atlassian-plugin-sdk-deb?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1221301/jira-cloud-for-excel-official?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1227791/jenkins-for-jira-official?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1220820/bitbucket-pipelines-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1220151/mobile-plugin-for-jira-data-center-and-server?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1217751/insight-tempo-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1219908/insight-jamf-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1219632/insight-device42-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1212137/insight-asset-management?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1218757/insight-aws-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1219212/insight-google-cloud-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1220353/insight-nvd-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1217836/microsoft-teams-for-jira?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1214668/insight-discovery?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1214527/javascript-charts-for-jira-cloud?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1214509/entity-property-tool-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1212778/my-reminders-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1219561/insight-servicenow-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1214632/rich-text-gadget-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1223382/previous-next-navigation?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1214757/hackathon-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1211596/whos-looking-for-jira-cloud?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1218974/insight-azure-integration?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1232506/jsm-assets-microsoft-entra-id-azure-ad-beta-integration?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1232887/mermaid-diagrams-viewer?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1230672/extension-point-finder-for-jira?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1230671/extension-point-finder-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1231916/issue-status-helper?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1230032/databricks-visualization?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1233346/audio-recorder-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1231985/localised-date-macro-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1232254/bump-build-number?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1235122/event-sign-up-for-confluence?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1234690/data-manager-clients-for-jsm-assets?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1232793/azure-devops-for-jira-official?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1234673/jsm-incident-timeline?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1233977/sentry-for-compass?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1234027/github-for-compass?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1233993/gitlab-for-compass?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1234004/bitbucket-for-compass?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1233931/snyk-for-compass?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1233986/slack-for-compass?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1233942/pagerduty-for-compass?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1232285/jira-confluence-smart-chips-for-google-docs-slides-sheets?tab=overview&hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1211246/autolink-plugin-for-jira?hosting=datacenter",
-      "https://marketplace.atlassian.com/apps/1235488/confluence-widget-for-figma-beta?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1235496/jira-board-buddy?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/5142/toolkit-plugin-for-jira?hosting=datacenter",
-      "https://trello.com/power-ups/55a5d915446f517774210001/box",
-      "https://trello.com/power-ups/57b47fb862d25a30298459b1/card-repeater",
-      "https://trello.com/power-ups/58dd18bdccfca7af8311792e/card-snooze",
-      "https://trello.com/power-ups/55a5d915446f517774210003/evernote",
-      "https://trello.com/power-ups/55a5d916446f517774210004/github",
-      "https://trello.com/power-ups/55a5d916446f517774210006/google-drive",
-      "https://trello.com/power-ups/55a5d917446f51777421000c/mailchimp",
-      "https://trello.com/power-ups/5940440775fbe327abd3329f/onedrive",
-      "https://trello.com/power-ups/55a5d917446f51777421000d/package-tracker",
-      "https://trello.com/power-ups/5a2de0c41ae4a1537bb0055d/read-me",
-      "https://trello.com/power-ups/55a5d917446f517774210009/salesforce",
-      "https://trello.com/power-ups/55a5d917446f51777421000a/slack",
-      "https://trello.com/power-ups/56940ede94fd60cf95f7ce6a/zendesk",
-      "https://trello.com/power-ups/6048e897c73d032a983e2a7c/dashcards",
-      "Third Party Marketplace Apps"
-    ],
-    "outofscope_domains": [
-      "https://trello.com/power-ups/55a5d917446f517774210011/calendar-power-up",
-      "https://trello.com/power-ups/5c2462c384ab8949b1724a20/list-limits",
-      "https://trello.com/power-ups/55a5d917446f517774210012/card-aging",
-      "https://trello.com/power-ups/55a5d917446f517774210013/voting",
-      "https://marketplace.atlassian.com (Website)",
-      "https://trello.com/power-ups/*"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "DPG Media",
-    "program_url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€500",
-    "inscope_domains": [
-      "*.dpgmedia.be",
-      "*.dpgmedia.nl",
-      "Any related DPG media domain"
-    ],
-    "outofscope_domains": [
-      "visitors.dpgmedia.be",
-      "Qualifio Subdomains",
-      "actie.*.*",
-      "cadeau.videoland.com",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
-  },
-  {
-    "name": "Rivian Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$5000",
-    "inscope_domains": [
-      "https://business.rivian.com/api",
-      "https://rivian.com/api/gql/content/graphql",
-      "https://rivian.com/api/gql/gateway/graphql",
-      "https://rivian.com/api/gql/orders/graphql",
-      " *.rivian.com",
-      "Rivian iOS Application",
-      "basecamp.rivian.com",
-      "Rivian Android Application",
-      "rivian.com"
-    ],
-    "outofscope_domains": [
-      "assets.rivian.com",
-      "careers.rivian.com",
-      "cloud.e.rivian.com",
-      "demovehicles.rivian.com",
-      "feedback.rivian.com",
-      "internalshop.rivian.com",
-      "media.rivian.com",
-      "offlease.rivian.com",
-      "stories.rivian.com",
-      "view.e.rivian.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-17"
-  },
-  {
     "name": "Het Laatste Nieuws",
     "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64205,41 +64313,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
-  },
-  {
-    "name": "Personio",
-    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/",
-      "https://community.personio.com",
-      "Other assets owned by Personio"
-    ],
-    "outofscope_domains": [
-      "*.circula.com",
-      " www.personio.de",
-      "personio.slack.com",
-      "statuspage.personio.de",
-      "support.personio.de",
-      "www.personio.com",
-      "www.personio.es"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-09"
   },
   {
     "name": "Nexuzhealth",
@@ -64315,41 +64388,6 @@
       "*.allegrogroup.com",
       "Any production website owned by Allegro not listed in Domains"
     ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Tomorrowland",
-    "program_url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2500",
-    "inscope_domains": [
-      "cas.tomorrowland.com",
-      "*.weareone.world",
-      "belgium.tomorrowland.com",
-      "brasil.tomorrowland.com",
-      "com.tomorrowland.oneworldradio",
-      "globaljourney.tomorrowland.com",
-      "my.tomorrowland.com",
-      "one-world-radio-tomorrowland/id1485778856",
-      "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
-      "tlbe.prod.tomorrowland.com",
-      "tlbr.prod.tomorrowland.com",
-      "tlfr.prod.tomorrowland.com",
-      "winter.tomorrowland.com",
-      "winterpackages.tomorrowland.com",
-      "www.tomorrowland.com",
-      "store.tomorrowland.com",
-      "brasil-store.tomorrowland.com",
-      "*.stag.tomorrowland.com",
-      "*.stag.weareone.world",
-      "*.tomorrowland.com",
-      "components.stag.tomorrowland.com",
-      "components.tomorrowland.com"
-    ],
-    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -64577,24 +64615,6 @@
       "view.dyson.com",
       "www.dyson.ovh"
     ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "Brave Browser Desktop",
-      "Brave websites",
-      "com.brave.browser",
-      "com.brave.ios.browser",
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
-    ],
-    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -67007,24 +67027,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Altera",
-    "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$4000",
-    "inscope_domains": [
-      "Firmware",
-      "Hardware",
-      "FPGA Solution Development Tools and Utilities",
-      "Software",
-      "Non Altera Products"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-14"
   },
   {
     "name": "Vectra AI, Inc. (Response)",

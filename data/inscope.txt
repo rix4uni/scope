@@ -924,7 +924,6 @@ devdegree*.shopifycloud.com
 *.vpn.hackerone.net
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
-*.ad.nl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -954,8 +953,6 @@ devdegree*.shopifycloud.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
@@ -4926,8 +4923,6 @@ reviewer.pullrequest.com
 1password.com
 events.1password.com
 app.aikido.dev
-myaccount.ad.nl
-ad.nl
 newsos.com
 politico.eu
 adtechnology.axelspringer.com

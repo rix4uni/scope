@@ -2,7 +2,6 @@
 *.agilebits.com
 support.1password.com
 *.aikido.dev
-actie.ad.nl
 *.axelspringer.com
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
@@ -33,8 +32,6 @@ texis.itcapital.io
 digi-belgium.be
 api.digi-belgium.be
 digicampus.digimobil.es
-visitors.dpgmedia.be
-cadeau.videoland.com
 actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
