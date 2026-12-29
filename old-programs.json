@@ -1557,26 +1557,6 @@
     "last_updated": "2026-12-27"
   },
   {
-    "name": "Algemeen Dagblad",
-    "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "myaccount.ad.nl",
-      "www.ad.nl",
-      "www.ad.nl/abonnementen",
-      "*.ad.nl"
-    ],
-    "outofscope_domains": [
-      "actie.ad.nl",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
-  },
-  {
     "name": "Altera",
     "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2266,28 +2246,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "DPG Media",
-    "program_url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€500",
-    "inscope_domains": [
-      "*.dpgmedia.be",
-      "*.dpgmedia.nl",
-      "Any related DPG media domain"
-    ],
-    "outofscope_domains": [
-      "visitors.dpgmedia.be",
-      "Qualifio Subdomains",
-      "actie.*.*",
-      "cadeau.videoland.com",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
   },
   {
     "name": "Dashlane Vulnerability Disclosure Program",
@@ -3494,6 +3452,31 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-10"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      "Host GPU visibility or state from containers granted GPU access",
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "NVIDIA Vulnerability Disclosure Program",
@@ -5156,29 +5139,6 @@
       "trust.intigriti.com",
       "posthog.intigriti.com",
       "our hubspot pages (/hs-fs/, /hubfs/, /hs/, /_hcms/, landing/, report/, webinar/, /datasheet, /customer/, /video/...)"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "CoinDesk Data - Data API ",
-    "program_url": "https://bugcrowd.com/engagements/CCData-mbb-og",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$7500",
-    "inscope_domains": [
-      "http://data-api.coindesk.com/",
-      "https://tools-api.cryptocompare.com/"
-    ],
-    "outofscope_domains": [
-      "https://www.coindesk.com/",
-      "https://uat.coindesk.com/",
-      "https://events.coindesk.com",
-      "https://consensus2025.coindesk.com/",
-      "https://consensus-hongkong2025.coindesk.com/",
-      "https://data.coindesk.com/",
-      "https://developers.coindesk.com"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -9633,6 +9593,21 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Nemetschek Bulgaria",
+    "program_url": "https://bugcrowd.com/engagements/nemetschek",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$1500",
+    "inscope_domains": [
+      "https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview",
+      "https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-17"
   },
   {
     "name": "NEOGOV Public Assets",
@@ -62040,24 +62015,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "Brave Browser Desktop",
-      "Brave websites",
-      "com.brave.browser",
-      "com.brave.ios.browser",
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "PortSwigger Web Security",
     "program_url": "https://hackerone.com/portswigger",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -64041,6 +63998,66 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Algemeen Dagblad",
+    "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "myaccount.ad.nl",
+      "www.ad.nl",
+      "www.ad.nl/abonnementen",
+      "*.ad.nl"
+    ],
+    "outofscope_domains": [
+      "actie.ad.nl",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
+    "name": "DPG Media",
+    "program_url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€500",
+    "inscope_domains": [
+      "*.dpgmedia.be",
+      "*.dpgmedia.nl",
+      "Any related DPG media domain"
+    ],
+    "outofscope_domains": [
+      "visitors.dpgmedia.be",
+      "Qualifio Subdomains",
+      "actie.*.*",
+      "cadeau.videoland.com",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
+    "name": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "Brave Browser Desktop",
+      "Brave websites",
+      "com.brave.browser",
+      "com.brave.ios.browser",
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Hostinger Sprint Program (POV)",
     "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64134,21 +64151,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
-  },
-  {
-    "name": "Nemetschek Bulgaria",
-    "program_url": "https://bugcrowd.com/engagements/nemetschek",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$1500",
-    "inscope_domains": [
-      "https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-17"
   },
   {
     "name": "Krisp",
@@ -64466,31 +64468,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      "Host GPU visibility or state from containers granted GPU access",
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
   },
   {
     "name": "Skoda Auto Bug Bounty Program",

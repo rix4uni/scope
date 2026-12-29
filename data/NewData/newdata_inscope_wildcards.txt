@@ -1,12 +1,3 @@
-*.dpgmedia.be
-*.dpgmedia.nl
-*.app.personio-dev.com
-*.app.personio.com
-*.personio-internal.de
-*.personio.tools
-*.personio.de
-*.personiowhistleblowing.com
-*.weareone.world
-*.stag.tomorrowland.com
-*.stag.weareone.world
-*.tomorrowland.com
+*.aww.be
+*.water-link.be
+*.mijnwater-link.be
