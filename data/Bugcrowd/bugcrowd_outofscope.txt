@@ -404,6 +404,7 @@ themint.org
 *.nuinternational.com
 *.nat-a.nubank.com.br
 international.nubank.com.br
+pgw-internal-qa.staging-waf.nu.com.co
 partners.octopus.com
 *.octopus.app
 artifactorysample.octopus.com

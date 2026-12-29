@@ -1557,6 +1557,48 @@
     "last_updated": "2026-12-27"
   },
   {
+    "name": "Algemeen Dagblad",
+    "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "myaccount.ad.nl",
+      "www.ad.nl",
+      "www.ad.nl/abonnementen",
+      "*.ad.nl"
+    ],
+    "outofscope_domains": [
+      "actie.ad.nl",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4000",
+    "inscope_domains": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "outofscope_domains": [
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Altera",
     "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2052,11 +2094,12 @@
       "help.capital.com",
       "relocate-with-us.capital.com",
       "3cxby.itcapital.io",
-      "texis.itcapital.io"
+      "texis.itcapital.io",
+      "https://github.com/capital-com-sv/capital-mcp"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Citymesh Responsible Vulnerability Disclosure Program",
@@ -2248,6 +2291,28 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "DPG Media",
+    "program_url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€500",
+    "inscope_domains": [
+      "*.dpgmedia.be",
+      "*.dpgmedia.nl",
+      "Any related DPG media domain"
+    ],
+    "outofscope_domains": [
+      "visitors.dpgmedia.be",
+      "Qualifio Subdomains",
+      "actie.*.*",
+      "cadeau.videoland.com",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
     "name": "Dashlane Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2285,26 +2350,6 @@
       "demorgen.be/registreren",
       "demorgen.be/service",
       "abonnement.demorgen.be",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
-  },
-  {
-    "name": "De Volkskrant",
-    "program_url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "myaccount.volkskrant.nl",
-      "www.volkskrant.nl",
-      "www.volkskrant.nl/abonnementen",
-      "*.volkskrant.nl"
-    ],
-    "outofscope_domains": [
-      "actie.volkskrant.nl",
       "SaaS Applications"
     ],
     "issues_reported": [],
@@ -2382,6 +2427,59 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Dropbox Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$10000",
+    "inscope_domains": [
+      "api.dropbox.com",
+      "Dropbox.com",
+      "HelloSign.com",
+      "sign.dropbox.com",
+      "1080074001",
+      "327630330",
+      "app.Reclaim.ai",
+      "com.dropbox.android",
+      "docsend.com",
+      "Dropbox Desktop Application",
+      "dropbox.com/paper",
+      "HelloFax.com",
+      "*.docsend.com",
+      "*.dropbox.com",
+      "*.dropboxer.net",
+      "*.dropboxforum.com",
+      "*.dropboxpartners.com",
+      "*.hellofax.com",
+      "*.hellosign.com",
+      "*.helloworks.com",
+      "*.reclaim.ai",
+      "*.dash.ai",
+      "6450553960",
+      "com.dropbox.dash",
+      "dash.ai",
+      "dash.dropbox.com"
+    ],
+    "outofscope_domains": [
+      "*.tigrisdata.com",
+      "*.tigrisdata.io",
+      "1126623662",
+      "Boxcryptor",
+      "com.dropbox.paper",
+      "community-dev.dropbox.com",
+      "community-stage.dropbox.com",
+      "community.dropbox.com",
+      "Dropbox Capture macOS Desktop App",
+      "Dropbox Capture Windows Desktop App",
+      "Dropbox Passwords",
+      "Formswift",
+      "replay.dropbox.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-13"
+  },
+  {
     "name": "Dropbox Vulnerability Disclosure Program ",
     "program_url": "https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2402,7 +2500,7 @@
     "program_url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "€270",
+    "reward": "€190",
     "inscope_domains": [
       "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
       "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
@@ -2414,7 +2512,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-26"
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Dutch Lottery VDP",
@@ -2708,6 +2806,30 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Het Laatste Nieuws",
+    "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "hln.be/inloggen",
+      "hln.be/login",
+      "hln.be/registreren",
+      "hln.be",
+      "myaccount.hln.be",
+      "www.hln.be",
+      "*.hln.be"
+    ],
+    "outofscope_domains": [
+      "actie.hln.be",
+      "hln.be/service",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
   },
   {
     "name": "Het Parool",
@@ -3449,6 +3571,31 @@
     "last_updated": "2026-12-10"
   },
   {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      "Host GPU visibility or state from containers granted GPU access",
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
+  },
+  {
     "name": "NVIDIA Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3642,41 +3789,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Personio",
-    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/",
-      "https://community.personio.com",
-      "Other assets owned by Personio"
-    ],
-    "outofscope_domains": [
-      "*.circula.com",
-      " www.personio.de",
-      "personio.slack.com",
-      "statuspage.personio.de",
-      "support.personio.de",
-      "www.personio.com",
-      "www.personio.es"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-09"
-  },
-  {
     "name": "Port of Antwerp-Bruges",
     "program_url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3768,72 +3880,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Posti Bug Bounty ",
-    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "rebl-ai-webchat-postikuori.azurewebsites.net",
-      "api.postikuori.posti.fi",
-      "cms.postikuori.posti.fi",
-      "admin.postikuori.posti.fi",
-      "iamapp.postikuori.posti.fi",
-      "iam.postikuori.posti.fi",
-      "etavarasto.posti.fi",
-      "postikuori.posti.fi",
-      "logout.id.posti.fi",
-      "mfa.posti.fi",
-      "id.posti.fi",
-      "orgadmin-ext.prd.account.posticloud.fi",
-      "developer.posti.com",
-      "www.posti.se",
-      "yritysmuutto.posti.fi",
-      "410789057",
-      "api.posti.fi",
-      "auth-service.posti.fi",
-      "cdn.posti.fi",
-      "connect.posti.fi",
-      "console.posti.com",
-      "elma.elma.fi",
-      "fi.itella.posti.android",
-      "gateway.posti.fi",
-      "https://kontakti.posti.fi",
-      "https://my.account.posti.fi",
-      "https://my.smartposti.ee/",
-      "https://my.smartposti.lt",
-      "https://my.smartposti.lv",
-      "https://oma.posti.fi/",
-      "https://printerdriver.posti.com/",
-      "https://pro.posti.fi",
-      "https://quicksight.aws.amazon.com",
-      "https://shop.posti.fi",
-      "https://tuleasiakkaaksi.posti.fi",
-      "https://www.posti.fi",
-      "https://www.smartposti.ee",
-      "https://www.smartposti.lt",
-      "https://www.smartposti.lv",
-      "https://www.webproteus.com/lpro-web/login",
-      "https://yrityksennoutopiste.posti.fi",
-      "jakelu.posti.fi",
-      "netposti.fi",
-      "nextshipping.posti.fi",
-      "partnerselfservice.posti.fi",
-      "picc.posti.fi",
-      "posti.com",
-      "tnt.posti.com",
-      "todentaminen.posti.fi",
-      "yhteystietoni.posti.fi"
-    ],
-    "outofscope_domains": [
-      "https://developer.posti.com/support-request",
-      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-17"
   },
   {
     "name": "Proof.com VDP",
@@ -3951,11 +3997,12 @@
       "https://github.com/RIPE-NCC/rsyncit",
       "https://labs.ripe.net",
       "RIPE Meeting network (2001:67c:64::/48 and 193.0.24.0/21)",
-      "ripe[1-100].ripe.net"
+      "ripe[1-100].ripe.net",
+      "https://stat.ripe.net/widget-api/v1.2/*"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-12"
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Red Bull",
@@ -4724,6 +4771,32 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "VTM GO",
+    "program_url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "myaccount.vtm.be",
+      "vtm.be/vtmgo",
+      "vtmgo.be",
+      "*.vtm.be",
+      "*.vtmgo.be"
+    ],
+    "outofscope_domains": [
+      "vtmgo.be/inloggen",
+      "vtmgo.be/login",
+      "vtmgo.be/registreren",
+      "vtmgo.be/service",
+      "shop.vtm.be",
+      "customerservice.vtm.be",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
   },
   {
     "name": "Visma Responsible Disclosure",
@@ -9815,11 +9888,12 @@
     "outofscope_domains": [
       "*.nuinternational.com\t",
       "*.nat-a.nubank.com.br",
-      "international.nubank.com.br"
+      "international.nubank.com.br",
+      "pgw-internal-qa.staging-waf.nu.com.co"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Octopus Deploy",
@@ -63980,82 +64054,125 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Dropbox Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
+    "name": "De Volkskrant",
+    "program_url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "$10000",
+    "reward": "€2200",
     "inscope_domains": [
-      "api.dropbox.com",
-      "Dropbox.com",
-      "HelloSign.com",
-      "sign.dropbox.com",
-      "1080074001",
-      "327630330",
-      "app.Reclaim.ai",
-      "com.dropbox.android",
-      "docsend.com",
-      "Dropbox Desktop Application",
-      "dropbox.com/paper",
-      "HelloFax.com",
-      "*.docsend.com",
-      "*.dropbox.com",
-      "*.dropboxer.net",
-      "*.dropboxforum.com",
-      "*.dropboxpartners.com",
-      "*.hellofax.com",
-      "*.hellosign.com",
-      "*.helloworks.com",
-      "*.reclaim.ai",
-      "*.dash.ai",
-      "6450553960",
-      "com.dropbox.dash",
-      "dash.ai",
-      "dash.dropbox.com"
+      "myaccount.volkskrant.nl",
+      "www.volkskrant.nl",
+      "www.volkskrant.nl/abonnementen",
+      "*.volkskrant.nl"
     ],
     "outofscope_domains": [
-      "*.tigrisdata.com",
-      "*.tigrisdata.io",
-      "1126623662",
-      "Boxcryptor",
-      "com.dropbox.paper",
-      "community-dev.dropbox.com",
-      "community-stage.dropbox.com",
-      "community.dropbox.com",
-      "Dropbox Capture macOS Desktop App",
-      "Dropbox Capture Windows Desktop App",
-      "Dropbox Passwords",
-      "Formswift",
-      "replay.dropbox.com"
+      "actie.volkskrant.nl",
+      "SaaS Applications"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-13"
+    "last_updated": "2026-11-26"
   },
   {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "name": "Personio",
+    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "$15000",
+    "reward": "€5000",
     "inscope_domains": [
-      "Host GPU visibility or state from containers granted GPU access",
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/",
+      "https://community.personio.com",
+      "Other assets owned by Personio"
     ],
-    "outofscope_domains": [],
+    "outofscope_domains": [
+      "*.circula.com",
+      " www.personio.de",
+      "personio.slack.com",
+      "statuspage.personio.de",
+      "support.personio.de",
+      "www.personio.com",
+      "www.personio.es"
+    ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-09"
+  },
+  {
+    "name": "Posti Bug Bounty ",
+    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "rebl-ai-webchat-postikuori.azurewebsites.net",
+      "api.postikuori.posti.fi",
+      "cms.postikuori.posti.fi",
+      "admin.postikuori.posti.fi",
+      "iamapp.postikuori.posti.fi",
+      "iam.postikuori.posti.fi",
+      "etavarasto.posti.fi",
+      "postikuori.posti.fi",
+      "logout.id.posti.fi",
+      "mfa.posti.fi",
+      "id.posti.fi",
+      "orgadmin-ext.prd.account.posticloud.fi",
+      "developer.posti.com",
+      "www.posti.se",
+      "yritysmuutto.posti.fi",
+      "410789057",
+      "api.posti.fi",
+      "auth-service.posti.fi",
+      "cdn.posti.fi",
+      "connect.posti.fi",
+      "console.posti.com",
+      "elma.elma.fi",
+      "fi.itella.posti.android",
+      "gateway.posti.fi",
+      "https://kontakti.posti.fi",
+      "https://my.account.posti.fi",
+      "https://my.smartposti.ee/",
+      "https://my.smartposti.lt",
+      "https://my.smartposti.lv",
+      "https://oma.posti.fi/",
+      "https://printerdriver.posti.com/",
+      "https://pro.posti.fi",
+      "https://quicksight.aws.amazon.com",
+      "https://shop.posti.fi",
+      "https://tuleasiakkaaksi.posti.fi",
+      "https://www.posti.fi",
+      "https://www.smartposti.ee",
+      "https://www.smartposti.lt",
+      "https://www.smartposti.lv",
+      "https://www.webproteus.com/lpro-web/login",
+      "https://yrityksennoutopiste.posti.fi",
+      "jakelu.posti.fi",
+      "netposti.fi",
+      "nextshipping.posti.fi",
+      "partnerselfservice.posti.fi",
+      "picc.posti.fi",
+      "posti.com",
+      "tnt.posti.com",
+      "todentaminen.posti.fi",
+      "yhteystietoni.posti.fi"
+    ],
+    "outofscope_domains": [
+      "https://developer.posti.com/support-request",
+      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-17"
   },
   {
     "name": "Tomorrowland",
@@ -64091,48 +64208,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Algemeen Dagblad",
-    "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "myaccount.ad.nl",
-      "www.ad.nl",
-      "www.ad.nl/abonnementen",
-      "*.ad.nl"
-    ],
-    "outofscope_domains": [
-      "actie.ad.nl",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
-  },
-  {
-    "name": "DPG Media",
-    "program_url": "https://www.intigriti.com/programs/dpgm/dpgmedia/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€500",
-    "inscope_domains": [
-      "*.dpgmedia.be",
-      "*.dpgmedia.nl",
-      "Any related DPG media domain"
-    ],
-    "outofscope_domains": [
-      "visitors.dpgmedia.be",
-      "Qualifio Subdomains",
-      "actie.*.*",
-      "cadeau.videoland.com",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
   },
   {
     "name": "Brave Software",
@@ -64220,32 +64295,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "VTM GO",
-    "program_url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "myaccount.vtm.be",
-      "vtm.be/vtmgo",
-      "vtmgo.be",
-      "*.vtm.be",
-      "*.vtmgo.be"
-    ],
-    "outofscope_domains": [
-      "vtmgo.be/inloggen",
-      "vtmgo.be/login",
-      "vtmgo.be/registreren",
-      "vtmgo.be/service",
-      "shop.vtm.be",
-      "customerservice.vtm.be",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
   },
   {
     "name": "Krisp",
@@ -64388,30 +64437,6 @@
     "last_updated": "2026-11-24"
   },
   {
-    "name": "Het Laatste Nieuws",
-    "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "hln.be/inloggen",
-      "hln.be/login",
-      "hln.be/registreren",
-      "hln.be",
-      "myaccount.hln.be",
-      "www.hln.be",
-      "*.hln.be"
-    ],
-    "outofscope_domains": [
-      "actie.hln.be",
-      "hln.be/service",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
-  },
-  {
     "name": "Nexuzhealth",
     "program_url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64462,28 +64487,6 @@
       "cds.vrt.radio",
       "innovatie.vrt.be",
       "shop.*.be"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
     ],
     "issues_reported": [],
     "scamhit": "",
