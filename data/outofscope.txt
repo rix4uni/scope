@@ -615,10 +615,6 @@ status.*.coinbase.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
-*.allegro.cz
-*.allegro.pl
-*.allegro.sk
-*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -641,6 +637,7 @@ status.*.coinbase.com
 *.zoofy.nl
 *.lxc.liferay.com
 *.vectus.in
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
@@ -3426,6 +3423,12 @@ lansweeper.com
 login.liferay.com
 support.lightspark.com
 static.nexuzhealth.com
+personio.de
+personio.slack.com
+statuspage.personio.de
+support.personio.de
+personio.com
+personio.es
 future.portofantwerp.com
 future.portofantwerpbruges.com
 jobs.portofantwerp.com
@@ -3435,6 +3438,8 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
+developer.posti.com
+posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net

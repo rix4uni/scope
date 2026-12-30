@@ -2725,6 +2725,12 @@ lansweeper.com
 login.liferay.com
 support.lightspark.com
 static.nexuzhealth.com
+personio.de
+personio.slack.com
+statuspage.personio.de
+support.personio.de
+personio.com
+personio.es
 future.portofantwerp.com
 future.portofantwerpbruges.com
 jobs.portofantwerp.com
@@ -2734,6 +2740,8 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
+developer.posti.com
+posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net
