@@ -1577,28 +1577,6 @@
     "last_updated": "2026-11-26"
   },
   {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Altera",
     "program_url": "https://www.intigriti.com/programs/altera/altera/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -2688,23 +2666,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Fing Bug Bounty Program",
-    "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€3500",
-    "inscope_domains": [
-      "service.fing.com",
-      "app.fing.com",
-      "Fing desktop",
-      "www.fing.com*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Fluvius",
     "program_url": "https://www.intigriti.com/programs/fluvius/fluvius/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3571,31 +3532,6 @@
     "last_updated": "2026-12-10"
   },
   {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      "Host GPU visibility or state from containers granted GPU access",
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
-  },
-  {
     "name": "NVIDIA Vulnerability Disclosure Program",
     "program_url": "https://www.intigriti.com/programs/nvidia/nvidiavdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3789,6 +3725,41 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Personio",
+    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/",
+      "https://community.personio.com",
+      "Other assets owned by Personio"
+    ],
+    "outofscope_domains": [
+      "*.circula.com",
+      " www.personio.de",
+      "personio.slack.com",
+      "statuspage.personio.de",
+      "support.personio.de",
+      "www.personio.com",
+      "www.personio.es"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-09"
+  },
+  {
     "name": "Port of Antwerp-Bruges",
     "program_url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3880,6 +3851,72 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Posti Bug Bounty ",
+    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "rebl-ai-webchat-postikuori.azurewebsites.net",
+      "api.postikuori.posti.fi",
+      "cms.postikuori.posti.fi",
+      "admin.postikuori.posti.fi",
+      "iamapp.postikuori.posti.fi",
+      "iam.postikuori.posti.fi",
+      "etavarasto.posti.fi",
+      "postikuori.posti.fi",
+      "logout.id.posti.fi",
+      "mfa.posti.fi",
+      "id.posti.fi",
+      "orgadmin-ext.prd.account.posticloud.fi",
+      "developer.posti.com",
+      "www.posti.se",
+      "yritysmuutto.posti.fi",
+      "410789057",
+      "api.posti.fi",
+      "auth-service.posti.fi",
+      "cdn.posti.fi",
+      "connect.posti.fi",
+      "console.posti.com",
+      "elma.elma.fi",
+      "fi.itella.posti.android",
+      "gateway.posti.fi",
+      "https://kontakti.posti.fi",
+      "https://my.account.posti.fi",
+      "https://my.smartposti.ee/",
+      "https://my.smartposti.lt",
+      "https://my.smartposti.lv",
+      "https://oma.posti.fi/",
+      "https://printerdriver.posti.com/",
+      "https://pro.posti.fi",
+      "https://quicksight.aws.amazon.com",
+      "https://shop.posti.fi",
+      "https://tuleasiakkaaksi.posti.fi",
+      "https://www.posti.fi",
+      "https://www.smartposti.ee",
+      "https://www.smartposti.lt",
+      "https://www.smartposti.lv",
+      "https://www.webproteus.com/lpro-web/login",
+      "https://yrityksennoutopiste.posti.fi",
+      "jakelu.posti.fi",
+      "netposti.fi",
+      "nextshipping.posti.fi",
+      "partnerselfservice.posti.fi",
+      "picc.posti.fi",
+      "posti.com",
+      "tnt.posti.com",
+      "todentaminen.posti.fi",
+      "yhteystietoni.posti.fi"
+    ],
+    "outofscope_domains": [
+      "https://developer.posti.com/support-request",
+      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-17"
   },
   {
     "name": "Proof.com VDP",
@@ -7780,16 +7817,13 @@
     "reward": "$1500",
     "inscope_domains": [
       "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server&tab=overview",
       "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter&tab=overview",
       "Anything related to the actionableagile.55degrees-apps.net subdomain is in scope. ",
       "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=cloud",
-      "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server",
       "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter",
       "https://marketplace.atlassian.com/apps/1220160/issue-analyzer-for-jira?hosting=cloud&tab=overview",
       "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=cloud&tab=overview",
-      "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1227773/klar-issue-refinement-for-jira?hosting=cloud&tab=overview"
+      "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=datacenter&tab=overview"
     ],
     "outofscope_domains": [
       "Any other subdomains on 55degrees-apps.net or any other domains owned by 55 Degrees AB is out of scope. ",
@@ -7797,7 +7831,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Certinia (formerly FinancialForce)",
@@ -9229,7 +9263,6 @@
     "reward": "$1500",
     "inscope_domains": [
       "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=datacenter&tab=overview",
-      "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=server&tab=overview",
       "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=cloud&tab=overview",
       "https://marketplace.atlassian.com/apps/1234756/jenkins-for-compass?tab=overview&hosting=cloud",
       "https://marketplace.atlassian.com/apps/1236248/jenkins-for-confluence/?tab=overview&hosting=cloud"
@@ -9237,7 +9270,7 @@
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Mastercard Public Bug Bounty ",
@@ -18624,6 +18657,7 @@
       "Vector Engine for Amazon OpenSearch Serverless",
       "api-user.e2ro.com/*",
       "forums.newworld.com",
+      "http://github.com/aws-bench/*",
       "https://*.amazoncognito.com/*",
       "https://*.amazonworkdocs.com/*",
       "https://*.amazonzocalo.com/*",
@@ -18658,7 +18692,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-06"
+    "last_updated": "2026-12-30"
   },
   {
     "name": "NBA Public Bug Bounty",
@@ -62998,6 +63032,7 @@
       "https://github.com/basecamp/trix",
       "https://github.com/basecamp/writebook",
       "launchpad.37signals.com",
+      "mcp.basecamp.com",
       "world.hey.com"
     ],
     "outofscope_domains": [
@@ -63007,7 +63042,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Shopify",
@@ -64054,6 +64089,70 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4000",
+    "inscope_domains": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "outofscope_domains": [
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Fing Bug Bounty Program",
+    "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€3500",
+    "inscope_domains": [
+      "service.fing.com",
+      "app.fing.com",
+      "Fing desktop",
+      "www.fing.com*"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      "Host GPU visibility or state from containers granted GPU access",
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
+  },
+  {
     "name": "De Volkskrant",
     "program_url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64072,107 +64171,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
-  },
-  {
-    "name": "Personio",
-    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/",
-      "https://community.personio.com",
-      "Other assets owned by Personio"
-    ],
-    "outofscope_domains": [
-      "*.circula.com",
-      " www.personio.de",
-      "personio.slack.com",
-      "statuspage.personio.de",
-      "support.personio.de",
-      "www.personio.com",
-      "www.personio.es"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-09"
-  },
-  {
-    "name": "Posti Bug Bounty ",
-    "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "rebl-ai-webchat-postikuori.azurewebsites.net",
-      "api.postikuori.posti.fi",
-      "cms.postikuori.posti.fi",
-      "admin.postikuori.posti.fi",
-      "iamapp.postikuori.posti.fi",
-      "iam.postikuori.posti.fi",
-      "etavarasto.posti.fi",
-      "postikuori.posti.fi",
-      "logout.id.posti.fi",
-      "mfa.posti.fi",
-      "id.posti.fi",
-      "orgadmin-ext.prd.account.posticloud.fi",
-      "developer.posti.com",
-      "www.posti.se",
-      "yritysmuutto.posti.fi",
-      "410789057",
-      "api.posti.fi",
-      "auth-service.posti.fi",
-      "cdn.posti.fi",
-      "connect.posti.fi",
-      "console.posti.com",
-      "elma.elma.fi",
-      "fi.itella.posti.android",
-      "gateway.posti.fi",
-      "https://kontakti.posti.fi",
-      "https://my.account.posti.fi",
-      "https://my.smartposti.ee/",
-      "https://my.smartposti.lt",
-      "https://my.smartposti.lv",
-      "https://oma.posti.fi/",
-      "https://printerdriver.posti.com/",
-      "https://pro.posti.fi",
-      "https://quicksight.aws.amazon.com",
-      "https://shop.posti.fi",
-      "https://tuleasiakkaaksi.posti.fi",
-      "https://www.posti.fi",
-      "https://www.smartposti.ee",
-      "https://www.smartposti.lt",
-      "https://www.smartposti.lv",
-      "https://www.webproteus.com/lpro-web/login",
-      "https://yrityksennoutopiste.posti.fi",
-      "jakelu.posti.fi",
-      "netposti.fi",
-      "nextshipping.posti.fi",
-      "partnerselfservice.posti.fi",
-      "picc.posti.fi",
-      "posti.com",
-      "tnt.posti.com",
-      "todentaminen.posti.fi",
-      "yhteystietoni.posti.fi"
-    ],
-    "outofscope_domains": [
-      "https://developer.posti.com/support-request",
-      "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-17"
   },
   {
     "name": "Tomorrowland",
