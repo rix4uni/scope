@@ -302,13 +302,6 @@ static*.twilio.com
 **1win.io
 *.bancoplata.mx
 *.platacard.mx
-*.hs
-*.hubspotemail.net
-*.hubspotpagebuilder.com
-*.hubspotpagebuilder.eu
-api*.hubapi.com
-api*.hubspot.com
-app*.hubspot.com
 *.projectbaseline.com
 *.signalpath.com
 *.verily.com
@@ -924,6 +917,7 @@ devdegree*.shopifycloud.com
 *.vpn.hackerone.net
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
+*.ad.nl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -1156,7 +1150,6 @@ swiss-backup*.infomaniak.com
 storage*.infomaniak.com
 *.vod2.infomaniak.com
 *.infomaniak.com
-*.api.louisvuitton.com
 *.soyoustart.com
 *.privateinternetaccess.com
 *.piaservers.com
@@ -2482,9 +2475,6 @@ api.prod.whoop.com
 app.whoop.com
 join.whoop.com
 shop.whoop.com
-knowledge.hubspot.com
-chatspot.ai
-hubspot.net
 open.oppomobile.com
 c.realme.com
 cloud.oppo.com
@@ -4935,6 +4925,8 @@ reviewer.pullrequest.com
 1password.com
 events.1password.com
 app.aikido.dev
+myaccount.ad.nl
+ad.nl
 newsos.com
 politico.eu
 adtechnology.axelspringer.com
@@ -5967,7 +5959,6 @@ api.pub1.infomaniak.cloud
 api.pub2.infomaniak.cloud
 s3.gva2.infomaniak.cloud
 s3.gva1.infomaniak.cloud
-louisvuitton.com
 api.paymaya.com
 pg.paymaya.com
 payoutapi.maya.ph

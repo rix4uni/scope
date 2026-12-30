@@ -269,16 +269,6 @@ api.prod.whoop.com
 app.whoop.com
 join.whoop.com
 shop.whoop.com
-*.hs
-*.hubspotemail.net
-*.hubspotpagebuilder.com
-*.hubspotpagebuilder.eu
-knowledge.hubspot.com
-api*.hubapi.com
-api*.hubspot.com
-app*.hubspot.com
-chatspot.ai
-hubspot.net
 open.oppomobile.com
 c.realme.com
 cloud.oppo.com

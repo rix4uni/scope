@@ -2,6 +2,7 @@
 *.agilebits.com
 support.1password.com
 *.aikido.dev
+actie.ad.nl
 *.axelspringer.com
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com

@@ -915,12 +915,6 @@ rwbaird.com
 careers.msci.com
 docs.stripe.com
 okta.whoop.com
-connect.com
-events.hubspot.com
-ir.hubspot.com
-shop.hubspot.com
-thespot.hubspot.com
-trust.hubspot.com
 arc.net
 company.thebrowser.arc
 about.espnbet.com
@@ -2648,6 +2642,7 @@ support.hackerone.com
 hackeronestatus.com
 1password.com
 support.1password.com
+actie.ad.nl
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
 puml.devops.buhlergroup.com

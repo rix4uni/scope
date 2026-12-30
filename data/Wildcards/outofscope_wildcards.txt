@@ -245,7 +245,6 @@ argocd.*.uidapi.com
 *.hotmart.com
 *.teachable.com
 *ctf*.buildstaging.com
-api*.hubspot.com
 *.zipbooks.com
 *.pgs.casino
 *.amazonaws.com
@@ -680,7 +679,6 @@ devicedb-*.zip
 s3.pub*.infomaniak.cloud
 *.dbaas.infomaniak.cloud
 storage*.infomaniak.com
-*.louisvuitton.com
 *.osp.ovh.com
 *dev.swapcard.com
 *.play.ownit.se

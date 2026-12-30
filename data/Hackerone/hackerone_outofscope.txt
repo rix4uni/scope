@@ -344,13 +344,6 @@ careers.msci.com
 *ctf*.buildstaging.com
 docs.stripe.com
 okta.whoop.com
-connect.com
-api*.hubspot.com
-events.hubspot.com
-ir.hubspot.com
-shop.hubspot.com
-thespot.hubspot.com
-trust.hubspot.com
 *.zipbooks.com
 arc.net
 company.thebrowser.arc

@@ -382,8 +382,6 @@ api.pub1.infomaniak.cloud
 api.pub2.infomaniak.cloud
 s3.gva2.infomaniak.cloud
 s3.gva1.infomaniak.cloud
-louisvuitton.com
-*.api.louisvuitton.com
 appgallery.huawei.com
 api.paymaya.com
 pg.paymaya.com

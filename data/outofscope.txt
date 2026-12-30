@@ -245,7 +245,6 @@ argocd.*.uidapi.com
 *.hotmart.com
 *.teachable.com
 *ctf*.buildstaging.com
-api*.hubspot.com
 *.zipbooks.com
 *.pgs.casino
 *.amazonaws.com
@@ -680,7 +679,6 @@ devicedb-*.zip
 s3.pub*.infomaniak.cloud
 *.dbaas.infomaniak.cloud
 storage*.infomaniak.com
-*.louisvuitton.com
 *.osp.ovh.com
 *dev.swapcard.com
 *.play.ownit.se
@@ -1613,12 +1611,6 @@ rwbaird.com
 careers.msci.com
 docs.stripe.com
 okta.whoop.com
-connect.com
-events.hubspot.com
-ir.hubspot.com
-shop.hubspot.com
-thespot.hubspot.com
-trust.hubspot.com
 arc.net
 company.thebrowser.arc
 about.espnbet.com
@@ -3346,6 +3338,7 @@ support.hackerone.com
 hackeronestatus.com
 1password.com
 support.1password.com
+actie.ad.nl
 adtechnology.axelspringer.com
 kroki.devops.buhlergroup.com
 puml.devops.buhlergroup.com

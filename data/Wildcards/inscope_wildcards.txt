@@ -302,13 +302,6 @@ static*.twilio.com
 **1win.io
 *.bancoplata.mx
 *.platacard.mx
-*.hs
-*.hubspotemail.net
-*.hubspotpagebuilder.com
-*.hubspotpagebuilder.eu
-api*.hubapi.com
-api*.hubspot.com
-app*.hubspot.com
 *.projectbaseline.com
 *.signalpath.com
 *.verily.com
@@ -924,6 +917,7 @@ devdegree*.shopifycloud.com
 *.vpn.hackerone.net
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
+*.ad.nl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -1156,7 +1150,6 @@ swiss-backup*.infomaniak.com
 storage*.infomaniak.com
 *.vod2.infomaniak.com
 *.infomaniak.com
-*.api.louisvuitton.com
 *.soyoustart.com
 *.privateinternetaccess.com
 *.piaservers.com

@@ -96,7 +96,6 @@ s3.pub*.infomaniak.cloud
 acronis.infomaniak.com
 storage*.infomaniak.com
 projeqtor.infomaniak.com
-*.louisvuitton.com
 paymaya.com
 api.moneyboxapp.com
 *.osp.ovh.com
