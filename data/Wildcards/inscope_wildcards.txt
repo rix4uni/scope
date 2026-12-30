@@ -983,6 +983,14 @@ api-*exoscale.com
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com
 *.hln.be
 *.parool.nl
 *.humo.be
@@ -1023,6 +1031,8 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
+*.monzo.com
+*.prod-ffs.io
 *.ripe.net
 *.rivian.com
 *.swisspass.ch
@@ -1078,6 +1088,10 @@ sks-*.exo.io
 *.rallyforrestaurant.com
 *.ibizdna.com
 *.rallyforestaurants.com
+*.weareone.world
+*.stag.tomorrowland.com
+*.stag.weareone.world
+*.tomorrowland.com
 *.trouw.nl
 *.truelayer.com
 *.zimpler.net
@@ -1089,6 +1103,9 @@ sks-*.exo.io
 *.tweakimg.net
 *.vtm.be
 *.vtmgo.be
+*.aww.be
+*.water-link.be
+*.mijnwater-link.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
