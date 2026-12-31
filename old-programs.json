@@ -83,27 +83,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "BoursoBank Bug Bounty Program",
-    "program_url": "https://yeswehack.com/programs/boursobank-bug-bounty-program",
-    "logo": "https://yeswehack.com/assets/images/favicon.ico",
-    "platform": "YesWeHack",
-    "reward": "$3000",
-    "inscope_domains": [
-      "https://play.google.com/store/apps/details?id=com.boursorama.android.clients",
-      "https://apps.apple.com/fr/app/boursobank/id425368900",
-      "api.boursobank.com",
-      "clients.boursobank.com",
-      "tradingboard.boursobank.com",
-      "www.boursobank.com"
-    ],
-    "outofscope_domains": [
-      "All domains or subdomains not listed in the above list of 'Scopes'"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-16"
-  },
-  {
     "name": "Bug Bounty Program - BlaBlaCar",
     "program_url": "https://yeswehack.com/programs/bug-bounty-program-blablacar",
     "logo": "https://yeswehack.com/assets/images/favicon.ico",
@@ -152,23 +131,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity",
-    "program_url": "https://yeswehack.com/programs/cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
-    "logo": "https://yeswehack.com/assets/images/favicon.ico",
-    "platform": "YesWeHack",
-    "reward": "$2000",
-    "inscope_domains": [
-      "https://pprd.cybermalveillance.gouv.fr"
-    ],
-    "outofscope_domains": [
-      "https://www.cybermalveillance.gouv.fr",
-      "Anything that is not explicitely listed in scope section"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-30"
   },
   {
     "name": "DANA Bug Bounty Program",
@@ -2330,6 +2292,26 @@
     "last_updated": "2026-11-26"
   },
   {
+    "name": "De Volkskrant",
+    "program_url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "myaccount.volkskrant.nl",
+      "www.volkskrant.nl",
+      "www.volkskrant.nl/abonnementen",
+      "*.volkskrant.nl"
+    ],
+    "outofscope_domains": [
+      "actie.volkskrant.nl",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
+  },
+  {
     "name": "Delen Private Bank",
     "program_url": "https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3716,6 +3698,41 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Personio",
+    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "*.app.personio-dev.com",
+      "*.app.personio.com",
+      "*.personio-internal.de",
+      "*.personio.tools",
+      "api.personio-dev.com",
+      "api.personio.com",
+      "https://*.personio.de",
+      "https://*.personiowhistleblowing.com",
+      "https://hug.personio.com",
+      "https://sec-test-<intigriti handle>-<nn>.personio.de",
+      "https://www.personio.com/free-trial/",
+      "https://www.personio.de/kostenlos-testen/",
+      "https://community.personio.com",
+      "Other assets owned by Personio"
+    ],
+    "outofscope_domains": [
+      "*.circula.com",
+      " www.personio.de",
+      "personio.slack.com",
+      "statuspage.personio.de",
+      "support.personio.de",
+      "www.personio.com",
+      "www.personio.es"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-09"
+  },
+  {
     "name": "Port of Antwerp-Bruges",
     "program_url": "https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4027,39 +4044,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Rivian Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$5000",
-    "inscope_domains": [
-      "https://business.rivian.com/api",
-      "https://rivian.com/api/gql/content/graphql",
-      "https://rivian.com/api/gql/gateway/graphql",
-      "https://rivian.com/api/gql/orders/graphql",
-      " *.rivian.com",
-      "Rivian iOS Application",
-      "basecamp.rivian.com",
-      "Rivian Android Application",
-      "rivian.com"
-    ],
-    "outofscope_domains": [
-      "assets.rivian.com",
-      "careers.rivian.com",
-      "cloud.e.rivian.com",
-      "demovehicles.rivian.com",
-      "feedback.rivian.com",
-      "internalshop.rivian.com",
-      "media.rivian.com",
-      "offlease.rivian.com",
-      "stories.rivian.com",
-      "view.e.rivian.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-17"
   },
   {
     "name": "Rivian Vulnerability Disclosure Program",
@@ -4627,41 +4611,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Tomorrowland",
-    "program_url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2500",
-    "inscope_domains": [
-      "cas.tomorrowland.com",
-      "*.weareone.world",
-      "belgium.tomorrowland.com",
-      "brasil.tomorrowland.com",
-      "com.tomorrowland.oneworldradio",
-      "globaljourney.tomorrowland.com",
-      "my.tomorrowland.com",
-      "one-world-radio-tomorrowland/id1485778856",
-      "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
-      "tlbe.prod.tomorrowland.com",
-      "tlbr.prod.tomorrowland.com",
-      "tlfr.prod.tomorrowland.com",
-      "winter.tomorrowland.com",
-      "winterpackages.tomorrowland.com",
-      "www.tomorrowland.com",
-      "store.tomorrowland.com",
-      "brasil-store.tomorrowland.com",
-      "*.stag.tomorrowland.com",
-      "*.stag.weareone.world",
-      "*.tomorrowland.com",
-      "components.stag.tomorrowland.com",
-      "components.tomorrowland.com"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Torfs",
     "program_url": "https://www.intigriti.com/programs/torfs/torfs/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4912,52 +4861,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Water-Link",
-    "program_url": "https://www.intigriti.com/programs/waterlink/water-link/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "desktop.water-link.be",
-      "pit.water-link.be",
-      "*.aww.be",
-      "*.water-link.be",
-      "indussiibis.water-link.be",
-      "water-link-jaarverslag.be",
-      "*.mijnwater-link.be",
-      "aquawardsspatial.water-link.be",
-      "aquawardsoperate.water-link.be",
-      "waterkracht-levering.be",
-      "induss.eu",
-      "rio-link.be",
-      "water-kracht-levering.eu",
-      "adelta.be",
-      "waterkracht-levering.eu",
-      "aww.eu",
-      "waterlink.be",
-      "water-kracht-levering.be",
-      "waterstoringen.be"
-    ],
-    "outofscope_domains": [
-      "waterwise.be",
-      "peppol-a.water-link.be",
-      "aquawise.be",
-      "oxum.be",
-      "peppol-t.water-link.be",
-      "storingvideo-t.water-link.be",
-      "wl_dev.water-link.be",
-      "wl_acc.water-link.be",
-      "aquawardsoperateacc.water-link.be",
-      "gisacc(*).water-link.be",
-      "secrets.water-link.be",
-      "feedback.water-link.be",
-      "jobs.water-link.be"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-12"
   },
   {
     "name": "Water-Link VDP",
@@ -62425,6 +62328,18 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Publitas",
+    "program_url": "https://hackerone.com/publitas",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Starbucks",
     "program_url": "https://hackerone.com/starbucks",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -64062,6 +63977,158 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "BoursoBank Bug Bounty Program",
+    "program_url": "https://yeswehack.com/programs/boursobank-bug-bounty-program",
+    "logo": "https://yeswehack.com/assets/images/favicon.ico",
+    "platform": "YesWeHack",
+    "reward": "$3000",
+    "inscope_domains": [
+      "https://play.google.com/store/apps/details?id=com.boursorama.android.clients",
+      "https://apps.apple.com/fr/app/boursobank/id425368900",
+      "api.boursobank.com",
+      "clients.boursobank.com",
+      "tradingboard.boursobank.com",
+      "www.boursobank.com"
+    ],
+    "outofscope_domains": [
+      "All domains or subdomains not listed in the above list of 'Scopes'"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-16"
+  },
+  {
+    "name": "Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity",
+    "program_url": "https://yeswehack.com/programs/cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+    "logo": "https://yeswehack.com/assets/images/favicon.ico",
+    "platform": "YesWeHack",
+    "reward": "$2000",
+    "inscope_domains": [
+      "https://pprd.cybermalveillance.gouv.fr"
+    ],
+    "outofscope_domains": [
+      "https://www.cybermalveillance.gouv.fr",
+      "Anything that is not explicitely listed in scope section"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-30"
+  },
+  {
+    "name": "Rivian Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/rivian/rivianbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$5000",
+    "inscope_domains": [
+      "https://business.rivian.com/api",
+      "https://rivian.com/api/gql/content/graphql",
+      "https://rivian.com/api/gql/gateway/graphql",
+      "https://rivian.com/api/gql/orders/graphql",
+      " *.rivian.com",
+      "Rivian iOS Application",
+      "basecamp.rivian.com",
+      "Rivian Android Application",
+      "rivian.com"
+    ],
+    "outofscope_domains": [
+      "assets.rivian.com",
+      "careers.rivian.com",
+      "cloud.e.rivian.com",
+      "demovehicles.rivian.com",
+      "feedback.rivian.com",
+      "internalshop.rivian.com",
+      "media.rivian.com",
+      "offlease.rivian.com",
+      "stories.rivian.com",
+      "view.e.rivian.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-17"
+  },
+  {
+    "name": "Tomorrowland",
+    "program_url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2500",
+    "inscope_domains": [
+      "cas.tomorrowland.com",
+      "*.weareone.world",
+      "belgium.tomorrowland.com",
+      "brasil.tomorrowland.com",
+      "com.tomorrowland.oneworldradio",
+      "globaljourney.tomorrowland.com",
+      "my.tomorrowland.com",
+      "one-world-radio-tomorrowland/id1485778856",
+      "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
+      "tlbe.prod.tomorrowland.com",
+      "tlbr.prod.tomorrowland.com",
+      "tlfr.prod.tomorrowland.com",
+      "winter.tomorrowland.com",
+      "winterpackages.tomorrowland.com",
+      "www.tomorrowland.com",
+      "store.tomorrowland.com",
+      "brasil-store.tomorrowland.com",
+      "*.stag.tomorrowland.com",
+      "*.stag.weareone.world",
+      "*.tomorrowland.com",
+      "components.stag.tomorrowland.com",
+      "components.tomorrowland.com"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Water-Link",
+    "program_url": "https://www.intigriti.com/programs/waterlink/water-link/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "desktop.water-link.be",
+      "pit.water-link.be",
+      "*.aww.be",
+      "*.water-link.be",
+      "indussiibis.water-link.be",
+      "water-link-jaarverslag.be",
+      "*.mijnwater-link.be",
+      "aquawardsspatial.water-link.be",
+      "aquawardsoperate.water-link.be",
+      "waterkracht-levering.be",
+      "induss.eu",
+      "rio-link.be",
+      "water-kracht-levering.eu",
+      "adelta.be",
+      "waterkracht-levering.eu",
+      "aww.eu",
+      "waterlink.be",
+      "water-kracht-levering.be",
+      "waterstoringen.be"
+    ],
+    "outofscope_domains": [
+      "waterwise.be",
+      "peppol-a.water-link.be",
+      "aquawise.be",
+      "oxum.be",
+      "peppol-t.water-link.be",
+      "storingvideo-t.water-link.be",
+      "wl_dev.water-link.be",
+      "wl_acc.water-link.be",
+      "aquawardsoperateacc.water-link.be",
+      "gisacc(*).water-link.be",
+      "secrets.water-link.be",
+      "feedback.water-link.be",
+      "jobs.water-link.be"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-12"
+  },
+  {
     "name": "Here Technologies",
     "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64231,41 +64298,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Personio",
-    "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "*.app.personio-dev.com",
-      "*.app.personio.com",
-      "*.personio-internal.de",
-      "*.personio.tools",
-      "api.personio-dev.com",
-      "api.personio.com",
-      "https://*.personio.de",
-      "https://*.personiowhistleblowing.com",
-      "https://hug.personio.com",
-      "https://sec-test-<intigriti handle>-<nn>.personio.de",
-      "https://www.personio.com/free-trial/",
-      "https://www.personio.de/kostenlos-testen/",
-      "https://community.personio.com",
-      "Other assets owned by Personio"
-    ],
-    "outofscope_domains": [
-      "*.circula.com",
-      " www.personio.de",
-      "personio.slack.com",
-      "statuspage.personio.de",
-      "support.personio.de",
-      "www.personio.com",
-      "www.personio.es"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-09"
-  },
-  {
     "name": "Allegro",
     "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64303,26 +64335,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "De Volkskrant",
-    "program_url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
-    "inscope_domains": [
-      "myaccount.volkskrant.nl",
-      "www.volkskrant.nl",
-      "www.volkskrant.nl/abonnementen",
-      "*.volkskrant.nl"
-    ],
-    "outofscope_domains": [
-      "actie.volkskrant.nl",
-      "SaaS Applications"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-26"
   },
   {
     "name": "Hostinger Sprint Program (POV)",
@@ -68618,18 +68630,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-17"
-  },
-  {
-    "name": "Publitas",
-    "program_url": "https://hackerone.com/publitas",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Oasis Protocol Foundation",
