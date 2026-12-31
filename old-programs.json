@@ -772,28 +772,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Louis Vuitton Malletier - Public Bug Bounty Program",
-    "program_url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program",
-    "logo": "https://yeswehack.com/assets/images/favicon.ico",
-    "platform": "YesWeHack",
-    "reward": "$3000",
-    "inscope_domains": [
-      "https://[it | fr | us | sg | …].louisvuitton.com",
-      "*.api.louisvuitton.com",
-      "https://apps.apple.com/fr/app/louis-vuitton/id709101942",
-      "https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US",
-      "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703",
-      "https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396"
-    ],
-    "outofscope_domains": [
-      "All domains, subdomains or assets not listed in the above list of 'Scopes' must be considered as out of the scope of this program",
-      "*.louisvuitton.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-17"
-  },
-  {
     "name": "Maya - Public Bug Bounty Program",
     "program_url": "https://yeswehack.com/programs/maya-public-bug-bounty-program",
     "logo": "https://yeswehack.com/assets/images/favicon.ico",
@@ -1564,8 +1542,7 @@
     "platform": "Intigriti",
     "reward": "€8000",
     "inscope_domains": [
-      "app.aikido.dev",
-      "Aikido Device Protection"
+      "app.aikido.dev"
     ],
     "outofscope_domains": [
       "*.aikido.dev"
@@ -1573,6 +1550,26 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-12-30"
+  },
+  {
+    "name": "Algemeen Dagblad",
+    "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2200",
+    "inscope_domains": [
+      "myaccount.ad.nl",
+      "www.ad.nl",
+      "www.ad.nl/abonnementen",
+      "*.ad.nl"
+    ],
+    "outofscope_domains": [
+      "actie.ad.nl",
+      "SaaS Applications"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-26"
   },
   {
     "name": "Altera",
@@ -3562,6 +3559,31 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "NVIDIA Public Bug Bounty",
+    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "$15000",
+    "inscope_domains": [
+      "Host GPU visibility or state from containers granted GPU access",
+      " new CDI-based architecture",
+      "All Other NVIDIA Container Toolkit Assets",
+      "libNVVM API",
+      "Nsight Systems",
+      "NVIDIA Nsight Developer Tools",
+      "NVRTC library",
+      "CUDA Libraries",
+      "NVCC",
+      "nvJitLink APIs",
+      "CUDA Runtime APIs",
+      "CUDA Driver APIs"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "NVIDIA Vulnerability Disclosure Program",
@@ -17356,41 +17378,6 @@
       "Credit/Debit Card Testing",
       "Support System",
       "okta.whoop.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "HubSpot",
-    "program_url": "https://hackerone.com/hubspot",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "*.hs-sites(-eu1)?.com",
-      "*.hubspotemail.net",
-      "*.hubspotpagebuilder.com",
-      "*.hubspotpagebuilder.eu",
-      "Customer Connected Domain",
-      "Customer Portal",
-      "HubSpot Android Mobile App",
-      "HubSpot Sales Office 365 add-in",
-      "HubSpot iOS Mobile App",
-      "Other HubSpot-owned (sub)domains not listed as Out of Scope",
-      "api*.hubapi.com",
-      "api*.hubspot.com",
-      "app*.hubspot.com",
-      "chatspot.ai",
-      "hubspot.net"
-    ],
-    "outofscope_domains": [
-      "connect.com",
-      "events.hubspot.com",
-      "ir.hubspot.com",
-      "shop.hubspot.com",
-      "thespot.hubspot.com",
-      "trust.hubspot.com"
     ],
     "issues_reported": [],
     "scamhit": "",
@@ -60569,6 +60556,24 @@
     "last_updated": "2026-10-16"
   },
   {
+    "name": "MariaDB",
+    "program_url": "https://hackerone.com/mariadb",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "-",
+    "inscope_domains": [
+      "MariaDB Server & Connectors  - Denial of Service",
+      "MariaDB Server & Connectors - Access control bypass",
+      "MariaDB Server & Connectors - Data corruption, exfiltration, disclosure",
+      "MariaDB Server & Connectors - Remote Code Execution",
+      "mariadb.org"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-15"
+  },
+  {
     "name": "Chaturbate",
     "program_url": "https://hackerone.com/chaturbate",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -62129,6 +62134,24 @@
       "com.quora.android",
       "com.quora.app.mobile",
       "http://poe.com"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Brave Software",
+    "program_url": "https://hackerone.com/brave",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "Brave Browser Desktop",
+      "Brave websites",
+      "com.brave.browser",
+      "com.brave.ios.browser",
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
@@ -64120,24 +64143,61 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Algemeen Dagblad",
-    "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2200",
+    "name": "Louis Vuitton Malletier - Public Bug Bounty Program",
+    "program_url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program",
+    "logo": "https://yeswehack.com/assets/images/favicon.ico",
+    "platform": "YesWeHack",
+    "reward": "$3000",
     "inscope_domains": [
-      "myaccount.ad.nl",
-      "www.ad.nl",
-      "www.ad.nl/abonnementen",
-      "*.ad.nl"
+      "https://[it | fr | us | sg | …].louisvuitton.com",
+      "*.api.louisvuitton.com",
+      "https://apps.apple.com/fr/app/louis-vuitton/id709101942",
+      "https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US",
+      "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703",
+      "https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396"
     ],
     "outofscope_domains": [
-      "actie.ad.nl",
-      "SaaS Applications"
+      "All domains, subdomains or assets not listed in the above list of 'Scopes' must be considered as out of the scope of this program",
+      "*.louisvuitton.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-12-17"
+  },
+  {
+    "name": "HubSpot",
+    "program_url": "https://hackerone.com/hubspot",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.hs-sites(-eu1)?.com",
+      "*.hubspotemail.net",
+      "*.hubspotpagebuilder.com",
+      "*.hubspotpagebuilder.eu",
+      "Customer Connected Domain",
+      "Customer Portal",
+      "HubSpot Android Mobile App",
+      "HubSpot Sales Office 365 add-in",
+      "HubSpot iOS Mobile App",
+      "Other HubSpot-owned (sub)domains not listed as Out of Scope",
+      "api*.hubapi.com",
+      "api*.hubspot.com",
+      "app*.hubspot.com",
+      "chatspot.ai",
+      "hubspot.net"
+    ],
+    "outofscope_domains": [
+      "connect.com",
+      "events.hubspot.com",
+      "ir.hubspot.com",
+      "shop.hubspot.com",
+      "thespot.hubspot.com",
+      "trust.hubspot.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
   },
   {
     "name": "Lansweeper Bug Bounty Program",
@@ -64245,31 +64305,6 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "NVIDIA Public Bug Bounty",
-    "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "$15000",
-    "inscope_domains": [
-      "Host GPU visibility or state from containers granted GPU access",
-      " new CDI-based architecture",
-      "All Other NVIDIA Container Toolkit Assets",
-      "libNVVM API",
-      "Nsight Systems",
-      "NVIDIA Nsight Developer Tools",
-      "NVRTC library",
-      "CUDA Libraries",
-      "NVCC",
-      "nvJitLink APIs",
-      "CUDA Runtime APIs",
-      "CUDA Driver APIs"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-16"
-  },
-  {
     "name": "De Volkskrant",
     "program_url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -64288,24 +64323,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-26"
-  },
-  {
-    "name": "Brave Software",
-    "program_url": "https://hackerone.com/brave",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "Brave Browser Desktop",
-      "Brave websites",
-      "com.brave.browser",
-      "com.brave.ios.browser",
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Hostinger Sprint Program (POV)",
@@ -67857,24 +67874,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "MariaDB",
-    "program_url": "https://hackerone.com/mariadb",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "-",
-    "inscope_domains": [
-      "MariaDB Server & Connectors  - Denial of Service",
-      "MariaDB Server & Connectors - Access control bypass",
-      "MariaDB Server & Connectors - Data corruption, exfiltration, disclosure",
-      "MariaDB Server & Connectors - Remote Code Execution",
-      "mariadb.org"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-15"
   },
   {
     "name": "Thüringer Aufbaubank Bug Bounty Program",
