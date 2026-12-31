@@ -637,6 +637,7 @@ status.*.coinbase.com
 *.lxc.liferay.com
 *.monzo.me
 *.vectus.in
+*.circula.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
