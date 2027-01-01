@@ -840,6 +840,8 @@ paypal-*.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
+*.algolia.net
+*.algolianet.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -4630,6 +4632,8 @@ api-core.deriv.com
 oauth.deriv.com
 secure-dfadmin.deriv.com
 smarttrader.deriv.com
+dashboard.algolia.com
+algolia.com
 appgallery.huawei.com
 api.grabpay.com
 gamma.grab.co

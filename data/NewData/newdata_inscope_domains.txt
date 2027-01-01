@@ -1,8 +1,2 @@
-myaccount.volkskrant.nl
-volkskrant.nl
-api.personio-dev.com
-api.personio.com
-hug.personio.com
-personio.de
-personio.com
-community.personio.com
+dashboard.algolia.com
+algolia.com
