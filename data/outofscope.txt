@@ -630,8 +630,6 @@ status.*.coinbase.com
 *.citymesh.recruitee.com
 *.digi-mobile.be
 *.insky.be
-*.tigrisdata.com
-*.tigrisdata.io
 *.yadifa.eu
 *.swop.com
 *.configuratoren.nl
@@ -3365,10 +3363,6 @@ demorgen.be
 abonnement.demorgen.be
 actie.volkskrant.nl
 driessen.nl
-community-dev.dropbox.com
-community-stage.dropbox.com
-community.dropbox.com
-replay.dropbox.com
 docs.google.com
 20years.eurid.eu
 changelog.exoscale.com
@@ -3429,8 +3423,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net
