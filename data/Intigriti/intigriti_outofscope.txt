@@ -55,17 +55,12 @@ jobs.exoscale.com
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
-actie.hln.be
-hln.be
 actie.parool.nl
 parool.nl
 abonnement.parool.nl
 *.swop.com
 houseofhr.com
 rebel.houseofhr.com
-humo.be
-abonnement.humo.be
-actie.humo.be
 autodiscover.innogames.de
 exchange.innogames.de
 igjam.eu
@@ -118,6 +113,8 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
+developer.posti.com
+posti.fi
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be

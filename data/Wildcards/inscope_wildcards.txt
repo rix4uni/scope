@@ -977,9 +977,7 @@ api-*exoscale.com
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
-*.hln.be
 *.parool.nl
-*.humo.be
 *.iciparisxl.lu
 *.iciparisxl.nl
 *.iciparisxl.be
