@@ -1139,8 +1139,12 @@ investors.8x8.com
 mobileidentity.8x8.com
 api.mobileidentity.8x8.com
 org.jitsi.meet
+sso.8x8.com
 supersite.8x8.com
 support.8x8.com
+vcc-*.8x8.com
+vcc-na30.8x8.com
+*.8x8.com
 vm.8x8.com
 8x8.com
 wavecell.com

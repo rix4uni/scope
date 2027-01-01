@@ -376,6 +376,8 @@ cst2-*-*.cust.vodafone.cz
 *.contactnow.8x8.com
 *.jitsi.org
 *.sameroom.io
+vcc-*.8x8.com
+*.8x8.com
 *tiktokv.us
 *us.tiktokv.com
 *.corebridgefinancial.com

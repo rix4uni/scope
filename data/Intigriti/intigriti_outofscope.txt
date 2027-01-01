@@ -34,8 +34,6 @@ github.com
 digi-belgium.be
 api.digi-belgium.be
 digicampus.digimobil.es
-visitors.dpgmedia.be
-cadeau.videoland.com
 actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
@@ -120,8 +118,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be

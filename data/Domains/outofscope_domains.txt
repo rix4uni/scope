@@ -1578,8 +1578,10 @@ investors.8x8.com
 mobileidentity.8x8.com
 api.mobileidentity.8x8.com
 org.jitsi.meet
+sso.8x8.com
 supersite.8x8.com
 support.8x8.com
+vcc-na30.8x8.com
 vm.8x8.com
 8x8.com
 wavecell.com
@@ -2659,8 +2661,6 @@ texis.itcapital.io
 digi-belgium.be
 api.digi-belgium.be
 digicampus.digimobil.es
-visitors.dpgmedia.be
-cadeau.videoland.com
 actie.demorgen.be
 demorgen.be
 abonnement.demorgen.be
@@ -2735,8 +2735,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net

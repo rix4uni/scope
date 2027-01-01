@@ -474,7 +474,6 @@ onboarding-*.cloud.com
 *.8x8.com
 *.p8t.us
 *.packet8.net
-vcc-*.8x8.com
 *.pipopay.com
 *.soundon.global
 *.tiktok.com
@@ -947,8 +946,6 @@ devdegree*.shopifycloud.com
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
